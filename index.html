@@ -1,41 +1,182 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Easy English 2.0</title>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Easy English 3.0</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#f5f3ff;color:#292343;font:17px system-ui}header{position:sticky;top:0;background:#6246cf;color:white;padding:18px;display:flex;justify-content:space-between;z-index:2}main{max-width:650px;margin:auto;padding:16px 16px 100px}article{background:white;border:1px solid #ded8ee;border-radius:22px;padding:20px;margin:14px 0;box-shadow:0 4px 0 #ded8ee}button,input,select{font:inherit;padding:13px;border:1px solid #ddd;border-radius:14px;max-width:100%}button{background:white;color:#292343;cursor:pointer;margin:4px}button.primary{background:#6246cf;color:white;border:0;border-bottom:4px solid #4730a0}.wide{display:block;width:100%;margin:10px 0}nav{position:fixed;bottom:0;left:0;right:0;background:white;border-top:1px solid #ddd;display:flex;justify-content:center;z-index:3}nav button{border:0;font-size:14px}progress{width:100%;height:18px;accent-color:#6246cf}h2{margin-top:0}small{color:#716987}input{width:100%}button:disabled{opacity:.6}.hero{background:#6246cf;color:white}.bubble{font-size:32px;text-align:center}
-</style></head>
-<body><header><b>Easy English</b><span id="stats"></span></header><main><select id="lang" onchange="changeLang()"><option value="0">English</option><option value="1">Тоҷикӣ</option><option value="2">Русский</option></select><div id="app"></div></main><nav id="nav"></nav>
+*{box-sizing:border-box}
+body{margin:0;background:#171322;color:white;font:17px Arial,sans-serif}
+header{background:#6236ce;padding:20px;position:sticky;top:0;display:flex;justify-content:space-between}
+main{padding:15px 15px 100px;max-width:700px;margin:auto}
+.card{background:#292437;padding:20px;border-radius:20px;margin:15px 0;border:1px solid #49405e}
+button,select,input{font:inherit;padding:14px;border-radius:12px;border:0;background:#40364f;color:white}
+button{margin:5px 0;cursor:pointer}
+.card button{width:100%;display:block}
+.primary{background:#7548e8}
+nav{position:fixed;bottom:0;background:#292437;width:100%;display:flex;justify-content:space-around;padding:10px}
+progress{width:100%;accent-color:#946aff}
+input{width:100%}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header><b>Easy English 3.0</b><span id="stats"></span></header>
+<main>
+<select id="language" onchange="changeLanguage()">
+<option value="1">Тоҷикӣ</option>
+<option value="2">Русский</option>
+<option value="0">English</option>
+</select>
+<div id="app"></div>
+</main>
+<nav>
+<button onclick="home()">🏠 Learn</button>
+<button onclick="games()">🎮 Games</button>
+<button onclick="profile()">🏆 Profile</button>
+</nav>
 <script>
 const units=[
-["Greetings","Шиносоӣ","Знакомство","👋","Hello|Салом|Привет;Goodbye|Хайр|До свидания;Thanks|Ташаккур|Спасибо;Please|Лутфан|Пожалуйста;Sorry|Бубахшед|Извините;Name|Ном|Имя","I am Ali.","Use am with I, is with he/she, and are with you.","Бо I феъли am, бо he/she феъли is ва бо you феъли are истифода мешавад.","С I используется am, с he/she — is, с you — are."],
-["Family","Оила","Семья","👨‍👩‍👧","mother|модар|мама;father|падар|папа;brother|бародар|брат;sister|хоҳар|сестра;son|писар|сын;daughter|духтар|дочь","This is my mother.","Use my before a noun to show possession.","My пеш аз исм соҳибиятро нишон медиҳад.","My перед существительным обозначает принадлежность."],
-["Numbers","Рақамҳо","Числа","🔢","one|як|один;two|ду|два;three|се|три;four|чор|четыре;five|панҷ|пять;six|шаш|шесть","I have two books.","Use plural nouns after numbers greater than one.","Пас аз ададҳои аз як зиёд исм дар шакли ҷамъ меояд.","После чисел больше одного используйте множественное число."],
-["Food","Хӯрок","Еда","🍎","bread|нон|хлеб;water|об|вода;apple|себ|яблоко;milk|шир|молоко;rice|биринҷ|рис;egg|тухм|яйцо","I eat an apple.","Use an before a vowel sound and a before a consonant sound.","An пеш аз садонок ва a пеш аз ҳамсадо истифода мешавад.","An перед гласным звуком, a перед согласным."],
-["Home","Хона","Дом","🏠","room|ҳуҷра|комната;door|дар|дверь;chair|курсӣ|стул;table|миз|стол;window|тиреза|окно;bed|кат|кровать","There is a chair.","Use there is for one thing and there are for several.","There is барои як чиз ва there are барои якчанд чиз.","There is для одного предмета, there are для нескольких."],
-["School","Мактаб","Школа","📚","book|китоб|книга;pen|ручка|ручка;teacher|муаллим|учитель;student|хонанда|ученик;desk|парта|парта;pencil|қалам|карандаш","This is a book.","Use this for one nearby object and these for several.","This барои як чизи наздик ва these барои якчанд чиз.","This для одного близкого предмета, these для нескольких."],
-["Daily life","Рӯзгор","Распорядок дня","⏰","wake up|бедор шудан|просыпаться;eat|хӯрдан|есть;sleep|хобидан|спать;work|кор кардан|работать;read|хондан|читать;walk|роҳ рафтан|гулять","I wake up early.","Use the present simple for habits.","Замони Present Simple барои одатҳо истифода мешавад.","Present Simple используется для привычек."],
-["Clothes","Либос","Одежда","👕","shirt|курта|рубашка;shoes|пойафзол|обувь;hat|кулоҳ|шапка;dress|курта|платье;coat|палто|пальто;socks|ҷӯроб|носки","These are my shoes.","Use these are with nearby plural objects.","These are барои чизҳои наздики ҷамъ.","These are для близких предметов во множественном числе."],
-["Animals","Ҳайвонот","Животные","🐱","cat|гурба|кошка;dog|саг|собака;bird|парранда|птица;horse|асп|лошадь;cow|гов|корова;fish|моҳӣ|рыба","A bird can fly.","Use can plus the base verb to express ability.","Can бо шакли асосии феъл қобилиятро нишон медиҳад.","Can с начальной формой глагола выражает способность."],
-["Town","Шаҳр","Город","🏙️","shop|мағоза|магазин;park|боғ|парк;street|кӯча|улица;hospital|беморхона|больница;bank|бонк|банк;market|бозор|рынок","Where is the shop?","Use where to ask about location.","Where барои пурсидани ҷой истифода мешавад.","Where используется для вопроса о месте."],
-["Weather","Обу ҳаво","Погода","☀️","sunny|офтобӣ|солнечно;cold|хунук|холодно;rain|борон|дождь;hot|гарм|жарко;snow|барф|снег;wind|шамол|ветер","It is cold today.","Use it is with weather adjectives.","It is бо сифатҳои обу ҳаво истифода мешавад.","It is используется с прилагательными о погоде."],
-["Travel","Сафар","Путешествие","✈️","bus|автобус|автобус;train|қатора|поезд;ticket|чипта|билет;plane|ҳавопаймо|самолёт;hotel|меҳмонхона|гостиница;airport|фурудгоҳ|аэропорт","I would like a ticket.","Use would like to make polite requests.","Would like барои хоҳиши боадабона истифода мешавад.","Would like используется для вежливых просьб."]
-].map(u=>{u[4]=u[4].split(";").map(w=>w.split("|"));return u});
-let s={xp:0,done:[],lang:1,hearts:5};try{Object.assign(s,JSON.parse(localStorage.getItem("easyEnglish")||"{}"))}catch(e){}
-const app=document.getElementById("app");document.getElementById("lang").value=s.lang;
-const t=(a,b,c)=>[a,b,c][s.lang];
-function save(){try{localStorage.setItem("easyEnglish",JSON.stringify(s))}catch(e){}document.getElementById("stats").textContent="❤️ "+s.hearts+" ⭐ "+s.xp}
-function changeLang(){s.lang=Number(document.getElementById("lang").value);home()}
-function nav(){document.getElementById("nav").innerHTML='<button onclick="home()">🏠 '+t("Learn","Омӯзиш","Учить")+'</button><button onclick="games()">🎮 '+t("Games","Бозиҳо","Игры")+'</button><button onclick="profile()">🏆 '+t("Profile","Профил","Профиль")+'</button>'}
-function home(){save();nav();app.innerHTML='<article class="hero"><h2>'+t("Learn English","Англисӣ омӯзед","Учите английский")+'</h2><p>A1 · '+t("Beginner","Ибтидоӣ","Начальный")+'</p><p>'+s.done.length+' / 36</p><progress max="36" value="'+s.done.length+'"></progress></article><article><h3>'+t("Levels","Сатҳҳо","Уровни")+'</h3><button class="primary">A1</button>'+["A2","B1","B2","C1"].map(l=>'<button disabled>'+l+' 🔒</button>').join("")+'</article>'+units.map((u,i)=>'<article><h2>'+u[3]+' '+(i+1)+'. '+u[s.lang]+'</h2>'+[t("Vocabulary","Луғат","Словарь"),t("Grammar","Грамматика","Грамматика"),t("Practice","Машқ","Практика")].map((x,j)=>'<button class="wide" onclick="lesson('+i+','+j+')">'+(s.done.includes(i+"-"+j)?"✓ ":"○ ")+x+'</button>').join("")+'</article>').join("")}
-function speak(w){if("speechSynthesis" in window){speechSynthesis.cancel();let v=new SpeechSynthesisUtterance(w);v.lang="en-US";speechSynthesis.speak(v)}else alert("Audio unavailable")}
-function complete(i,j){let k=i+"-"+j;if(!s.done.includes(k)){s.done.push(k);s.xp+=10}home()}
-function lesson(i,j){let u=units[i];if(j===2){start("translate",u[4],i);return}app.innerHTML='<article><h2>'+u[3]+' '+u[s.lang]+'</h2>'+(j===0?u[4].map((w,k)=>'<p><b>'+w[0]+'</b> — '+w[s.lang]+' <button onclick="speak(units['+i+'][4]['+k+'][0])">🔊</button></p>').join(""):'<p>'+u[6+s.lang]+'</p><h3>'+u[5]+'</h3><button onclick="speak(units['+i+'][5])">🔊</button>')+'<button class="primary wide" onclick="complete('+i+','+j+')">'+t("Complete","Анҷом","Завершить")+' +10 XP</button></article>';window.scrollTo(0,0)}
-function games(){app.innerHTML='<article><h2>🎮 '+t("Games","Бозиҳо","Игры")+'</h2>'+["translate","spell","listen","reverse","match","sentence"].map((m,i)=>'<button class="wide" onclick="start(\''+m+'\')">'+["🌍 "+t("Translation","Тарҷума","Перевод"),"✏️ "+t("Spelling","Имло","Правописание"),"🎧 "+t("Listening","Шунавоӣ","Аудирование"),"🔄 "+t("Reverse translation","Тарҷумаи баръакс","Обратный перевод"),"🧩 "+t("Word matching","Мувофиқкунӣ","Соответствие"),"💬 "+t("Sentence builder","Ҷумласозӣ","Составление предложений")][i]+'</button>').join("")+'</article>'}
-let mode,pool,pos,score,unit,answered,selected=[];
-function shuffle(a){a=[...a];for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
-function start(m,words=null,i=-1){mode=m;pool=shuffle(words||units.flatMap(u=>u[4])).slice(0,6);pos=0;score=0;unit=i;s.hearts=5;question()}
-function question(){save();answered=false;selected=[];if(pos>=pool.length||s.hearts===0){if(unit>=0&&score===pool.length){complete(unit,2);return}app.innerHTML='<article><h2>🏆 '+score+' / '+pool.length+'</h2><button class="primary wide" onclick="home()">'+t("Home","Асосӣ","Главная")+'</button></article>';return}let w=pool[pos],l=s.lang||1;app.innerHTML='<article><p>'+ (pos+1)+' / '+pool.length+'</p><progress max="'+pool.length+'" value="'+pos+'"></progress><h2 id="prompt"></h2><div id="choices"></div><p id="result"></p><button id="next" class="primary wide" hidden onclick="pos++;question()">'+t("Next","Баъдӣ","Далее")+'</button></article>';let prompt=document.getElementById("prompt"),choices=document.getElementById("choices");if(mode==="sentence"){let sentence=units[pos%units.length][5];prompt.textContent=t("Build the sentence","Ҷумла созед","Составьте предложение");let words=sentence.split(" ");let out=document.createElement("p");choices.append(out);shuffle(words).forEach(word=>{let b=document.createElement("button");b.textContent=word;b.onclick=()=>{selected.push(word);out.textContent=selected.join(" ");b.disabled=true;if(selected.length===words.length)answer(selected.join(" ")===sentence,sentence)};choices.append(b)});return}if(mode==="listen"||mode==="spell"){prompt.textContent=mode==="listen"?t("Listen and type","Гӯш кунед ва нависед","Слушайте и пишите"):w[l];if(mode==="listen"){let b=document.createElement("button");b.textContent="🔊";b.onclick=()=>speak(w[0]);choices.append(b)}let input=document.createElement("input");choices.append(input);let b=document.createElement("button");b.textContent=t("Check","Санҷиш","Проверить");b.onclick=()=>answer(input.value.trim().toLowerCase()===w[0].toLowerCase(),w[0]);choices.append(b);return}let reverse=mode==="reverse"||mode==="match";prompt.textContent=reverse?w[0]:w[l];let all=units.flatMap(u=>u[4]);let key=reverse?l:0;let others=shuffle(all.filter(x=>x[key]!==w[key]));let opts=[w];for(let x of others){if(!opts.some(o=>o[key]===x[key]))opts.push(x);if(opts.length===4)break}shuffle(opts).forEach(o=>{let b=document.createElement("button");b.className="wide";b.textContent=o[key];b.onclick=()=>answer(o===w,w[key]);choices.append(b)})}
-function answer(ok,correct){if(answered)return;answered=true;if(ok){score++;s.xp+=5}else s.hearts--;save();document.getElementById("result").textContent=ok?"✓ +5 XP":"✗ "+correct;document.querySelectorAll("#choices button,#choices input").forEach(b=>b.disabled=true);document.getElementById("next").hidden=false}
-function profile(){app.innerHTML='<article><h2>🏆 '+t("Achievements","Дастовардҳо","Достижения")+'</h2><h3>⭐ '+s.xp+' XP</h3><p>'+s.done.length+' / 36</p><progress max="36" value="'+s.done.length+'"></progress><p>'+(s.done.length>0?"🏅":"🔒")+' '+t("First steps","Қадамҳои аввал","Первые шаги")+'</p><p>'+(s.xp>=100?"🏆":"🔒")+' 100 XP</p><p>'+(s.done.length===36?"👑":"🔒")+' A1</p></article>'}
+["Greetings","Шиносоӣ","Знакомство","👋","hello|салом|привет;goodbye|хайр|до свидания;thanks|ташаккур|спасибо;please|лутфан|пожалуйста;sorry|бубахшед|извините;name|ном|имя;friend|дӯст|друг;morning|субҳ|утро;night|шаб|ночь","I am a student.","I am, you are, he is.","Hello! What is your name? My name is Ali."],
+["Family","Оила","Семья","👨‍👩‍👧","mother|модар|мама;father|падар|папа;brother|бародар|брат;sister|хоҳар|сестра;son|писар|сын;daughter|духтар|дочь;family|оила|семья;baby|кӯдак|малыш;parents|волидон|родители","This is my mother.","My, your, his, her.","Who is she? She is my sister."],
+["Numbers","Рақамҳо","Числа","🔢","one|як|один;two|ду|два;three|се|три;four|чор|четыре;five|панҷ|пять;six|шаш|шесть;seven|ҳафт|семь;eight|ҳашт|восемь;nine|нуҳ|девять","I have two books.","One book, two books.","How many books do you have? I have three books."],
+["Food","Хӯрок","Еда","🍎","bread|нон|хлеб;water|об|вода;apple|себ|яблоко;milk|шир|молоко;rice|биринҷ|рис;egg|тухм|яйцо;tea|чой|чай;meat|гӯшт|мясо;banana|банан|банан","I eat an apple.","A banana, an apple.","Would you like some tea? Yes, please."],
+["Home","Хона","Дом","🏠","room|ҳуҷра|комната;door|дар|дверь;chair|курсӣ|стул;table|миз|стол;window|тиреза|окно;bed|кат|кровать;kitchen|ошхона|кухня;wall|девор|стена;garden|боғ|сад","There is a chair.","There is, there are.","Is there a kitchen? Yes, there is."],
+["School","Мактаб","Школа","📚","book|китоб|книга;pen|ручка|ручка;teacher|муаллим|учитель;student|хонанда|ученик;desk|парта|парта;pencil|қалам|карандаш;school|мактаб|школа;lesson|дарс|урок;notebook|дафтар|тетрадь","This is a book.","This is, these are.","What is this? It is my notebook."],
+["Daily life","Рӯзгор","Распорядок дня","⏰","wake up|бедор шудан|просыпаться;eat|хӯрдан|есть;sleep|хобидан|спать;work|кор кардан|работать;read|хондан|читать;walk|роҳ рафтан|гулять;drink|нӯшидан|пить;play|бозӣ кардан|играть;study|таҳсил кардан|учиться","I wake up early.","Present Simple: I work. He works.","When do you wake up? At seven."],
+["Clothes","Либос","Одежда","👕","shirt|курта|рубашка;shoes|пойафзол|обувь;hat|кулоҳ|шапка;dress|куртаи занона|платье;coat|палто|пальто;socks|ҷӯроб|носки;trousers|шим|брюки;jacket|камзӯл|куртка;belt|камарбанд|ремень","These are my shoes.","A red shirt. Black shoes.","What color is your shirt? It is blue."],
+["Animals","Ҳайвонот","Животные","🐱","cat|гурба|кошка;dog|саг|собака;bird|парранда|птица;horse|асп|лошадь;cow|гов|корова;fish|моҳӣ|рыба;lion|шер|лев;tiger|паланг|тигр;rabbit|харгӯш|кролик","A bird can fly.","Can and cannot.","Can a fish swim? Yes, it can."],
+["Town","Шаҳр","Город","🏙️","shop|мағоза|магазин;park|боғ|парк;street|кӯча|улица;hospital|беморхона|больница;bank|бонк|банк;market|бозор|рынок;city|шаҳр|город;road|роҳ|дорога;library|китобхона|библиотека","Where is the shop?","Where, near, next to.","Where is the bank? It is near the park."],
+["Weather","Обу ҳаво","Погода","☀️","sunny|офтобӣ|солнечно;cold|хунук|холодно;rain|борон|дождь;hot|гарм|жарко;snow|барф|снег;wind|шамол|ветер;cloud|абр|облако;sky|осмон|небо;winter|зимистон|зима","It is cold today.","It is sunny. It is raining.","What is the weather like? It is sunny."],
+["Travel","Сафар","Путешествие","✈️","bus|автобус|автобус;train|қатора|поезд;ticket|чипта|билет;plane|ҳавопаймо|самолёт;hotel|меҳмонхона|гостиница;airport|фурудгоҳ|аэропорт;car|мошин|машина;taxi|таксӣ|такси;map|харита|карта","I would like a ticket.","Would like: polite requests.","Where are you going? I am going to London."]
+];
+let state={xp:0,done:[],lang:1,hearts:5};
+try{Object.assign(state,JSON.parse(localStorage.getItem("easyEnglish")||"{}"))}catch(e){}
+const app=document.getElementById("app");
+const t=(a,b,c)=>[a,b,c][state.lang];
+const words=i=>units[i][4].split(";").map(w=>w.split("|"));
+const all=units.flatMap((u,i)=>words(i));
+document.getElementById("language").value=state.lang;
+function save(){
+localStorage.setItem("easyEnglish",JSON.stringify(state));
+document.getElementById("stats").textContent="❤️ "+state.hearts+" ⭐ "+state.xp;
+}
+function changeLanguage(){
+state.lang=Number(document.getElementById("language").value);
+save();home();
+}
+function speak(w){
+if("speechSynthesis" in window){
+speechSynthesis.cancel();
+let v=new SpeechSynthesisUtterance(w);
+v.lang="en-US";v.rate=0.85;
+speechSynthesis.speak(v);
+}
+}
+function home(){
+save();
+app.innerHTML='<div class="card"><h2>'+t("Learn English","Англисӣ омӯзед","Учите английский")+'</h2><p>A1 • 108 words</p><p>'+state.done.length+'/48</p><progress max="48" value="'+state.done.length+'"></progress></div><div class="card">A1 · A2 🔒 · B1 🔒 · B2 🔒 · C1 🔒</div>';
+units.forEach((u,i)=>{
+let h='<div class="card"><h2>'+u[3]+' '+(i+1)+'. '+u[state.lang]+'</h2>';
+let names=[t("Vocabulary","Луғат","Словарь"),t("Grammar","Грамматика","Грамматика"),t("Practice","Машқ","Практика"),t("Conversation","Муколама","Диалог")];
+names.forEach((n,j)=>{
+h+='<button onclick="lesson('+i+','+j+')">'+(state.done.includes(i+"-"+j)?"✓ ":"○ ")+n+'</button>';
+});
+app.innerHTML+=h+'</div>';
+});
+window.scrollTo(0,0);
+}
+function complete(i,j){
+let k=i+"-"+j;
+if(!state.done.includes(k)){state.done.push(k);state.xp+=10}
+save();home();
+}
+function lesson(i,j){
+if(j===2){start("translation",i);return}
+let u=units[i];
+let h='<div class="card"><h2>'+u[state.lang]+'</h2>';
+if(j===0){
+words(i).forEach((w,k)=>{
+h+='<p><b>'+w[0]+'</b> — '+w[state.lang||1]+'</p><button onclick="speak(words('+i+')['+k+'][0])">🔊 Listen</button>';
+});
+}
+if(j===1)h+='<p>'+u[6]+'</p><h3>'+u[5]+'</h3><button onclick="speak(units['+i+'][5])">🔊 Listen</button>';
+if(j===3)h+='<h3>'+u[7]+'</h3><button onclick="speak(units['+i+'][7])">🔊 Listen</button>';
+app.innerHTML=h+'<button class="primary" onclick="complete('+i+','+j+')">'+t("Complete","Анҷом","Завершить")+'</button><button onclick="home()">Back</button></div>';
+window.scrollTo(0,0);
+}
+function games(){
+app.innerHTML='<div class="card"><h2>🎮 Games</h2><button onclick="start(\'translation\')">🌍 Translation</button><button onclick="start(\'spelling\')">✏️ Spelling</button><button onclick="start(\'listening\')">🎧 Listening</button><button onclick="start(\'reverse\')">🔄 Reverse translation</button><button onclick="start(\'sentence\')">💬 Sentence builder</button></div>';
+window.scrollTo(0,0);
+}
+function shuffle(a){
+a=[...a];
+for(let i=a.length-1;i>0;i--){
+let j=Math.floor(Math.random()*(i+1));
+[a[i],a[j]]=[a[j],a[i]];
+}
+return a;
+}
+let mode,pool,pos,score,unit,answer,locked;
+function start(m,i=-1){
+mode=m;unit=i;pool=shuffle(i<0?all:words(i)).slice(0,6);
+pos=0;score=0;state.hearts=5;question();
+}
+function question(){
+save();locked=false;
+if(pos>=pool.length||state.hearts===0){
+if(unit>=0&&score===pool.length){complete(unit,2);return}
+app.innerHTML='<div class="card"><h2>🏆 Results</h2><h3>'+score+'/'+pool.length+'</h3><button onclick="games()">Play again</button><button onclick="home()">Home</button></div>';
+return;
+}
+let w=pool[pos],l=state.lang||1;
+let prompt=w[l],choices=[];
+answer=w[0];
+if(mode==="translation"){
+prompt=w[0];answer=w[l];
+choices=shuffle([answer,...shuffle(all.filter(x=>x[l]!==answer)).slice(0,3).map(x=>x[l])]);
+}
+if(mode==="reverse"){
+choices=shuffle([answer,...shuffle(all.filter(x=>x[0]!==answer)).slice(0,3).map(x=>x[0])]);
+}
+if(mode==="listening")prompt="Listen and type";
+if(mode==="sentence"){
+answer=units[pos%units.length][5];
+prompt=shuffle(answer.split(" ")).join(" / ");
+}
+app.innerHTML='<div class="card"><p>'+(pos+1)+'/'+pool.length+'</p><progress max="'+pool.length+'" value="'+pos+'"></progress><h2>'+prompt+'</h2><div id="choices"></div><p id="feedback"></p><button id="next" hidden class="primary" onclick="next()">Next</button></div>';
+let c=document.getElementById("choices");
+if(mode==="listening"){
+let b=document.createElement("button");
+b.textContent="🔊 Listen";b.onclick=()=>speak(w[0]);c.append(b);
+}
+if(choices.length){
+choices.forEach(x=>{
+let b=document.createElement("button");
+b.textContent=x;b.onclick=()=>check(x);c.append(b);
+});
+}else{
+let input=document.createElement("input");
+input.placeholder="Type in English";c.append(input);
+let b=document.createElement("button");
+b.textContent="Check";b.onclick=()=>check(input.value);c.append(b);
+}
+}
+function check(v){
+if(locked)return;
+locked=true;
+const norm=x=>x.trim().toLowerCase().replace(/[.?!]/g,"");
+let ok=norm(v)===norm(answer);
+if(ok){score++;state.xp+=5}else{state.hearts--}
+document.getElementById("feedback").textContent=ok?"✅ Correct! +5 XP":"❌ "+answer;
+document.getElementById("next").hidden=false;
+save();
+}
+function next(){if(locked){pos++;question()}}
+function profile(){
+app.innerHTML='<div class="card"><h2>🏆 Profile</h2><h3>⭐ '+state.xp+' XP</h3><p>❤️ '+state.hearts+'/5</p><p>Completed: '+state.done.length+'/48</p><progress max="48" value="'+state.done.length+'"></progress><p>'+(state.xp>=100?"🏆":"🔒")+' 100 XP</p><p>'+(state.xp>=500?"🏆":"🔒")+' 500 XP</p></div>';
+}
 home();
-</script></body></html>
+</script>
+</body>
+</html>
