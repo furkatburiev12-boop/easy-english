@@ -1,9 +1,5 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" <!DOCTYPE html>
-<html lang="en">
 <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Easy English 2.0</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f5f3ff;color:#292343;font:17px system-ui}header{position:sticky;top:0;background:#6246cf;color:white;padding:18px;display:flex;justify-content:space-between;z-index:2}main{max-width:650px;margin:auto;padding:16px 16px 100px}article{background:white;border:1px solid #ded8ee;border-radius:22px;padding:20px;margin:14px 0;box-shadow:0 4px 0 #ded8ee}button,input,select{font:inherit;padding:13px;border:1px solid #ddd;border-radius:14px;max-width:100%}button{background:white;color:#292343;cursor:pointer;margin:4px}button.primary{background:#6246cf;color:white;border:0;border-bottom:4px solid #4730a0}.wide{display:block;width:100%;margin:10px 0}nav{position:fixed;bottom:0;left:0;right:0;background:white;border-top:1px solid #ddd;display:flex;justify-content:center;z-index:3}nav button{border:0;font-size:14px}progress{width:100%;height:18px;accent-color:#6246cf}h2{margin-top:0}small{color:#716987}input{width:100%}button:disabled{opacity:.6}.hero{background:#6246cf;color:white}.bubble{font-size:32px;text-align:center}
@@ -43,49 +39,3 @@ function answer(ok,correct){if(answered)return;answered=true;if(ok){score++;s.xp
 function profile(){app.innerHTML='<article><h2>🏆 '+t("Achievements","Дастовардҳо","Достижения")+'</h2><h3>⭐ '+s.xp+' XP</h3><p>'+s.done.length+' / 36</p><progress max="36" value="'+s.done.length+'"></progress><p>'+(s.done.length>0?"🏅":"🔒")+' '+t("First steps","Қадамҳои аввал","Первые шаги")+'</p><p>'+(s.xp>=100?"🏆":"🔒")+' 100 XP</p><p>'+(s.done.length===36?"👑":"🔒")+' A1</p></article>'}
 home();
 </script></body></html>
-<title>Easy English</title>
-<style>
-*{box-sizing:border-box}body{margin:0;background:#f5f3ff;color:#25213a;font:17px Arial,sans-serif}header{background:#6042c5;color:white;padding:22px;display:flex;justify-content:space-between}main{max-width:650px;margin:auto;padding:16px}article{background:white;padding:20px;border-radius:18px;margin:12px 0}button,select,input{font:inherit;padding:13px;border:1px solid #ddd;border-radius:12px;background:white;max-width:100%}button{cursor:pointer;margin:4px}.primary{background:#6042c5;color:white}.lesson{display:block;width:100%;text-align:left;margin:8px 0}progress{width:100%;accent-color:#6042c5}h2{margin-top:0}
-</style>
-</head>
-<body>
-<header><b>Easy English</b><span id="xp"></span></header>
-<main>
-<button onclick="home()">Home</button>
-<button onclick="quiz()">Quiz</button>
-<select id="lang" onchange="changeLang()"><option value="1">Тоҷикӣ</option><option value="2">Русский</option><option value="0">English</option></select>
-<div id="app"></div>
-</main>
-<script>
-const units=[
-["Greetings","Hello|Салом|Привет;Goodbye|Хайр|До свидания;Thanks|Ташаккур|Спасибо","Use I am to introduce yourself.","I am Ali."],
-["Family","mother|модар|мама;father|падар|папа;brother|бародар|брат","Use my to show possession.","This is my mother."],
-["Numbers","one|як|один;two|ду|два;three|се|три","Use plural nouns after two or more.","I have two books."],
-["Food","bread|нон|хлеб;water|об|вода;apple|себ|яблоко","Use an before a vowel sound.","I eat an apple."],
-["Home","room|ҳуҷра|комната;door|дар|дверь;chair|курсӣ|стул","Use there is for one thing.","There is a chair."],
-["School","book|китоб|книга;pen|ручка|ручка;teacher|муаллим|учитель","Use this for a nearby object.","This is a book."],
-["Daily life","wake up|бедор шудан|просыпаться;eat|хӯрдан|есть;sleep|хобидан|спать","Use present simple for habits.","I wake up early."],
-["Clothes","shirt|курта|рубашка;shoes|пойафзол|обувь;hat|кулоҳ|шапка","Use these for nearby plural objects.","These are my shoes."],
-["Animals","cat|гурба|кошка;dog|саг|собака;bird|парранда|птица","Use can for ability.","A bird can fly."],
-["Town","shop|мағоза|магазин;park|боғ|парк;street|кӯча|улица","Use where to ask about places.","Where is the shop?"],
-["Weather","sunny|офтобӣ|солнечно;cold|хунук|холодно;rain|борон|дождь","Use it is to describe weather.","It is cold today."],
-["Travel","bus|автобус|автобус;train|қатора|поезд;ticket|чипта|билет","Use would like for polite requests.","I would like a ticket."]
-].map(u=>[u[0],u[1].split(";").map(w=>w.split("|")),u[2],u[3]]);
-let state={xp:0,done:[],lang:1};
-try{Object.assign(state,JSON.parse(localStorage.getItem("easyEnglish")||"{}"))}catch(e){}
-const app=document.getElementById("app");
-document.getElementById("lang").value=state.lang;
-function save(){try{localStorage.setItem("easyEnglish",JSON.stringify(state))}catch(e){}document.getElementById("xp").textContent="⭐ "+state.xp+" XP"}
-function changeLang(){state.lang=Number(document.getElementById("lang").value);home()}
-function home(){save();app.innerHTML='<article><h2>Welcome to Easy English!</h2><p>A1 Beginner</p><p>'+state.done.length+' / 36 activities completed</p><progress max="36" value="'+state.done.length+'"></progress></article>';units.forEach((u,i)=>{app.innerHTML+='<article><h2>'+(i+1)+'. '+u[0]+'</h2>'+["Vocabulary","Grammar","Practice"].map((s,j)=>'<button class="lesson" onclick="lesson('+i+','+j+')">'+(state.done.includes(i+"-"+j)?"✓ ":"○ ")+s+'</button>').join("")+'</article>'})}
-function speak(s){if("speechSynthesis" in window){let v=new SpeechSynthesisUtterance(s);v.lang="en-US";speechSynthesis.speak(v)}else alert("Audio unavailable")}
-function complete(i,j){let k=i+"-"+j;if(!state.done.includes(k)){state.done.push(k);state.xp+=10}home()}
-function lesson(i,j){let u=units[i];let c="";if(j===0)c=u[1].map((w,k)=>'<p><b>'+w[0]+'</b> — '+w[state.lang]+' <button onclick="speak(units['+i+'][1]['+k+'][0])">🔊</button></p>').join("");if(j===1)c='<p>'+u[2]+'</p><h3>'+u[3]+'</h3><button onclick="speak(units['+i+'][3])">Listen</button>';if(j===2)c='<p>'+(state.lang===0?"Type this word":"Translate into English")+'</p><h2>'+u[1][0][state.lang]+'</h2><input id="answer"><button onclick="check('+i+')">Check</button><p id="feedback"></p>';app.innerHTML='<article><h2>'+u[0]+'</h2>'+c+(j!==2?'<p><button class="primary" onclick="complete('+i+','+j+')">Complete +10 XP</button></p>':'')+'</article>'}
-function check(i){if(document.getElementById("answer").value.trim().toLowerCase()===units[i][1][0][0].toLowerCase())complete(i,2);else document.getElementById("feedback").textContent="Try again!"}
-let questions=[],position=0,score=0;
-function quiz(){questions=units.flatMap(u=>u[1]);position=0;score=0;next()}
-function next(){if(position>=questions.length){app.innerHTML='<article><h2>Quiz completed!</h2><p>'+score+' / '+questions.length+'</p><button onclick="home()">Home</button></article>';return}let w=questions[position];let options=[w,...questions.filter(x=>x!==w).sort(()=>Math.random()-.5).slice(0,2)].sort(()=>Math.random()-.5);app.innerHTML='<article><p>Question '+(position+1)+' / '+questions.length+'</p><h2>'+w[state.lang]+'</h2><div id="options"></div><p id="result"></p><button id="next" hidden onclick="position++;next()">Next</button></article>';options.forEach(o=>{let b=document.createElement("button");b.className="lesson";b.textContent=o[0];b.onclick=()=>{if(o===w){score++;state.xp++;save()}document.getElementById("result").textContent=o===w?"Correct!":"Answer: "+w[0];document.querySelectorAll("#options button").forEach(x=>x.disabled=true);document.getElementById("next").hidden=false};document.getElementById("options").appendChild(b)})}
-home();
-</script>
-</body>
-</html>
