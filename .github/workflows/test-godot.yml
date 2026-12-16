@@ -146,8 +146,43 @@ jobs:
         with:
           name: Godot-web-preview
           path: preview/
+      - name: Split oversized web package for GitHub Pages
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import json
+          root=Path('preview')
+          p=root/'index.pck'
+          if p.stat().st_size > 90000000:
+              names=[]
+              with p.open('rb') as f:
+                  while True:
+                      chunk=f.read(16000000)
+                      if not chunk: break
+                      name='package-%03d.bin'%len(names)
+                      (root/name).write_bytes(chunk)
+                      names.append(name)
+              p.unlink()
+              html=root/'index.html'
+              s=html.read_text()
+              hook="""<script>
+          (()=>{const parts=PARTS;const original=window.fetch.bind(window);
+          window.fetch=async function(input,init){
+          const url=typeof input==='string'?input:input.url||String(input);
+          if(!new URL(url,location.href).pathname.endsWith('/index.pck'))return original(input,init);
+          const chunks=await Promise.all(parts.map(async p=>{const r=await original(new URL(p,location.href));if(!r.ok)throw Error('Package download failed: '+p);return r.arrayBuffer();}));
+          const blob=new Blob(chunks);return new Response(blob,{headers:{'Content-Length':String(blob.size),'Content-Type':'application/octet-stream'}});
+          };})();
+          </script>""".replace('PARTS',json.dumps(names))
+              s=s.replace('<head>','<head>'+hook,1)
+              html.write_text(s)
+          for f in root.rglob('*'):
+              if f.is_file() and f.stat().st_size>95000000: raise RuntimeError('Oversized file: '+str(f))
+          PY
       - name: Publish standalone Godot preview
         run: |
+          mkdir -p godot-preview godot-diagnostic-13
+          rm -rf godot-preview godot-diagnostic-13
           mkdir -p godot-preview godot-diagnostic-13
           cp -a preview/. godot-preview/
           cp -a preview/. godot-diagnostic-13/
