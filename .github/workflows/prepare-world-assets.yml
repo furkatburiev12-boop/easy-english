@@ -20,11 +20,15 @@ jobs:
           for name,terms in [('grass',['grass']),('stone',['cobblestone','cobble']),('bark',['bark'])]:
               ids=[k for k in catalog if any(t in k.lower() for t in terms)]
               if not ids: raise RuntimeError(name)
-              for asset in ids[:10]:
+              for asset in ids:
                   files=json.loads(get('https://api.polyhaven.com/files/'+asset))
                   try:
-                      url=files['diff']['1k']['jpg']['url']
+                      maps=files.get('diff',files.get('Diffuse',{}))
+                      formats=maps.get('1k',maps.get('2k',{}))
+                      entry=next((formats[k] for k in ('jpg','jpeg','png') if k in formats),{})
+                      url=entry['url']
                   except KeyError:
+                      print(asset, 'available maps:', list(files), flush=True)
                       continue
                   data=get(url)
                   if len(data)<1000: continue
