@@ -68,6 +68,10 @@ jobs:
           test -s preview/index.wasm
       - name: Add visible browser diagnostics
         run: |
+          if ! command -v python3 >/dev/null 2>&1; then
+            apt-get update
+            apt-get install -y python3
+          fi
           python3 - <<'PY'
           from pathlib import Path
           p=Path('preview/index.html')
