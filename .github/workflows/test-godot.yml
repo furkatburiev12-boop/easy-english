@@ -14,6 +14,22 @@ jobs:
         run: |
           godot --headless --path godot --editor --import
           godot --headless --path godot --quit-after 10
+      - name: Install Godot 4.3 web export templates
+        run: |
+          set -eu
+          dest="$HOME/.local/share/godot/export_templates/4.3.stable"
+          mkdir -p "$dest"
+          if [ ! -f "$dest/web_nothreads_release.zip" ] || [ ! -f "$dest/web_nothreads_debug.zip" ]; then
+            existing=$(find /root /opt /usr/local /github -name web_nothreads_release.zip -print -quit 2>/dev/null || true)
+            if [ -n "$existing" ] && [ -f "$(dirname "$existing")/web_nothreads_debug.zip" ]; then
+              cp "$(dirname "$existing")"/web_nothreads_*.zip "$dest/"
+            else
+              curl -fL --retry 3 https://github.com/godotengine/godot-builds/releases/download/4.3-stable/Godot_v4.3-stable_export_templates.tpz -o /tmp/templates.tpz
+              unzip -j /tmp/templates.tpz 'templates/web_nothreads_*.zip' -d "$dest"
+            fi
+          fi
+          test -s "$dest/web_nothreads_release.zip"
+          test -s "$dest/web_nothreads_debug.zip"
       - name: Configure web export
         run: |
           cat > godot/export_presets.cfg <<'EOF'
