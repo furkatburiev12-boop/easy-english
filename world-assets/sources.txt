@@ -1,0 +1,3 @@
+grass: https://polyhaven.com/a/aerial_grass_rock (CC0)
+stone: https://polyhaven.com/a/cobblestone_01 (CC0)
+bark: https://polyhaven.com/a/bark_bluegum (CC0)
