@@ -5,6 +5,8 @@ var elapsed := 0.0
 var crowns: Array[MeshInstance3D] = []
 var crown_origins: Array[Vector3] = []
 var target_travel := 0.0
+var plants: Array[Node3D] = []
+var plant_origins: Array[Vector3] = []
 var water: Array[MeshInstance3D] = []
 var rng := RandomNumberGenerator.new()
 func material(c: Color, rough := 0.85) -> StandardMaterial3D:
@@ -28,6 +30,33 @@ func ball(p: Vector3, s: Vector3, m: Material):
 	return n
 func path_x(z: float) -> float:
 	return sin(z * 0.13) * 4.0
+func asset_at(path: String, p: Vector3, height: float) -> Node3D:
+	var packed := load(path) as PackedScene
+	if packed == null:
+		return null
+	var root := Node3D.new()
+	add_child(root)
+	var model := packed.instantiate() as Node3D
+	root.add_child(model)
+	var bounds := AABB()
+	var first := true
+	for item in model.find_children("*", "MeshInstance3D", true, false):
+		var mesh := item as MeshInstance3D
+		var b := mesh.global_transform * mesh.get_aabb()
+		if first:
+			bounds = b
+			first = false
+		else:
+			bounds = bounds.merge(b)
+	if first or bounds.size.y < 0.001:
+		root.queue_free()
+		return null
+	var factor := height / bounds.size.y
+	model.position = -Vector3(bounds.get_center().x,bounds.position.y,bounds.get_center().z)
+	root.scale = Vector3.ONE * factor
+	root.position = p
+	root.rotation.y = rng.randf_range(0,TAU)
+	return root
 func _ready():
 	rng.seed = 2026
 	var env := WorldEnvironment.new()
@@ -98,6 +127,11 @@ func _ready():
 	for i in range(65):
 		var z := rng.randf_range(-205,5)
 		var x := path_x(z)+ (1 if i%2==0 else -1)*rng.randf_range(4,17)
+		var real_tree := asset_at("res://nature/tree/model.gltf",Vector3(x,0,z),rng.randf_range(4.5,7.0)) if ResourceLoader.exists("res://nature/tree/model.gltf") else null
+		if real_tree != null:
+			plants.append(real_tree)
+			plant_origins.append(real_tree.rotation)
+			continue
 		var trunk := CylinderMesh.new()
 		trunk.top_radius = 0.12
 		trunk.bottom_radius = 0.3
@@ -109,6 +143,17 @@ func _ready():
 			var crown := ball(Vector3(x+cos(a)*radius,3.1+rng.randf_range(0,2.2),z+sin(a)*radius),Vector3(1.25,1.45,1.2),leaves[j%3])
 			crowns.append(crown)
 			crown_origins.append(crown.position)
+	for i in range(28):
+		var z := rng.randf_range(-42,3)
+		var x := path_x(z) + (1 if i%2==0 else -1)*rng.randf_range(3.0,8.0)
+		var plant := asset_at("res://nature/vegetation/model.gltf",Vector3(x,0,z),rng.randf_range(0.4,0.95))
+		if plant != null:
+			plants.append(plant)
+			plant_origins.append(plant.rotation)
+	for i in range(12):
+		var z := rng.randf_range(-42,2)
+		var x := path_x(z) + (1 if i%2==0 else -1)*rng.randf_range(3.4,12.0)
+		asset_at("res://nature/rock/model.gltf",Vector3(x,0,z),rng.randf_range(0.5,2.0))
 	var mountain := material(Color("#667b75"))
 	for i in range(10):
 		var peak := CylinderMesh.new()
@@ -168,6 +213,8 @@ func _process(delta):
 		update_camera()
 	for i in range(crowns.size()):
 		crowns[i].position = crown_origins[i] + Vector3(sin(elapsed*1.6+crown_origins[i].z*0.3)*0.09,0,cos(elapsed*1.2+i*0.2)*0.04)
+	for i in range(plants.size()):
+		plants[i].rotation.z = plant_origins[i].z + sin(elapsed*1.5+i)*0.012
 	for drop in water:
 		drop.position.y -= delta*5
 		if drop.position.y < 0:
