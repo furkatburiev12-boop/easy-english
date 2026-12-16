@@ -1,0 +1,36 @@
+name: Test Godot 3D world
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    container:
+      image: barichello/godot-ci:4.3
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate project
+        run: |
+          godot --headless --path godot --editor --import
+          godot --headless --path godot --quit-after 10
+      - name: Configure web export
+        run: |
+          cat > godot/export_presets.cfg <<'EOF'
+          [preset.0]
+          name="Web"
+          platform="Web"
+          runnable=true
+          export_filter="all_resources"
+          export_path="../preview/index.html"
+          [preset.0.options]
+          variant/thread_support=false
+          vram_texture_compression/for_desktop=true
+          vram_texture_compression/for_mobile=true
+          EOF
+          mkdir -p preview
+          godot --headless --path godot --export-release Web ../preview/index.html
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Godot-web-preview
+          path: preview/
