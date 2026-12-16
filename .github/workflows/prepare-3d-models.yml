@@ -20,6 +20,13 @@ jobs:
           sources=[]
           for role,terms in [('tree',['tree']),('rock',['rock','boulder']),('vegetation',['fern','plant','grass'])]:
               ids=[k for k in catalog if any(t in k.lower() for t in terms)]
+              if role=='tree':
+                  ids=[k for k in ids if not any(t in k.lower() for t in ('dead','trunk','stump','bark','log','branch'))]
+              if role=='rock':
+                  ids=[k for k in ids if not any(t in k.lower() for t in ('chair','rocket','rocking'))]
+              if role=='vegetation':
+                  ids.sort(key=lambda k: ('fern' not in k.lower(), 'grass' not in k.lower()))
+              print(role, 'candidates:', ids, flush=True)
               found=False
               for asset in ids:
                   try:
@@ -54,7 +61,7 @@ jobs:
                       if found: break
                   except Exception as e:
                       print(asset,str(e),flush=True)
-              if not found: print('No compatible model for '+role,flush=True)
+              if not found: raise RuntimeError('No compatible model for '+role)
           (root/'sources.txt').write_text('\n'.join(sources)+'\n')
           if not sources: raise RuntimeError('No compatible models downloaded')
           print('\n'.join(sources))
