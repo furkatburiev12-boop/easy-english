@@ -1,0 +1,109 @@
+extends Node3D
+var camera: Camera3D
+var travel := 0.0
+var water: Array[MeshInstance3D] = []
+var rng := RandomNumberGenerator.new()
+func material(c: Color, rough := 0.85) -> StandardMaterial3D:
+	var m := StandardMaterial3D.new()
+	m.albedo_color = c
+	m.roughness = rough
+	return m
+func mesh_at(mesh: Mesh, p: Vector3, m: Material) -> MeshInstance3D:
+	var n := MeshInstance3D.new()
+	n.mesh = mesh
+	n.position = p
+	n.material_override = m
+	add_child(n)
+	return n
+func ball(p: Vector3, s: Vector3, m: Material):
+	var n := mesh_at(SphereMesh.new(), p, m)
+	n.scale = s
+	return n
+func path_x(z: float) -> float:
+	return sin(z * 0.13) * 4.0
+func _ready():
+	rng.seed = 2026
+	var env := WorldEnvironment.new()
+	env.environment = Environment.new()
+	env.environment.background_mode = Environment.BG_COLOR
+	env.environment.background_color = Color("#a4d8ef")
+	env.environment.ambient_light_source = Environment.AMBIENT_SOURCE_COLOR
+	env.environment.ambient_light_color = Color("#d6e8ff")
+	env.environment.ambient_light_energy = 0.65
+	add_child(env)
+	var sun := DirectionalLight3D.new()
+	sun.rotation_degrees = Vector3(-48,-35,0)
+	sun.shadow_enabled = true
+	add_child(sun)
+	var grass := material(Color("#527d32"))
+	var ground := BoxMesh.new()
+	ground.size = Vector3(100,0.5,260)
+	mesh_at(ground,Vector3(0,-0.3,-100),grass)
+	var gold := material(Color("#e8b74c"),0.35)
+	var purple := material(Color("#8051bb"))
+	for i in range(440):
+		var z := -float(i)*0.48
+		var x := path_x(z)
+		var angle := atan(cos(z*0.13)*0.52)
+		for j in range(5):
+			var tile := BoxMesh.new()
+			tile.size = Vector3(0.77,0.15,0.47)
+			var n := mesh_at(tile,Vector3(x+(j-2)*0.78,0.04,z),purple)
+			n.rotation.y = angle
+		for side in [-1,1]:
+			var edge := BoxMesh.new()
+			edge.size = Vector3(0.19,0.22,0.49)
+			mesh_at(edge,Vector3(x+side*2.05,0.1,z),gold).rotation.y = angle
+		if i%20 == 8:
+			var base := CylinderMesh.new()
+			base.top_radius = 0.8
+			base.bottom_radius = 0.95
+			base.height = 0.35
+			mesh_at(base,Vector3(x,0.25,z),gold)
+			var top := CylinderMesh.new()
+			top.top_radius = 0.72
+			top.bottom_radius = 0.8
+			top.height = 0.28
+			mesh_at(top,Vector3(x,0.55,z),purple)
+	var bark := material(Color("#62432c"))
+	var leaves := [material(Color("#285b29")),material(Color("#407c32")),material(Color("#65963d"))]
+	for i in range(130):
+		var z := rng.randf_range(-205,5)
+		var x := path_x(z)+ (1 if i%2==0 else -1)*rng.randf_range(4,17)
+		var trunk := CylinderMesh.new()
+		trunk.top_radius = 0.12
+		trunk.bottom_radius = 0.3
+		trunk.height = 3.0
+		mesh_at(trunk,Vector3(x,1.5,z),bark)
+		for j in range(6):
+			ball(Vector3(x+rng.randf_range(-1,1),3+rng.randf_range(0,2),z+rng.randf_range(-1,1)),Vector3(2,2,2),leaves[j%3])
+	var rock := material(Color("#69746d"))
+	for i in range(18):
+		ball(Vector3(13+rng.randf_range(-2,2),rng.randf_range(0,6),-22+rng.randf_range(-4,4)),Vector3(5,6,5),rock)
+	var blue := material(Color("#55cce8"),0.2)
+	for i in range(45):
+		var drop := ball(Vector3(10+rng.randf_range(-0.8,0.8),rng.randf_range(0,7),-20),Vector3(0.15,0.8,0.15),blue)
+		water.append(drop)
+	ball(Vector3(10,0,-19),Vector3(7,0.25,5),blue)
+	camera = Camera3D.new()
+	add_child(camera)
+	camera.current = true
+	update_camera()
+func update_camera():
+	camera.position = Vector3(path_x(-travel)*0.4,7,5-travel)
+	camera.look_at(Vector3(path_x(-travel-12)*0.4,0,-travel-12))
+func _input(event):
+	if event is InputEventScreenDrag:
+		travel = clampf(travel-event.relative.y*0.035,0,185)
+		update_camera()
+	elif event is InputEventMouseButton and event.pressed:
+		if event.button_index == MOUSE_BUTTON_WHEEL_DOWN:
+			travel = minf(185,travel+2)
+		elif event.button_index == MOUSE_BUTTON_WHEEL_UP:
+			travel = maxf(0,travel-2)
+		update_camera()
+func _process(delta):
+	for drop in water:
+		drop.position.y -= delta*5
+		if drop.position.y < 0:
+			drop.position.y = 7
