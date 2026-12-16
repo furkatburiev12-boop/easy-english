@@ -16,7 +16,10 @@ func mesh_at(mesh: Mesh, p: Vector3, m: Material) -> MeshInstance3D:
 	add_child(n)
 	return n
 func ball(p: Vector3, s: Vector3, m: Material):
-	var n := mesh_at(SphereMesh.new(), p, m)
+	var sphere := SphereMesh.new()
+	sphere.radial_segments = 12
+	sphere.rings = 6
+	var n := mesh_at(sphere, p, m)
 	n.scale = s
 	return n
 func path_x(z: float) -> float:
@@ -33,7 +36,7 @@ func _ready():
 	add_child(env)
 	var sun := DirectionalLight3D.new()
 	sun.rotation_degrees = Vector3(-48,-35,0)
-	sun.shadow_enabled = true
+	sun.shadow_enabled = false
 	add_child(sun)
 	var grass := material(Color("#527d32"))
 	var ground := BoxMesh.new()
@@ -41,20 +44,20 @@ func _ready():
 	mesh_at(ground,Vector3(0,-0.3,-100),grass)
 	var gold := material(Color("#e8b74c"),0.35)
 	var purple := material(Color("#8051bb"))
-	for i in range(440):
-		var z := -float(i)*0.48
+	for i in range(220):
+		var z := -float(i)*0.96
 		var x := path_x(z)
 		var angle := atan(cos(z*0.13)*0.52)
 		for j in range(5):
 			var tile := BoxMesh.new()
-			tile.size = Vector3(0.77,0.15,0.47)
+			tile.size = Vector3(0.77,0.15,0.95)
 			var n := mesh_at(tile,Vector3(x+(j-2)*0.78,0.04,z),purple)
 			n.rotation.y = angle
 		for side in [-1,1]:
 			var edge := BoxMesh.new()
-			edge.size = Vector3(0.19,0.22,0.49)
+			edge.size = Vector3(0.19,0.22,0.97)
 			mesh_at(edge,Vector3(x+side*2.05,0.1,z),gold).rotation.y = angle
-		if i%20 == 8:
+		if i%10 == 4:
 			var base := CylinderMesh.new()
 			base.top_radius = 0.8
 			base.bottom_radius = 0.95
@@ -67,7 +70,7 @@ func _ready():
 			mesh_at(top,Vector3(x,0.55,z),purple)
 	var bark := material(Color("#62432c"))
 	var leaves := [material(Color("#285b29")),material(Color("#407c32")),material(Color("#65963d"))]
-	for i in range(130):
+	for i in range(65):
 		var z := rng.randf_range(-205,5)
 		var x := path_x(z)+ (1 if i%2==0 else -1)*rng.randf_range(4,17)
 		var trunk := CylinderMesh.new()
@@ -75,7 +78,7 @@ func _ready():
 		trunk.bottom_radius = 0.3
 		trunk.height = 3.0
 		mesh_at(trunk,Vector3(x,1.5,z),bark)
-		for j in range(6):
+		for j in range(4):
 			ball(Vector3(x+rng.randf_range(-1,1),3+rng.randf_range(0,2),z+rng.randf_range(-1,1)),Vector3(2,2,2),leaves[j%3])
 	var rock := material(Color("#69746d"))
 	for i in range(18):
