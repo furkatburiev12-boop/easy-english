@@ -36,9 +36,25 @@ func _ready():
 	add_child(env)
 	var sun := DirectionalLight3D.new()
 	sun.rotation_degrees = Vector3(-48,-35,0)
-	sun.shadow_enabled = false
+	sun.shadow_enabled = true
+	sun.directional_shadow_max_distance = 45.0
+	sun.light_energy = 1.15
 	add_child(sun)
 	var grass := material(Color("#527d32"))
+	var noise := FastNoiseLite.new()
+	noise.frequency = 0.12
+	var tex := NoiseTexture2D.new()
+	tex.width = 256
+	tex.height = 256
+	tex.seamless = true
+	tex.noise = noise
+	var gradient := Gradient.new()
+	gradient.colors = PackedColorArray([Color("#315a20"), Color("#83a84b")])
+	tex.color_ramp = gradient
+	grass.albedo_color = Color.WHITE
+	grass.albedo_texture = tex
+	grass.uv1_triplanar = true
+	grass.uv1_scale = Vector3(0.6,0.6,0.6)
 	var ground := BoxMesh.new()
 	ground.size = Vector3(100,0.5,260)
 	mesh_at(ground,Vector3(0,-0.3,-100),grass)
@@ -51,7 +67,8 @@ func _ready():
 		for j in range(5):
 			var tile := BoxMesh.new()
 			tile.size = Vector3(0.77,0.15,0.95)
-			var n := mesh_at(tile,Vector3(x+(j-2)*0.78,0.04,z),purple)
+			var stone := material(Color("#8051bb").lightened(rng.randf_range(0,0.13)))
+			var n := mesh_at(tile,Vector3(x+(j-2)*0.78,0.04,z),stone)
 			n.rotation.y = angle
 		for side in [-1,1]:
 			var edge := BoxMesh.new()
@@ -68,6 +85,10 @@ func _ready():
 			top.bottom_radius = 0.8
 			top.height = 0.28
 			mesh_at(top,Vector3(x,0.55,z),purple)
+			var jewel := material(Color("#fff0a0"),0.25)
+			var marker := BoxMesh.new()
+			marker.size = Vector3(0.65,0.18,0.48)
+			mesh_at(marker,Vector3(x,0.81,z),jewel).rotation.y = angle
 	var bark := material(Color("#62432c"))
 	var leaves := [material(Color("#285b29")),material(Color("#407c32")),material(Color("#65963d"))]
 	for i in range(65):
@@ -80,6 +101,14 @@ func _ready():
 		mesh_at(trunk,Vector3(x,1.5,z),bark)
 		for j in range(4):
 			ball(Vector3(x+rng.randf_range(-1,1),3+rng.randf_range(0,2),z+rng.randf_range(-1,1)),Vector3(2,2,2),leaves[j%3])
+	var mountain := material(Color("#667b75"))
+	for i in range(10):
+		var peak := CylinderMesh.new()
+		peak.top_radius = 0.8
+		peak.bottom_radius = 12.0
+		peak.height = rng.randf_range(13,24)
+		peak.radial_segments = 9
+		mesh_at(peak,Vector3((-1 if i%2==0 else 1)*24,peak.height*0.35,-float(i)*7-10),mountain)
 	var rock := material(Color("#69746d"))
 	for i in range(18):
 		ball(Vector3(13+rng.randf_range(-2,2),rng.randf_range(0,6),-22+rng.randf_range(-4,4)),Vector3(5,6,5),rock)
