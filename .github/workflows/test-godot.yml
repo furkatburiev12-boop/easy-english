@@ -10,6 +10,11 @@ jobs:
       image: barichello/godot-ci:4.3
     steps:
       - uses: actions/checkout@v4
+      - name: Reduce preview scene and instrument startup
+        run: |
+          sed -i 's/range(220)/range(48)/; s/range(65)/range(12)/; s/range(45)/range(12)/; s/range(18)/range(6)/; s/-205,5/-42,5/; s/185/32/g' godot/world.gd
+          sed -i '/func _ready():/a\	print("WORLD_READY_BEGIN")' godot/world.gd
+          sed -i '/camera.current = true/a\	print("WORLD_CAMERA_READY")' godot/world.gd
       - name: Validate project
         run: |
           godot --headless --path godot --editor --import
@@ -76,18 +81,19 @@ jobs:
           from pathlib import Path
           p=Path('preview/index.html')
           s=p.read_text()
-          panel='<div id="diagnostic" style="position:fixed;top:0;left:0;right:0;z-index:99999;background:#30205c;color:white;padding:12px;font:14px sans-serif">Easy English diagnostic 7: preparing engine...</div>'
+          panel='<div id="diagnostic" style="position:fixed;top:0;left:0;right:0;z-index:99999;background:#30205c;color:white;padding:12px;font:14px sans-serif">Easy English diagnostic 8: preparing engine...</div>'
           script="""<script>
           const diag = document.getElementById('diagnostic');
-          function report(t){diag.textContent='Easy English diagnostic 7: '+t;}
+          function report(t){diag.textContent='Easy English diagnostic 8: '+t;}
           window.addEventListener('error',e=>report(e.message || 'Resource failed: '+(e.target.src||e.target.href||'unknown')),true);
           window.addEventListener('unhandledrejection',e=>report(String(e.reason)));
           let gl = document.createElement('canvas').getContext('webgl2');
           report(gl?'WebGL2 available; loading 35 MB engine':'WebGL2 unavailable');
           if(gl){let ext=gl.getExtension('WEBGL_lose_context');if(ext)ext.loseContext();}
           </script>"""
-          s=s.replace('<script src="index.js"></script>',panel+script+'<script src="index.js?v=7"></script>')
-          s=s.replace('setStatusMode(\'hidden\');','setStatusMode(\'hidden\'); report("Engine started; waiting for scene");')
+          s=s.replace('<script src="index.js"></script>',panel+script+'<script src="index.js?v=8"></script>')
+          s=s.replace('setStatusMode(\'hidden\');','setStatusMode(\'hidden\'); if(!diag.textContent.includes("WORLD_")) report("Engine started; waiting for scene");')
+          s=s.replace("'onProgress': function", "'onPrint': function(t){if(String(t).includes('WORLD_')) report(t);}, 'onPrintError': function(t){report(t);}, 'onProgress': function")
           s=s.replace('console.error(err);','console.error(err); report(String(err));')
           s=s.replace('statusProgress.value = current;','statusProgress.value = current; report("Downloading "+Math.round(current/total*100)+"%");')
           s=s.replace('"ensureCrossOriginIsolationHeaders":true','"ensureCrossOriginIsolationHeaders":false')
@@ -99,13 +105,13 @@ jobs:
           path: preview/
       - name: Publish standalone Godot preview
         run: |
-          mkdir -p godot-preview godot-diagnostic-7
+          mkdir -p godot-preview godot-diagnostic-8
           cp -a preview/. godot-preview/
-          cp -a preview/. godot-diagnostic-7/
+          cp -a preview/. godot-diagnostic-8/
           git config --global --add safe.directory "$GITHUB_WORKSPACE"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -f godot-preview godot-diagnostic-7
+          git add -f godot-preview godot-diagnostic-8
           if ! git diff --cached --quiet; then
             git commit -m "Publish Godot 3D browser preview"
             git push origin HEAD:main
