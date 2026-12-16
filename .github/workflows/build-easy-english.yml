@@ -101,6 +101,20 @@ jobs:
           p.write_text(s[:pos]+css+s[pos:])
           PY
           sed -i 's/versionCode 177/versionCode 180/; s/versionName "17.7"/versionName "18.0"/' android-build/app/build.gradle
+      - name: Landscape and stone road 18.1
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          p=Path('android-build/app/src/main/assets/index.html')
+          s=p.read_text().replace('Easy English 18.0','Easy English 18.1')
+          css="<style>.land180{background:transparent!important}.scenery180{position:absolute;inset:0;pointer-events:none}.scenery180 svg{width:100%;height:100%;display:block}.road180{z-index:1;filter:drop-shadow(0 3px 2px #163b3455)}.stop180 .platform180{background:radial-gradient(ellipse at 32% 18%,#d6b8ff 0%,#9b5cf0 28%,#6c2bc1 67%,#492183 100%);border:4px solid #f3d17a;box-shadow:inset 0 3px 5px #fff7,0 8px 0 #503078,0 11px 0 #d3a64d,0 16px 12px #15362966}.stop180 .done180{background:radial-gradient(ellipse at 30% 20%,#a9f5bb,#32a46b 65%,#176442)}.sign180{background:linear-gradient(#fff6d7,#e6c48b);border:2px solid #b28a4e}.stop180 span{background:linear-gradient(#fffdf4,#f1e1c3)}body:not(.world177) main article{border-radius:22px;box-shadow:0 5px 0 #6e459344,0 12px 24px #35204a22}body:not(.world177) main article button:not(:disabled){border-radius:15px;box-shadow:0 3px 0 #48247766}</style>"
+          js="const home181=home;home=function(){home181();let road=app.querySelector('.road180');if(!road)return;road.insertAdjacentHTML('afterbegin','<defs><pattern id=\"stone181\" width=\"32\" height=\"24\" patternUnits=\"userSpaceOnUse\"><rect width=\"32\" height=\"24\" fill=\"#9d82c0\"/><path d=\"M0 0H32 M0 12H32 M0 24H32 M16 0V12 M8 12V24\" stroke=\"#70578f\" stroke-width=\"1.3\"/><path d=\"M2 2H14 M18 2H30 M10 14H30\" stroke=\"#c7b4df\" stroke-width=\"1.4\"/></pattern></defs>');let paths=road.querySelectorAll(':scope > path');paths[1].setAttribute('stroke','url(#stone181)');paths[2].setAttribute('stroke','none');app.querySelectorAll('.land180').forEach((land,n)=>{let scenery=land.querySelector('.scenery180');scenery.innerHTML='';let colors=[['#397d48','#75b65a'],['#276c65','#65b49c'],['#487b93','#a6c9d2'],['#8a8245','#c5bd65']][Math.floor(n/2)%4];let svg='<svg viewBox=\"0 0 360 1040\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><defs><radialGradient id=\"grass'+n+'\"><stop stop-color=\"'+colors[1]+'\"/><stop offset=\"1\" stop-color=\"'+colors[0]+'\"/></radialGradient></defs><rect width=\"360\" height=\"1040\" fill=\"url(#grass'+n+')\"/>';for(let j=0;j<24;j++){let y=25+j*43,x=(j%2?18:342)+Math.sin(j*7+n)*12;svg+='<ellipse cx=\"'+x+'\" cy=\"'+(y+18)+'\" rx=\"23\" ry=\"8\" fill=\"#173e32\" opacity=\".25\"/><path d=\"M'+x+' '+(y+16)+'v-24\" stroke=\"#81512f\" stroke-width=\"7\"/><path d=\"M'+x+' '+(y-32)+'l-21 32h42z\" fill=\"#245e42\"/><path d=\"M'+x+' '+(y-42)+'l-17 30h34z\" fill=\"#388b50\"/><path d=\"M'+x+' '+(y-49)+'l-11 23h22z\" fill=\"#70bc67\"/>'}for(let j=0;j<5;j++){let x=j%2?35:325,y=180+j*170;svg+='<ellipse cx=\"'+x+'\" cy=\"'+y+'\" rx=\"28\" ry=\"15\" fill=\"#a8cf78\" opacity=\".5\"/><circle cx=\"'+(x-9)+'\" cy=\"'+y+'\" r=\"3\" fill=\"#f7d86e\"/><circle cx=\"'+(x+7)+'\" cy=\"'+(y+4)+'\" r=\"4\" fill=\"#f4b6db\"/>'}let x=n%2?24:300,y=400;svg+='<g transform=\"translate('+x+' '+y+')\"><ellipse cx=\"18\" cy=\"53\" rx=\"30\" ry=\"10\" fill=\"#234b39\" opacity=\".35\"/><rect x=\"0\" y=\"12\" width=\"38\" height=\"40\" rx=\"3\" fill=\"#e9c88f\"/><path d=\"M-8 15L19 -9 46 15Z\" fill=\"#854e62\"/><path d=\"M19 -9L46 15H29Z\" fill=\"#59374c\"/><rect x=\"14\" y=\"30\" width=\"11\" height=\"22\" rx=\"3\" fill=\"#76503a\"/><rect x=\"3\" y=\"21\" width=\"9\" height=\"10\" fill=\"#b7e9f5\"/></g>';if(n%3===1)svg+='<path d=\"M0 640Q55 680 0 750V830Q85 720 0 600Z\" fill=\"#66c5db\" stroke=\"#c7f0e9\" stroke-width=\"4\"/>';if(n%3===2)svg+='<g transform=\"translate(285 650)\"><path d=\"M0 65L25 0 48 65Z\" fill=\"#788ba2\"/><path d=\"M25 0L12 34 25 27 36 34Z\" fill=\"#f2f4f4\"/></g>';scenery.innerHTML=svg+'</svg>'})};home();"
+          pos=s.rfind('</script>')
+          s=s[:pos]+js+s[pos:]
+          pos=s.index('</style>')+len('</style>')
+          p.write_text(s[:pos]+css+s[pos:])
+          PY
+          sed -i 's/versionCode 180/versionCode 181/; s/versionName "18.0"/versionName "18.1"/' android-build/app/build.gradle
       - name: Restore permanent signing key
         env:
           KEY: ${{ secrets.EASY_ENGLISH_KEYSTORE }}
@@ -118,5 +132,5 @@ jobs:
           grep -qi 9982591ac52f15929038392117001c12c6d79f3c32e3aff96921301b20a2bf61 /tmp/easy-cert.txt
       - uses: actions/upload-artifact@v4
         with:
-          name: Easy-English-18.0-APK
+          name: Easy-English-18.1-APK
           path: android-build/app/build/outputs/apk/debug/app-debug.apk
