@@ -10,11 +10,25 @@ jobs:
       image: barichello/godot-ci:4.3
     steps:
       - uses: actions/checkout@v4
-      - name: Reduce preview scene and instrument startup
+      - name: Isolate renderer with static scene
         run: |
-          sed -i 's/range(220)/range(48)/; s/range(65)/range(12)/; s/range(45)/range(12)/; s/range(18)/range(6)/; s/-205,5/-42,5/; s/185/32/g' godot/world.gd
-          sed -i '/func _ready():/a\	print("WORLD_READY_BEGIN")' godot/world.gd
-          sed -i '/camera.current = true/a\	print("WORLD_CAMERA_READY")' godot/world.gd
+          cat > godot/world.tscn <<'EOF'
+          [gd_scene load_steps=3 format=3]
+          [sub_resource type="StandardMaterial3D" id="Material"]
+          shading_mode = 0
+          albedo_color = Color(0.65, 0.2, 0.95, 1)
+          [sub_resource type="BoxMesh" id="Box"]
+          material = SubResource("Material")
+          size = Vector3(2, 2, 2)
+          [node name="World" type="Node3D"]
+          [node name="Cube" type="MeshInstance3D" parent="."]
+          mesh = SubResource("Box")
+          rotation = Vector3(0.3, 0.5, 0)
+          [node name="Camera" type="Camera3D" parent="."]
+          position = Vector3(0, 0, 6)
+          current = true
+          EOF
+          rm godot/world.gd
       - name: Validate project
         run: |
           godot --headless --path godot --editor --import
@@ -68,9 +82,10 @@ jobs:
           vram_texture_compression/for_mobile=true
           EOF
           mkdir -p preview
-          godot --headless --verbose --path godot --export-release Web "$GITHUB_WORKSPACE/preview/index.html"
+          godot --headless --verbose --path godot --export-debug Web "$GITHUB_WORKSPACE/preview/index.html"
           test -s preview/index.html
           test -s preview/index.wasm
+          test -s preview/index.pck
       - name: Add visible browser diagnostics
         run: |
           if ! command -v python3 >/dev/null 2>&1; then
@@ -81,18 +96,20 @@ jobs:
           from pathlib import Path
           p=Path('preview/index.html')
           s=p.read_text()
-          panel='<div id="diagnostic" style="position:fixed;top:0;left:0;right:0;z-index:99999;background:#30205c;color:white;padding:12px;font:14px sans-serif">Easy English diagnostic 8: preparing engine...</div>'
+          panel='<div id="diagnostic" style="position:fixed;top:0;left:0;right:0;z-index:99999;background:#30205c;color:white;padding:12px;font:14px sans-serif">Easy English diagnostic 9: preparing engine...</div>'
           script="""<script>
           const diag = document.getElementById('diagnostic');
-          function report(t){diag.textContent='Easy English diagnostic 8: '+t;}
+          function report(t){diag.textContent='Easy English diagnostic 9: '+t;}
           window.addEventListener('error',e=>report(e.message || 'Resource failed: '+(e.target.src||e.target.href||'unknown')),true);
           window.addEventListener('unhandledrejection',e=>report(String(e.reason)));
           let gl = document.createElement('canvas').getContext('webgl2');
           report(gl?'WebGL2 available; loading 35 MB engine':'WebGL2 unavailable');
           if(gl){let ext=gl.getExtension('WEBGL_lose_context');if(ext)ext.loseContext();}
           </script>"""
-          s=s.replace('<script src="index.js"></script>',panel+script+'<script src="index.js?v=8"></script>')
+          s=s.replace('<script src="index.js"></script>',panel+script+'<script src="index.js?v=9"></script>')
           s=s.replace('setStatusMode(\'hidden\');','setStatusMode(\'hidden\'); if(!diag.textContent.includes("WORLD_")) report("Engine started; waiting for scene");')
+          s=s.replace('const GODOT_CONFIG = ', 'const GODOT_CONFIG = ')
+          s=s.replace('const engine = new Engine(GODOT_CONFIG);', 'GODOT_CONFIG.onPrint = function(t){report(String(t));}; GODOT_CONFIG.onPrintError = function(t){report(String(t));}; const engine = new Engine(GODOT_CONFIG);')
           s=s.replace("'onProgress': function", "'onPrint': function(t){if(String(t).includes('WORLD_')) report(t);}, 'onPrintError': function(t){report(t);}, 'onProgress': function")
           s=s.replace('console.error(err);','console.error(err); report(String(err));')
           s=s.replace('statusProgress.value = current;','statusProgress.value = current; report("Downloading "+Math.round(current/total*100)+"%");')
@@ -105,13 +122,13 @@ jobs:
           path: preview/
       - name: Publish standalone Godot preview
         run: |
-          mkdir -p godot-preview godot-diagnostic-8
+          mkdir -p godot-preview godot-diagnostic-9
           cp -a preview/. godot-preview/
-          cp -a preview/. godot-diagnostic-8/
+          cp -a preview/. godot-diagnostic-9/
           git config --global --add safe.directory "$GITHUB_WORKSPACE"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -f godot-preview godot-diagnostic-8
+          git add -f godot-preview godot-diagnostic-9
           if ! git diff --cached --quiet; then
             git commit -m "Publish Godot 3D browser preview"
             git push origin HEAD:main
