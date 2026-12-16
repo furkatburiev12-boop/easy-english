@@ -1,6 +1,10 @@
 extends Node3D
 var camera: Camera3D
 var travel := 0.0
+var elapsed := 0.0
+var crowns: Array[MeshInstance3D] = []
+var crown_origins: Array[Vector3] = []
+var target_travel := 0.0
 var water: Array[MeshInstance3D] = []
 var rng := RandomNumberGenerator.new()
 func material(c: Color, rough := 0.85) -> StandardMaterial3D:
@@ -32,13 +36,13 @@ func _ready():
 	env.environment.background_color = Color("#a4d8ef")
 	env.environment.ambient_light_source = Environment.AMBIENT_SOURCE_COLOR
 	env.environment.ambient_light_color = Color("#d6e8ff")
-	env.environment.ambient_light_energy = 0.65
+	env.environment.ambient_light_energy = 0.45
 	add_child(env)
 	var sun := DirectionalLight3D.new()
 	sun.rotation_degrees = Vector3(-48,-35,0)
 	sun.shadow_enabled = true
 	sun.directional_shadow_max_distance = 45.0
-	sun.light_energy = 1.15
+	sun.light_energy = 0.85
 	add_child(sun)
 	var grass := material(Color("#527d32"))
 	var noise := FastNoiseLite.new()
@@ -99,8 +103,12 @@ func _ready():
 		trunk.bottom_radius = 0.3
 		trunk.height = 3.0
 		mesh_at(trunk,Vector3(x,1.5,z),bark)
-		for j in range(4):
-			ball(Vector3(x+rng.randf_range(-1,1),3+rng.randf_range(0,2),z+rng.randf_range(-1,1)),Vector3(2,2,2),leaves[j%3])
+		for j in range(15):
+			var a := float(j)*2.399
+			var radius := rng.randf_range(0.25,1.3)
+			var crown := ball(Vector3(x+cos(a)*radius,3.1+rng.randf_range(0,2.2),z+sin(a)*radius),Vector3(1.25,1.45,1.2),leaves[j%3])
+			crowns.append(crown)
+			crown_origins.append(crown.position)
 	var mountain := material(Color("#667b75"))
 	for i in range(10):
 		var peak := CylinderMesh.new()
@@ -113,6 +121,25 @@ func _ready():
 	for i in range(18):
 		ball(Vector3(13+rng.randf_range(-2,2),rng.randf_range(0,6),-22+rng.randf_range(-4,4)),Vector3(5,6,5),rock)
 	var blue := material(Color("#55cce8"),0.2)
+	var flow := Shader.new()
+	flow.code = """shader_type spatial;
+render_mode cull_disabled;
+void fragment(){
+	float streak = sin(UV.x*95.0 + sin(UV.y*13.0+TIME*2.0)*1.4);
+	float ripple = sin(UV.y*42.0+TIME*8.0+UV.x*8.0);
+	ALBEDO = mix(vec3(0.05,0.34,0.48),vec3(0.75,0.94,1.0),smoothstep(0.1,0.9,streak*0.65+ripple*0.35));
+	ROUGHNESS = 0.22;
+	SPECULAR = 0.7;
+}
+"""
+	var flowing := ShaderMaterial.new()
+	flowing.shader = flow
+	var fall := QuadMesh.new()
+	fall.size = Vector2(2.3,6.5)
+	mesh_at(fall,Vector3(10,3.25,-18.8),flowing)
+	var pool := PlaneMesh.new()
+	pool.size = Vector2(6,5)
+	mesh_at(pool,Vector3(10,0.16,-17),flowing)
 	for i in range(45):
 		var drop := ball(Vector3(10+rng.randf_range(-0.8,0.8),rng.randf_range(0,7),-20),Vector3(0.15,0.8,0.15),blue)
 		water.append(drop)
@@ -126,15 +153,21 @@ func update_camera():
 	camera.look_at(Vector3(path_x(-travel-12)*0.4,0,-travel-12))
 func _input(event):
 	if event is InputEventScreenDrag:
-		travel = clampf(travel-event.relative.y*0.035,0,185)
+		target_travel = clampf(target_travel-event.relative.y*0.035,0,185)
 		update_camera()
 	elif event is InputEventMouseButton and event.pressed:
 		if event.button_index == MOUSE_BUTTON_WHEEL_DOWN:
-			travel = minf(185,travel+2)
+			target_travel = minf(185,target_travel+2)
 		elif event.button_index == MOUSE_BUTTON_WHEEL_UP:
-			travel = maxf(0,travel-2)
+			target_travel = maxf(0,target_travel-2)
 		update_camera()
 func _process(delta):
+	elapsed += delta
+	if absf(travel-target_travel) > 0.005:
+		travel = lerpf(travel,target_travel,minf(delta*7.0,1.0))
+		update_camera()
+	for i in range(crowns.size()):
+		crowns[i].position = crown_origins[i] + Vector3(sin(elapsed*1.6+crown_origins[i].z*0.3)*0.09,0,cos(elapsed*1.2+i*0.2)*0.04)
 	for drop in water:
 		drop.position.y -= delta*5
 		if drop.position.y < 0:
