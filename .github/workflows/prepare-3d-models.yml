@@ -1,0 +1,68 @@
+name: Prepare detailed 3D models
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  models:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download and validate CC0 models
+        run: |
+          python3 - <<'PY'
+          import urllib.request,json,pathlib,struct
+          root=pathlib.Path('world-assets/models')
+          root.mkdir(parents=True,exist_ok=True)
+          def get(url):
+              return urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'EasyEnglishAssetBuilder/1.0'}),timeout=120).read()
+          catalog=json.loads(get('https://api.polyhaven.com/assets?t=models'))
+          sources=[]
+          for role,terms in [('tree',['tree']),('rock',['rock','boulder']),('vegetation',['fern','plant','grass'])]:
+              ids=[k for k in catalog if any(t in k.lower() for t in terms)]
+              found=False
+              for asset in ids:
+                  try:
+                      files=json.loads(get('https://api.polyhaven.com/files/'+asset))
+                      variants=files.get('gltf',{})
+                      for res in ('1k','2k'):
+                          entry=variants.get(res,{}).get('gltf',{})
+                          if not entry.get('url'): continue
+                          raw=get(entry['url'])
+                          model=json.loads(raw)
+                          deps=entry.get('include',{})
+                          if not isinstance(deps,dict): continue
+                          total=0
+                          for d in deps.values():
+                              if isinstance(d,dict): total+=d.get('size',0)
+                          if total>25000000: continue
+                          folder=root/role
+                          folder.mkdir(exist_ok=True)
+                          from urllib.parse import urljoin
+                          for item in model.get('buffers',[])+model.get('images',[]):
+                              uri=item.get('uri','')
+                              if not uri or uri.startswith('data:'): continue
+                              target=(folder/uri).resolve()
+                              if not target.is_relative_to(folder.resolve()): raise ValueError('unsafe path')
+                              target.parent.mkdir(parents=True,exist_ok=True)
+                              url=deps.get(uri,{}).get('url') or urljoin(entry['url'],uri)
+                              target.write_bytes(get(url))
+                          (folder/'model.gltf').write_bytes(raw)
+                          sources.append(role+': https://polyhaven.com/a/'+asset+' (CC0)')
+                          found=True
+                          break
+                      if found: break
+                  except Exception as e:
+                      print(asset,str(e),flush=True)
+              if not found: print('No compatible model for '+role,flush=True)
+          (root/'sources.txt').write_text('\n'.join(sources)+'\n')
+          if not sources: raise RuntimeError('No compatible models downloaded')
+          print('\n'.join(sources))
+          PY
+      - name: Commit downloaded models
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add world-assets/models
+          git diff --cached --quiet || git commit -m "Bundle detailed CC0 glTF models"
+          git push
