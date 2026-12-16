@@ -95,15 +95,15 @@ body {
 			<div id="status-notice"></div>
 		</div>
 
-		<div id="diagnostic" style="position:fixed;top:0;left:0;right:0;z-index:99999;background:#30205c;color:white;padding:12px;font:14px sans-serif">Easy English diagnostic 10: preparing engine...</div><script>
+		<div id="diagnostic" style="position:fixed;top:0;left:0;right:0;z-index:99999;background:#30205c;color:white;padding:12px;font:14px sans-serif">Easy English diagnostic 11: preparing engine...</div><script>
 const diag = document.getElementById('diagnostic');
-function report(t){diag.textContent='Easy English diagnostic 10: '+t;}
+function report(t){diag.textContent='Easy English diagnostic 11: '+t;}
 window.addEventListener('error',e=>report(e.message || 'Resource failed: '+(e.target.src||e.target.href||'unknown')),true);
 window.addEventListener('unhandledrejection',e=>report(String(e.reason)));
 let gl = document.createElement('canvas').getContext('webgl2');
 report(gl?'WebGL2 available; loading 35 MB engine':'WebGL2 unavailable');
 if(gl){let ext=gl.getExtension('WEBGL_lose_context');if(ext)ext.loseContext();}
-</script><script src="index.js?v=10"></script>
+</script><script src="index.js?v=11"></script>
 		<script>
 const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"ensureCrossOriginIsolationHeaders":false,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":7648,"index.wasm":43016933},"focusCanvas":true,"gdextensionLibs":[]};
 const GODOT_THREADS_ENABLED = false;
