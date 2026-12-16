@@ -10,29 +10,19 @@ jobs:
       image: barichello/godot-ci:4.3
     steps:
       - uses: actions/checkout@v4
-      - name: Isolate renderer with static scene
+      - name: Restore landscape with early camera and typed script
         run: |
-          cat > godot/world.tscn <<'EOF'
-          [gd_scene load_steps=3 format=3]
-          [sub_resource type="StandardMaterial3D" id="Material"]
-          shading_mode = 0
-          albedo_color = Color(0.65, 0.2, 0.95, 1)
-          [sub_resource type="BoxMesh" id="Box"]
-          material = SubResource("Material")
-          size = Vector3(2, 2, 2)
-          [node name="World" type="Node3D"]
-          [node name="Cube" type="MeshInstance3D" parent="."]
-          mesh = SubResource("Box")
-          rotation = Vector3(0.3, 0.5, 0)
-          [node name="Camera" type="Camera3D" parent="."]
-          position = Vector3(0, 0, 6)
-          current = true
-          EOF
-          rm godot/world.gd
+          sed -i 's/range(220)/range(48)/; s/range(65)/range(12)/; s/range(45)/range(12)/; s/range(18)/range(6)/; s/-205,5/-42,5/; s/185/32/g' godot/world.gd
+          sed -i 's/var angle := atan/var angle: float = atan/; s/var x := path_x(z)+/var x: float = path_x(z)+/; s/func ball(p: Vector3, s: Vector3, m: Material):/func ball(p: Vector3, s: Vector3, m: Material) -> MeshInstance3D:/' godot/world.gd
+          sed -i '/func _ready():/a\	camera = Camera3D.new()\n\tadd_child(camera)\n\tcamera.current = true\n\tupdate_camera()\n\tprint("WORLD_READY_BEGIN")' godot/world.gd
+          sed -i '/^func update_camera():/i\	print("WORLD_LANDSCAPE_READY")' godot/world.gd
       - name: Validate project
         run: |
           godot --headless --path godot --editor --import
-          godot --headless --path godot --quit-after 10
+          godot --headless --path godot --quit-after 10 > /tmp/world-test.log 2>&1
+          cat /tmp/world-test.log
+          grep -q WORLD_LANDSCAPE_READY /tmp/world-test.log
+          if grep -E 'SCRIPT ERROR|Parse Error' /tmp/world-test.log; then exit 1; fi
       - name: Install Godot 4.3 web export templates
         run: |
           set -eu
@@ -96,17 +86,17 @@ jobs:
           from pathlib import Path
           p=Path('preview/index.html')
           s=p.read_text()
-          panel='<div id="diagnostic" style="position:fixed;top:0;left:0;right:0;z-index:99999;background:#30205c;color:white;padding:12px;font:14px sans-serif">Easy English diagnostic 9: preparing engine...</div>'
+          panel='<div id="diagnostic" style="position:fixed;top:0;left:0;right:0;z-index:99999;background:#30205c;color:white;padding:12px;font:14px sans-serif">Easy English diagnostic 10: preparing engine...</div>'
           script="""<script>
           const diag = document.getElementById('diagnostic');
-          function report(t){diag.textContent='Easy English diagnostic 9: '+t;}
+          function report(t){diag.textContent='Easy English diagnostic 10: '+t;}
           window.addEventListener('error',e=>report(e.message || 'Resource failed: '+(e.target.src||e.target.href||'unknown')),true);
           window.addEventListener('unhandledrejection',e=>report(String(e.reason)));
           let gl = document.createElement('canvas').getContext('webgl2');
           report(gl?'WebGL2 available; loading 35 MB engine':'WebGL2 unavailable');
           if(gl){let ext=gl.getExtension('WEBGL_lose_context');if(ext)ext.loseContext();}
           </script>"""
-          s=s.replace('<script src="index.js"></script>',panel+script+'<script src="index.js?v=9"></script>')
+          s=s.replace('<script src="index.js"></script>',panel+script+'<script src="index.js?v=10"></script>')
           s=s.replace('setStatusMode(\'hidden\');','setStatusMode(\'hidden\'); if(!diag.textContent.includes("WORLD_")) report("Engine started; waiting for scene");')
           s=s.replace('const GODOT_CONFIG = ', 'const GODOT_CONFIG = ')
           s=s.replace('const engine = new Engine(GODOT_CONFIG);', 'GODOT_CONFIG.onPrint = function(t){report(String(t));}; GODOT_CONFIG.onPrintError = function(t){report(String(t));}; const engine = new Engine(GODOT_CONFIG);')
@@ -122,13 +112,13 @@ jobs:
           path: preview/
       - name: Publish standalone Godot preview
         run: |
-          mkdir -p godot-preview godot-diagnostic-9
+          mkdir -p godot-preview godot-diagnostic-10
           cp -a preview/. godot-preview/
-          cp -a preview/. godot-diagnostic-9/
+          cp -a preview/. godot-diagnostic-10/
           git config --global --add safe.directory "$GITHUB_WORKSPACE"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -f godot-preview godot-diagnostic-9
+          git add -f godot-preview godot-diagnostic-10
           if ! git diff --cached --quiet; then
             git commit -m "Publish Godot 3D browser preview"
             git push origin HEAD:main
