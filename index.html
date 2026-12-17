@@ -81,4 +81,18 @@ function finish14(){let e=test14,score=e.answers.filter(Boolean).length,percent=
 function history14(){show('<article><h2>'+t('Results history','Таърихи натиҷаҳо','История результатов')+'</h2>'+s.examHistory14.map(r=>'<p>'+r.date+' · '+(r.l===-1?t('Placement','Муайянкунии сатҳ','Определение уровня'):levels14[r.l])+' · '+r.score+'/'+r.total+' ('+r.percent+'%)</p>').join('')+'<button onclick="menu14()">'+t('Back','Бозгашт','Назад')+'</button></article>')}
 const profileBefore14=profile;profile=function(){profileBefore14();app.querySelector('article').insertAdjacentHTML('beforeend','<button onclick="menu14()">📝 '+t('Examinations','Имтиҳонҳо','Экзамены')+'</button>')};
 const homeBefore14=home;home=function(){homeBefore14();app.querySelector('.levels').insertAdjacentHTML('afterend','<button onclick="menu14()">📝 '+t('Placement & examinations','Санҷиши сатҳ ва имтиҳонҳо','Определение уровня и экзамены')+'</button>')};home();
+</script><script>
+(function(){
+const m=location.hash.match(/^#adventure-lesson=(\d+),(\d+)$/);
+if(!m)return;
+const i=Number(m[1]),j=Number(m[2]);
+if(!units[i]||j<0||j>4)return;
+level=i<12?0:i<32?1:i<52?2:i<72?3:4;
+const back=document.createElement('button');
+back.textContent='← Back to 3D adventure';
+back.style.cssText='position:fixed;bottom:76px;right:12px;z-index:9999;width:auto;padding:12px;background:#6842aa;color:white;border-radius:14px';
+back.onclick=()=>location.href='./godot-preview/';
+document.body.appendChild(back);
+lesson(i,j);
+})();
 </script></html>
