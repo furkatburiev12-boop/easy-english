@@ -21,7 +21,7 @@ func mesh_at(mesh: Mesh, p: Vector3, m: Material) -> MeshInstance3D:
 	n.material_override = m
 	add_child(n)
 	return n
-func ball(p: Vector3, s: Vector3, m: Material):
+func ball(p: Vector3, s: Vector3, m: Material) -> MeshInstance3D:
 	var sphere := SphereMesh.new()
 	sphere.radial_segments = 16
 	sphere.rings = 8
@@ -95,7 +95,7 @@ func _ready():
 	roadbed.size = Vector3(4.15,0.12,1.12)
 	var gold := material(Color("#e8b74c"),0.35)
 	var purple := material(Color("#8051bb"))
-	for i in range(220):
+	for i in range(48):
 		var z := -float(i)*0.96
 		var x := path_x(z)
 		var angle := atan(cos(z*0.13)*0.52)
@@ -104,12 +104,12 @@ func _ready():
 			var tile := BoxMesh.new()
 			tile.size = Vector3(0.81,0.15,1.04)
 			var stone := material(Color("#8051bb").lightened(rng.randf_range(0,0.13)))
-			var n := mesh_at(tile,Vector3(x+(j-2)*0.78,0.04,z),stone)
+			var n := mesh_at(tile,Vector3(x+cos(angle)*(j-2)*0.78,0.04,z-sin(angle)*(j-2)*0.78),stone)
 			n.rotation.y = angle
 		for side in [-1,1]:
 			var edge := BoxMesh.new()
 			edge.size = Vector3(0.22,0.22,1.06)
-			mesh_at(edge,Vector3(x+side*2.05,0.1,z),gold).rotation.y = angle
+			mesh_at(edge,Vector3(x+cos(angle)*side*2.05,0.1,z-sin(angle)*side*2.05),gold).rotation.y = angle
 		if i%10 == 4:
 			var base := CylinderMesh.new()
 			base.top_radius = 0.8
@@ -122,14 +122,34 @@ func _ready():
 			top.height = 0.28
 			mesh_at(top,Vector3(x,0.55,z),purple)
 			var jewel := material(Color("#fff0a0"),0.25)
-			var marker := BoxMesh.new()
-			marker.size = Vector3(0.65,0.18,0.48)
-			mesh_at(marker,Vector3(x,0.81,z),jewel).rotation.y = angle
+			var icon_type: int = int(i / 10.0) % 5
+			if icon_type == 0:
+				var page := BoxMesh.new()
+				page.size = Vector3(0.35,0.12,0.55)
+				mesh_at(page,Vector3(x-0.18,0.82,z),jewel).rotation.z = -0.15
+				mesh_at(page,Vector3(x+0.18,0.82,z),jewel).rotation.z = 0.15
+			elif icon_type == 1:
+				var pencil := CylinderMesh.new()
+				pencil.top_radius = 0.09
+				pencil.bottom_radius = 0.09
+				pencil.height = 0.85
+				mesh_at(pencil,Vector3(x,1.05,z),gold).rotation.z = -0.6
+			elif icon_type == 2:
+				var ring := TorusMesh.new()
+				ring.inner_radius = 0.19
+				ring.outer_radius = 0.34
+				mesh_at(ring,Vector3(x,1.04,z),gold).rotation.x = PI/2
+			elif icon_type == 3:
+				ball(Vector3(x,1.02,z),Vector3(0.85,0.65,0.55),material(Color("#69d4e8")))
+			else:
+				var book := BoxMesh.new()
+				book.size = Vector3(0.65,0.2,0.48)
+				mesh_at(book,Vector3(x,0.85,z),jewel)
 	var bark := material(Color("#62432c"))
 	var leaves := [material(Color("#338a58")),material(Color("#60b94e")),material(Color("#94d65b"))]
-	for i in range(65):
-		var z := rng.randf_range(-205,5)
-		var x := path_x(z)+ (1 if i%2==0 else -1)*rng.randf_range(4,17)
+	for i in range(18):
+		var z := rng.randf_range(-42,5)
+		var x: float = path_x(z)+ (1 if i%2==0 else -1)*rng.randf_range(4,17)
 		var real_tree: Node3D = null
 		if real_tree != null:
 			plants.append(real_tree)
@@ -180,14 +200,6 @@ func _ready():
 		var door := BoxMesh.new()
 		door.size = Vector3(0.8,1.4,0.15)
 		mesh_at(door,Vector3(x,0.7,z+1.5),bark)
-		var window := BoxMesh.new()
-		window.size = Vector3(0.58,0.68,0.12)
-		var glass := material(Color("#77cce5"),0.3)
-		for side in [-1,1]:
-			mesh_at(window,Vector3(x+side*0.98,1.55,z+1.53),glass)
-		var chimney := BoxMesh.new()
-		chimney.size = Vector3(0.48,1.4,0.48)
-		mesh_at(chimney,Vector3(x+0.85,3.65,z),roof)
 		var glass := material(Color("#65b9d8"),0.3)
 		for side in [-1,1]:
 			var frame := BoxMesh.new()
@@ -200,7 +212,7 @@ func _ready():
 		chimney.size = Vector3(0.48,1.3,0.48)
 		mesh_at(chimney,Vector3(x+0.85,3.7,z),bark)
 	var rock := material(Color("#69746d"))
-	for i in range(18):
+	for i in range(8):
 		ball(Vector3(8+rng.randf_range(-2,2),rng.randf_range(0,6),-16+rng.randf_range(-2,2)),Vector3(5,6,5),rock)
 	var blue := material(Color("#55cce8"),0.2)
 	var flow := Shader.new()
@@ -222,7 +234,7 @@ void fragment(){
 	var pool := PlaneMesh.new()
 	pool.size = Vector2(6,5)
 	mesh_at(pool,Vector3(6.8,0.16,-11),flowing)
-	for i in range(45):
+	for i in range(12):
 		var drop := ball(Vector3(6.8+rng.randf_range(-0.8,0.8),rng.randf_range(0,7),-12.7),Vector3(0.15,0.8,0.15),blue)
 		water.append(drop)
 	ball(Vector3(6.8,0,-12),Vector3(7,0.25,5),blue)
@@ -237,11 +249,11 @@ func update_camera():
 	camera.look_at(Vector3(path_x(-travel-12)*0.4,0,-travel-12), Vector3.UP)
 func _input(event):
 	if event is InputEventScreenDrag:
-		target_travel = clampf(target_travel-event.relative.y*0.035,0,185)
+		target_travel = clampf(target_travel-event.relative.y*0.035,0,32)
 		update_camera()
 	elif event is InputEventMouseButton and event.pressed:
 		if event.button_index == MOUSE_BUTTON_WHEEL_DOWN:
-			target_travel = minf(185,target_travel+2)
+			target_travel = minf(32,target_travel+2)
 		elif event.button_index == MOUSE_BUTTON_WHEEL_UP:
 			target_travel = maxf(0,target_travel-2)
 		update_camera()
