@@ -275,6 +275,7 @@ void fragment(){
 		camera = Camera3D.new()
 		add_child(camera)
 	camera.current = true
+	camera.far = 180.0
 	update_camera()
 	setup_lessons()
 	print("WORLD_LANDSCAPE_READY")
@@ -335,6 +336,7 @@ func setup_lessons():
 	add_child(layer)
 	lesson_panel = PanelContainer.new()
 	layer.add_child(lesson_panel)
+	lesson_panel.hide()
 	lesson_panel.set_anchors_and_offsets_preset(Control.PRESET_TOP_LEFT)
 	lesson_panel.custom_minimum_size = Vector2(minf(460,get_viewport().get_visible_rect().size.x*0.88),0)
 	var style := StyleBoxFlat.new()
@@ -369,7 +371,7 @@ func setup_lessons():
 	column.add_child(next_button)
 	xp_label = Label.new()
 	layer.add_child(xp_label)
-	xp_label.position = Vector2(16,100)
+	xp_label.position = Vector2(16,24)
 	xp_label.add_theme_font_size_override("font_size",24)
 	xp_label.add_theme_constant_override("outline_size",8)
 	load_progress()
@@ -383,8 +385,8 @@ func setup_lessons():
 func open_lesson(i: int):
 	selected_station = i
 	question_index = 0
-	lesson_panel.show()
 	show_question()
+	lesson_panel.show()
 func show_question():
 	var i := selected_station
 	var item: Array = quiz_data[i][question_index]
@@ -424,7 +426,7 @@ func advance_question():
 		refresh_progress()
 		lesson_panel.hide()
 func refresh_progress():
-	xp_label.text = "★ "+str(xp)+" XP  •  "+str(completed.size())+"/10"
+	xp_label.text = "XP: "+str(xp)+" XP  •  "+str(completed.size())+"/10"
 	for i in range(station_labels.size()):
 		station_labels[i].text = ("★ " if completed.has(i) else "")+(("Greetings\n" if i == 0 else "Family\n" if i == 5 else "")+station_names[i])
 		station_labels[i].modulate = Color("#ffe16b") if completed.has(i) else Color.WHITE
@@ -435,6 +437,6 @@ func save_progress():
 	cfg.save("user://prototype20.cfg")
 func load_progress():
 	var cfg := ConfigFile.new()
-	if cfg.load("user://prototype19.cfg") == OK:
+	if cfg.load("user://prototype20.cfg") == OK or cfg.load("user://prototype19.cfg") == OK:
 		xp = int(cfg.get_value("progress","xp",0))
 		completed.assign(cfg.get_value("progress","completed",[]))
