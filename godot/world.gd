@@ -208,9 +208,10 @@ void fragment(){
 		add_child(camera)
 	camera.current = true
 	update_camera()
+	print("WORLD_LANDSCAPE_READY")
 func update_camera():
 	camera.position = Vector3(path_x(-travel)*0.4,7,5-travel)
-	camera.look_at_from_position(camera.position, Vector3(path_x(-travel-12)*0.4,0,-travel-12), Vector3.UP)
+	camera.look_at(Vector3(path_x(-travel-12)*0.4,0,-travel-12), Vector3.UP)
 func _input(event):
 	if event is InputEventScreenDrag:
 		target_travel = clampf(target_travel-event.relative.y*0.035,0,185)
