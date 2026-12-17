@@ -104,11 +104,11 @@ jobs:
           html/experimental_virtual_keyboard=false
           progressive_web_app/enabled=false
           variant/thread_support=false
-          vram_texture_compression/for_desktop=true
+          vram_texture_compression/for_desktop=false
           vram_texture_compression/for_mobile=true
           EOF
           mkdir -p preview
-          godot --headless --verbose --path godot --export-debug Web "$GITHUB_WORKSPACE/preview/index.html"
+          godot --headless --verbose --path godot --export-release Web "$GITHUB_WORKSPACE/preview/index.html"
           test -s preview/index.html
           test -s preview/index.wasm
           test -s preview/index.pck
@@ -122,17 +122,17 @@ jobs:
           from pathlib import Path
           p=Path('preview/index.html')
           s=p.read_text()
-          panel='<div id="diagnostic" style="position:fixed;top:0;left:0;right:0;z-index:99999;background:#30205c;color:white;padding:12px;font:14px sans-serif">Easy English diagnostic 13: preparing engine...</div>'
+          panel='<div id="diagnostic" style="position:fixed;top:0;left:0;right:0;z-index:99999;background:#30205c;color:white;padding:12px;font:14px sans-serif">Easy English diagnostic 14: preparing engine...</div>'
           script="""<script>
           const diag = document.getElementById('diagnostic');
-          function report(t){diag.textContent='Easy English diagnostic 13: '+t;}
+          function report(t){diag.textContent='Easy English diagnostic 14: '+t;}
           window.addEventListener('error',e=>report(e.message || 'Resource failed: '+(e.target.src||e.target.href||'unknown')),true);
           window.addEventListener('unhandledrejection',e=>report(String(e.reason)));
           let gl = document.createElement('canvas').getContext('webgl2');
           report(gl?'WebGL2 available; loading 35 MB engine':'WebGL2 unavailable');
           if(gl){let ext=gl.getExtension('WEBGL_lose_context');if(ext)ext.loseContext();}
           </script>"""
-          s=s.replace('<script src="index.js"></script>',panel+script+'<script src="index.js?v=13"></script>')
+          s=s.replace('<script src="index.js"></script>',panel+script+'<script src="index.js?v=14"></script>')
           s=s.replace('setStatusMode(\'hidden\');','setStatusMode(\'hidden\'); if(!diag.textContent.includes("WORLD_")) report("Engine started; waiting for scene");')
           s=s.replace('const GODOT_CONFIG = ', 'const GODOT_CONFIG = ')
           s=s.replace('const engine = new Engine(GODOT_CONFIG);', 'GODOT_CONFIG.onPrint = function(t){report(String(t));}; GODOT_CONFIG.onPrintError = function(t){report(String(t));}; const engine = new Engine(GODOT_CONFIG);')
@@ -154,6 +154,7 @@ jobs:
           root=Path('preview')
           p=root/'index.pck'
           if p.stat().st_size > 90000000:
+              total=p.stat().st_size
               names=[]
               with p.open('rb') as f:
                   while True:
@@ -170,10 +171,12 @@ jobs:
           window.fetch=async function(input,init){
           const url=typeof input==='string'?input:input.url||String(input);
           if(!new URL(url,location.href).pathname.endsWith('/index.pck'))return original(input,init);
-          const chunks=await Promise.all(parts.map(async p=>{const r=await original(new URL(p,location.href));if(!r.ok)throw Error('Package download failed: '+p);return r.arrayBuffer();}));
-          const blob=new Blob(chunks);return new Response(blob,{headers:{'Content-Length':String(blob.size),'Content-Type':'application/octet-stream'}});
+          const stream=new ReadableStream({async start(controller){
+          try{for(let i=0;i<parts.length;i++){const r=await original(new URL(parts[i],location.href));if(!r.ok)throw Error('Package download failed: '+parts[i]);const reader=r.body.getReader();for(;;){const x=await reader.read();if(x.done)break;controller.enqueue(x.value);} }controller.close();}catch(e){controller.error(e);}
+          }});
+          return new Response(stream,{headers:{'Content-Length':'TOTAL_BYTES','Content-Type':'application/octet-stream'}});
           };})();
-          </script>""".replace('PARTS',json.dumps(names))
+          </script>""".replace('PARTS',json.dumps(names)).replace('TOTAL_BYTES',str(total))
               s=s.replace('<head>','<head>'+hook,1)
               html.write_text(s)
           for f in root.rglob('*'):
@@ -181,15 +184,15 @@ jobs:
           PY
       - name: Publish standalone Godot preview
         run: |
-          mkdir -p godot-preview godot-diagnostic-13
-          rm -rf godot-preview godot-diagnostic-13
-          mkdir -p godot-preview godot-diagnostic-13
+          mkdir -p godot-preview godot-diagnostic-14
+          rm -rf godot-preview godot-diagnostic-14
+          mkdir -p godot-preview godot-diagnostic-14
           cp -a preview/. godot-preview/
-          cp -a preview/. godot-diagnostic-13/
+          cp -a preview/. godot-diagnostic-14/
           git config --global --add safe.directory "$GITHUB_WORKSPACE"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -f godot-preview godot-diagnostic-13
+          git add -f godot-preview godot-diagnostic-14
           if ! git diff --cached --quiet; then
             git commit -m "Publish Godot 3D browser preview"
             git push origin HEAD:main
