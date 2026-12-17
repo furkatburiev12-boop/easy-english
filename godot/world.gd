@@ -2,7 +2,7 @@ extends Node3D
 var camera: Camera3D
 var station_names := ["Vocabulary","Grammar","Practice","Conversation","Reading","Vocabulary","Grammar","Practice","Conversation","Reading"]
 var station_positions: Array[Vector3] = []
-var lesson_panel: PanelContainer
+var lesson_panel: Panel
 var lesson_layer: CanvasLayer
 var lesson_title: Label
 var lesson_feedback: Label
@@ -342,7 +342,7 @@ func setup_lessons():
 	lesson_layer.layer = 5
 	add_child(lesson_layer)
 	lesson_layer.hide()
-	lesson_panel = PanelContainer.new()
+	lesson_panel = Panel.new()
 	lesson_layer.add_child(lesson_panel)
 	lesson_layer.hide()
 	lesson_panel.set_anchors_and_offsets_preset(Control.PRESET_TOP_LEFT)
@@ -356,12 +356,22 @@ func setup_lessons():
 	style.content_margin_top = 18
 	style.content_margin_bottom = 18
 	lesson_panel.add_theme_stylebox_override("panel",style)
+	var scroll := ScrollContainer.new()
+	lesson_panel.add_child(scroll)
+	scroll.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	scroll.offset_left = 16
+	scroll.offset_right = -16
+	scroll.offset_top = 16
+	scroll.offset_bottom = -16
+	scroll.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
 	var column := VBoxContainer.new()
+	column.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	column.add_theme_constant_override("separation",12)
-	lesson_panel.add_child(column)
+	scroll.add_child(column)
 	lesson_title = Label.new()
 	lesson_title.add_theme_font_size_override("font_size",23)
 	lesson_title.add_theme_font_size_override("font_size",22)
+	lesson_title.custom_minimum_size.x = minf(360,get_viewport().get_visible_rect().size.x-80)
 	lesson_title.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	column.add_child(lesson_title)
 	for i in range(3):
@@ -410,11 +420,13 @@ func show_question():
 		button.disabled = false
 	lesson_feedback.text = ""
 	next_button.hide()
-	lesson_panel.custom_minimum_size.x = minf(460,get_viewport().get_visible_rect().size.x-32)
+	lesson_panel.custom_minimum_size = Vector2.ZERO
 	call_deferred("center_lesson")
 func center_lesson():
 	lesson_panel.set_anchors_and_offsets_preset(Control.PRESET_TOP_LEFT)
-	lesson_panel.size = lesson_panel.get_combined_minimum_size()
+	var viewport_size := get_viewport().get_visible_rect().size
+	lesson_panel.custom_minimum_size = Vector2.ZERO
+	lesson_panel.size = Vector2(minf(460,viewport_size.x-32),minf(620,viewport_size.y-64))
 	lesson_panel.position = (get_viewport().get_visible_rect().size-lesson_panel.size)*0.5
 func check_answer(i: int):
 	if (i+question_index)%3 != int(quiz_data[selected_station][question_index][4]):
