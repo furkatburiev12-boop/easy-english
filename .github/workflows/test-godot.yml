@@ -10,42 +10,6 @@ jobs:
       image: barichello/godot-ci:4.3
     steps:
       - uses: actions/checkout@v4
-      - name: Import detailed nature assets
-        run: |
-          mkdir -p godot/nature
-          cp -a world-assets/models/rock world-assets/models/vegetation godot/nature/
-          if ! command -v python3 >/dev/null 2>&1; then
-            apt-get update
-            apt-get install -y python3
-          fi
-          python3 - <<'PY'
-          import json, urllib.request, pathlib
-          from urllib.parse import urljoin
-          def get(url):
-              return urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'EasyEnglish/1.0'}),timeout=60).read()
-          try:
-              catalog=json.loads(get('https://api.polyhaven.com/assets?t=models'))
-              for key in catalog:
-                  if not any(t in key.lower() for t in ('tree','pine','oak','birch')): continue
-                  if any(t in key.lower() for t in ('street','seat','dead','trunk','stump','bark','log','branch','bench')): continue
-                  try:
-                      entry=json.loads(get('https://api.polyhaven.com/files/'+key))['gltf']['1k']['gltf']
-                      model=json.loads(get(entry['url']))
-                      folder=pathlib.Path('godot/nature/tree')
-                      folder.mkdir(parents=True,exist_ok=True)
-                      for item in model.get('buffers',[])+model.get('images',[]):
-                          uri=item.get('uri','')
-                          if not uri or uri.startswith('data:'): continue
-                          target=(folder/uri).resolve()
-                          if not target.is_relative_to(folder.resolve()): raise ValueError('unsafe path')
-                          target.parent.mkdir(parents=True,exist_ok=True)
-                          target.write_bytes(get(entry.get('include',{}).get(uri,{}).get('url') or urljoin(entry['url'],uri)))
-                      (folder/'model.gltf').write_text(json.dumps(model))
-                      print('Imported tree:',key)
-                      break
-                  except Exception as e: print(key,e)
-          except Exception as e: print('Tree download unavailable:',e)
-          PY
       - name: Restore landscape with early camera and typed script
         run: |
           sed -i 's/range(220)/range(48)/; s/range(65)/range(12)/; s/range(45)/range(12)/; s/range(18)/range(6)/; s/-205,5/-42,5/; s/185/32/g' godot/world.gd
@@ -122,17 +86,17 @@ jobs:
           from pathlib import Path
           p=Path('preview/index.html')
           s=p.read_text()
-          panel='<div id="diagnostic" style="position:fixed;top:0;left:0;right:0;z-index:99999;background:#30205c;color:white;padding:12px;font:14px sans-serif">Easy English diagnostic 14: preparing engine...</div>'
+          panel='<div id="diagnostic" style="position:fixed;top:0;left:0;right:0;z-index:99999;background:#30205c;color:white;padding:12px;font:14px sans-serif">Easy English diagnostic 15: preparing engine...</div>'
           script="""<script>
           const diag = document.getElementById('diagnostic');
-          function report(t){diag.textContent='Easy English diagnostic 14: '+t;}
+          function report(t){diag.textContent='Easy English diagnostic 15: '+t;}
           window.addEventListener('error',e=>report(e.message || 'Resource failed: '+(e.target.src||e.target.href||'unknown')),true);
           window.addEventListener('unhandledrejection',e=>report(String(e.reason)));
           let gl = document.createElement('canvas').getContext('webgl2');
           report(gl?'WebGL2 available; loading 35 MB engine':'WebGL2 unavailable');
           if(gl){let ext=gl.getExtension('WEBGL_lose_context');if(ext)ext.loseContext();}
           </script>"""
-          s=s.replace('<script src="index.js"></script>',panel+script+'<script src="index.js?v=14"></script>')
+          s=s.replace('<script src="index.js"></script>',panel+script+'<script src="index.js?v=15"></script>')
           s=s.replace('setStatusMode(\'hidden\');','setStatusMode(\'hidden\'); if(!diag.textContent.includes("WORLD_")) report("Engine started; waiting for scene");')
           s=s.replace('const GODOT_CONFIG = ', 'const GODOT_CONFIG = ')
           s=s.replace('const engine = new Engine(GODOT_CONFIG);', 'GODOT_CONFIG.onPrint = function(t){report(String(t));}; GODOT_CONFIG.onPrintError = function(t){report(String(t));}; const engine = new Engine(GODOT_CONFIG);')
@@ -184,15 +148,15 @@ jobs:
           PY
       - name: Publish standalone Godot preview
         run: |
-          mkdir -p godot-preview godot-diagnostic-14
-          rm -rf godot-preview godot-diagnostic-14
-          mkdir -p godot-preview godot-diagnostic-14
+          mkdir -p godot-preview godot-diagnostic-15
+          rm -rf godot-preview godot-diagnostic-15
+          mkdir -p godot-preview godot-diagnostic-15
           cp -a preview/. godot-preview/
-          cp -a preview/. godot-diagnostic-14/
+          cp -a preview/. godot-diagnostic-15/
           git config --global --add safe.directory "$GITHUB_WORKSPACE"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -f godot-preview godot-diagnostic-14
+          git add -f godot-preview godot-diagnostic-15
           if ! git diff --cached --quiet; then
             git commit -m "Publish Godot 3D browser preview"
             git push origin HEAD:main
