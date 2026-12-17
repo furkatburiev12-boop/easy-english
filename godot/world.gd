@@ -88,7 +88,7 @@ func _ready():
 	add_child(env)
 	var sun := DirectionalLight3D.new()
 	sun.rotation_degrees = Vector3(-48,-35,0)
-	sun.shadow_enabled = true
+	sun.shadow_enabled = false
 	sun.directional_shadow_max_distance = 45.0
 	sun.light_energy = 0.48
 	add_child(sun)
@@ -111,15 +111,15 @@ func _ready():
 	ground.size = Vector3(100,0.5,260)
 	mesh_at(ground,Vector3(0,-0.3,-100),grass)
 	var roadbed := BoxMesh.new()
-	roadbed.size = Vector3(4.15,0.12,1.12)
+	roadbed.size = Vector3(4.15,0.18,1.16)
 	var gold := material(Color("#e8b74c"),0.35)
 	var purple := material(Color("#8051bb"))
 	for i in range(98):
 		var z := -float(i)*0.96
 		var x := path_x(z)
 		var angle := atan(cos(z*0.13)*0.52)
-		mesh_at(roadbed,Vector3(x,-0.015,z),purple).rotation.y = angle
-		for j in range(5):
+		mesh_at(roadbed,Vector3(x,0.04,z),purple).rotation.y = angle
+		for j in range(0):
 			var tile := BoxMesh.new()
 			tile.size = Vector3(0.81,0.15,1.04)
 			var stone := material(Color("#8051bb").lightened(rng.randf_range(0,0.13)))
@@ -180,7 +180,7 @@ func _ready():
 				mesh_at(book,Vector3(x,0.85,z),jewel)
 	var bark := material(Color("#62432c"))
 	var leaves := [material(Color("#338a58")),material(Color("#60b94e")),material(Color("#94d65b"))]
-	for i in range(18):
+	for i in range(10):
 		var z := rng.randf_range(-92,5)
 		var x: float = path_x(z)+ (1 if i%2==0 else -1)*rng.randf_range(4,17)
 		var real_tree: Node3D = null
@@ -200,7 +200,7 @@ func _ready():
 			crowns.append(crown)
 			crown_origins.append(crown.position)
 	var flower_colors := [material(Color("#ff8ab3")),material(Color("#ffe16b")),material(Color("#e8b7ff"))]
-	for i in range(40):
+	for i in range(12):
 		var z := rng.randf_range(-92,3)
 		var x: float = path_x(z) + (1 if i%2==0 else -1)*rng.randf_range(3.0,10.0)
 		ball(Vector3(x,0.18,z),Vector3(0.65,0.4,0.65),leaves[i%3])
@@ -275,8 +275,11 @@ void fragment(){
 		camera = Camera3D.new()
 		add_child(camera)
 	camera.current = true
-	camera.far = 180.0
+	camera.far = 65.0
+	camera.near = 0.1
+	camera.fov = 70.0
 	update_camera()
+	camera.make_current()
 	setup_lessons()
 	print("WORLD_LANDSCAPE_READY")
 func update_camera():
@@ -426,7 +429,7 @@ func advance_question():
 		refresh_progress()
 		lesson_panel.hide()
 func refresh_progress():
-	xp_label.text = "XP: "+str(xp)+" XP  •  "+str(completed.size())+"/10"
+	xp_label.text = str(xp)+" XP  •  "+str(completed.size())+"/10"
 	for i in range(station_labels.size()):
 		station_labels[i].text = ("★ " if completed.has(i) else "")+(("Greetings\n" if i == 0 else "Family\n" if i == 5 else "")+station_names[i])
 		station_labels[i].modulate = Color("#ffe16b") if completed.has(i) else Color.WHITE
