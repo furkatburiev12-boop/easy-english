@@ -1,6 +1,11 @@
 name: Test Godot 3D world
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'godot/world.gd'
+      - '.github/workflows/test-godot.yml'
 permissions:
   contents: write
 jobs:
