@@ -16,12 +16,6 @@ var xp_label: Label
 var next_button: Button
 var extra_questions := [["Which word means goodbye?","Which is a polite word?"],["She ___ my friend.","They ___ students."],["Choose the correct spelling.","Choose the correct spelling."],["What is your name?","Nice to meet you."],["Anna likes apples. What does she like?","Ben lives in a town. Where does he live?"]]
 var extra_answers := [[["Bye","Hello","Yes"],["Please","Table","Blue"]],[["is","am","are"],["are","is","am"]],[["Teacher","Techer","Teachar"],["School","Scool","Skool"]],[["My name is Ali.","I am ten years old.","Good night."],["Nice to meet you too.","I am a book.","Yesterday."]],[["Apples","Bananas","Rice"],["In a town","In a forest","On a ship"]]]
-var question_index := 0
-var xp := 0
-var completed: Array = []
-var xp_label: Label
-var next_button: Button
-var station_labels: Array[Label3D] = []
 var quiz_data := [
 [["What does Hello mean?","A greeting","A number","A color",0],["Which word means the opposite of goodbye?","Night","Hello","Thanks",1],["Which is a polite word?","Table","Seven","Please",2]],
 [["I ___ a student.","am","is","are",0],["She ___ happy.","am","is","are",1],["They ___ friends.","is","am","are",2]],
@@ -151,7 +145,6 @@ func _ready():
 			label.outline_size = 12
 			label.position = Vector3(x,1.85,z)
 			add_child(label)
-			station_labels.append(label)
 			station_labels.append(label)
 			var base := CylinderMesh.new()
 			base.top_radius = 0.8
@@ -384,16 +377,6 @@ func setup_lessons():
 	load_progress()
 	refresh_progress()
 	lesson_feedback.add_theme_font_size_override("font_size",20)
-	next_button = Button.new()
-	next_button.text = "Continue"
-	next_button.custom_minimum_size.y = 48
-	next_button.pressed.connect(advance_question)
-	column.add_child(next_button)
-	xp_label = Label.new()
-	layer.add_child(xp_label)
-	xp_label.position = Vector2(18,65)
-	xp_label.add_theme_font_size_override("font_size",24)
-	load_progress()
 	var close := Button.new()
 	close.text = "Back to adventure"
 	close.pressed.connect(func(): lesson_panel.hide())
