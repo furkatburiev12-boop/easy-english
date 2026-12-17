@@ -10,6 +10,14 @@ var touch_moved := false
 var selected_station := 0
 var question_index := 0
 var xp := 0
+var completed: Array[int] = []
+var station_labels: Array[Label3D] = []
+var xp_label: Label
+var next_button: Button
+var extra_questions := [["Which word means goodbye?","Which is a polite word?"],["She ___ my friend.","They ___ students."],["Choose the correct spelling.","Choose the correct spelling."],["What is your name?","Nice to meet you."],["Anna likes apples. What does she like?","Ben lives in a town. Where does he live?"]]
+var extra_answers := [[["Bye","Hello","Yes"],["Please","Table","Blue"]],[["is","am","are"],["are","is","am"]],[["Teacher","Techer","Teachar"],["School","Scool","Skool"]],[["My name is Ali.","I am ten years old.","Good night."],["Nice to meet you too.","I am a book.","Yesterday."]],[["Apples","Bananas","Rice"],["In a town","In a forest","On a ship"]]]
+var question_index := 0
+var xp := 0
 var completed: Array = []
 var xp_label: Label
 var next_button: Button
@@ -143,6 +151,7 @@ func _ready():
 			label.outline_size = 12
 			label.position = Vector3(x,1.85,z)
 			add_child(label)
+			station_labels.append(label)
 			station_labels.append(label)
 			var base := CylinderMesh.new()
 			base.top_radius = 0.8
@@ -350,6 +359,7 @@ func setup_lessons():
 	lesson_panel.add_child(column)
 	lesson_title = Label.new()
 	lesson_title.add_theme_font_size_override("font_size",23)
+	lesson_title.add_theme_font_size_override("font_size",22)
 	lesson_title.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	column.add_child(lesson_title)
 	for i in range(3):
@@ -361,6 +371,18 @@ func setup_lessons():
 		column.add_child(button)
 	lesson_feedback = Label.new()
 	column.add_child(lesson_feedback)
+	next_button = Button.new()
+	next_button.text = "Continue"
+	next_button.custom_minimum_size.y = 48
+	next_button.pressed.connect(advance_question)
+	column.add_child(next_button)
+	xp_label = Label.new()
+	layer.add_child(xp_label)
+	xp_label.position = Vector2(16,65)
+	xp_label.add_theme_font_size_override("font_size",24)
+	xp_label.add_theme_constant_override("outline_size",8)
+	load_progress()
+	refresh_progress()
 	lesson_feedback.add_theme_font_size_override("font_size",20)
 	next_button = Button.new()
 	next_button.text = "Continue"
@@ -383,28 +405,31 @@ func open_lesson(i: int):
 	lesson_panel.show()
 	show_question()
 func show_question():
-	var q: Array = quiz_data[selected_station][question_index]
-	lesson_title.text = station_names[selected_station]+"  •  "+str(question_index+1)+"/3\n\n"+str(q[0])
+	var i := selected_station
+	var q: String = questions[i] if question_index == 0 else extra_questions[i][question_index-1]
+	var choices: Array = answers[i] if question_index == 0 else extra_answers[i][question_index-1]
+	lesson_title.text = station_names[i]+"  •  "+str(question_index+1)+"/3\n\n"+q
 	var column := lesson_title.get_parent()
 	for j in range(3):
 		var button := column.get_node("Answer"+str(j)) as Button
-		button.text = str(q[j+1])
+		button.text = choices[(j+question_index)%3]
 		button.disabled = false
 	lesson_feedback.text = ""
 	next_button.hide()
+	lesson_panel.custom_minimum_size.x = minf(460,get_viewport().get_visible_rect().size.x-32)
 	lesson_panel.reset_size()
 	lesson_panel.position = (get_viewport().get_visible_rect().size-lesson_panel.size)*0.5
 func check_answer(i: int):
-	var q: Array = quiz_data[selected_station][question_index]
-	var correct: bool = i == int(q[4])
-	lesson_feedback.modulate = Color("#80ef9a") if correct else Color("#ff9393")
-	lesson_feedback.text = "Correct! Well done!" if correct else "Try again!"
-	if correct:
-		for j in range(3):
-			(lesson_title.get_parent().get_node("Answer"+str(j)) as Button).disabled = true
-		next_button.show()
-		lesson_panel.reset_size()
-		lesson_panel.position = (get_viewport().get_visible_rect().size-lesson_panel.size)*0.5
+	if (i+question_index)%3 != 0:
+		lesson_feedback.modulate = Color("#ff9b9b")
+		lesson_feedback.text = "Try again!"
+		return
+	lesson_feedback.modulate = Color("#a9ffab")
+	lesson_feedback.text = "Correct! Well done!"
+	for j in range(3):
+		(lesson_title.get_parent().get_node("Answer"+str(j)) as Button).disabled = true
+	next_button.text = "Finish lesson" if question_index == 2 else "Continue"
+	next_button.show()
 func advance_question():
 	if question_index < 2:
 		question_index += 1
@@ -413,21 +438,21 @@ func advance_question():
 		if not completed.has(selected_station):
 			completed.append(selected_station)
 			xp += 30
-			var cfg := ConfigFile.new()
-			cfg.set_value("progress","xp",xp)
-			cfg.set_value("progress","completed",completed)
-			cfg.save("user://prototype19.cfg")
+			save_progress()
 		refresh_progress()
 		lesson_panel.hide()
+func refresh_progress():
+	xp_label.text = "★ "+str(xp)+" XP  •  "+str(completed.size())+"/5"
+	for i in range(station_labels.size()):
+		station_labels[i].text = ("★ " if completed.has(i) else "")+station_names[i]
+		station_labels[i].modulate = Color("#ffe16b") if completed.has(i) else Color.WHITE
+func save_progress():
+	var cfg := ConfigFile.new()
+	cfg.set_value("progress","xp",xp)
+	cfg.set_value("progress","completed",completed)
+	cfg.save("user://prototype19.cfg")
 func load_progress():
 	var cfg := ConfigFile.new()
 	if cfg.load("user://prototype19.cfg") == OK:
 		xp = int(cfg.get_value("progress","xp",0))
-		completed = cfg.get_value("progress","completed",[])
-	refresh_progress()
-func refresh_progress():
-	xp_label.text = "★ "+str(xp)+" XP   •   "+str(completed.size())+"/5"
-	for i in range(station_labels.size()):
-		if completed.has(i):
-			station_labels[i].text = "★ "+station_names[i]
-			station_labels[i].modulate = Color("#ffdc65")
+		completed.assign(cfg.get_value("progress","completed",[]))
