@@ -1,5 +1,8 @@
 extends Node3D
 var camera: Camera3D
+var unit_names: Array[String] = ["Greetings","Family","Numbers","Food","Home","School","Daily life","Clothes","Animals","Town","Weather","Travel","Past events","Future plans","Health","Comparisons","Shopping","Work","Experiences","Directions","Restaurants","Hotels","Transport","Technology","Hobbies","Sports","Money","Education","Environment","Feelings","Cooking","Life stories","Work and careers","Travel problems","Healthy habits","Media and news","Future ambitions","Relationships","Shopping and complaints","Learning strategies","Community and volunteering","Making decisions","Housing","Culture and traditions","Science and discovery","Digital safety","Public services","Solving problems","Art and entertainment","Nature and conservation","Communication","Personal achievements","Negotiation","Economics","Research","Technology ethics","Diplomacy","Psychology","Academic writing","Journalism","Climate policy","Leadership","International business","Law and justice","Globalization","Artificial intelligence","Philosophy","Financial management","Public speaking","Social issues","Career development","Critical thinking","Argumentation","Research methods","Literary analysis","Policy analysis","Professional diplomacy","Idiomatic language","Academic writing","International economics","Human behavior","Storytelling","Formal correspondence","Persuasive writing","Complex grammar","Debate","Ethics","Scientific innovation","Cultural identity","Media literacy","Strategic leadership","Critical analysis"]
+var first_unit := 0
+var section_picker: OptionButton
 var station_names := ["Vocabulary","Grammar","Practice","Conversation","Reading","Vocabulary","Grammar","Practice","Conversation","Reading"]
 var station_positions: Array[Vector3] = []
 var lesson_panel: Panel
@@ -79,6 +82,8 @@ func asset_at(path: String, p: Vector3, height: float) -> Node3D:
 	root.rotation.y = rng.randf_range(0,TAU)
 	return root
 func _ready():
+	if OS.has_feature("web"):
+		first_unit = clampi(int(str(JavaScriptBridge.eval("new URLSearchParams(location.search).get('unit') || '0'", true))),0,90)
 	rng.seed = 2026
 	var env := WorldEnvironment.new()
 	env.environment = Environment.new()
@@ -136,9 +141,9 @@ func _ready():
 			var label := Label3D.new()
 			label.text = station_names[station_positions.size()-1]
 			if station_positions.size() == 1:
-				label.text = "Greetings\nVocabulary"
+				label.text = unit_names[first_unit]+"\nVocabulary"
 			elif station_positions.size() == 6:
-				label.text = "Family\nVocabulary"
+				label.text = unit_names[first_unit+1]+"\nVocabulary"
 			label.font_size = 48
 			label.pixel_size = 0.009
 			label.billboard = BaseMaterial3D.BILLBOARD_ENABLED
@@ -392,6 +397,16 @@ func setup_lessons():
 	xp_label = Label.new()
 	layer.add_child(xp_label)
 	xp_label.position = Vector2(16,24)
+	if OS.has_feature("web"):
+		section_picker = OptionButton.new()
+		layer.add_child(section_picker)
+		section_picker.position = Vector2(16,62)
+		section_picker.custom_minimum_size = Vector2(280,48)
+		for u in range(0,92,2):
+			var lev: String = "A1" if u < 12 else "A2" if u < 32 else "B1" if u < 52 else "B2" if u < 72 else "C1"
+			section_picker.add_item(lev+" • "+str(u+1)+"–"+str(u+2)+" • "+unit_names[u],u)
+		section_picker.select(int(first_unit / 2.0))
+		section_picker.item_selected.connect(change_section)
 	xp_label.add_theme_font_size_override("font_size",24)
 	xp_label.add_theme_constant_override("outline_size",8)
 	load_progress()
@@ -404,7 +419,7 @@ func setup_lessons():
 	lesson_layer.hide()
 func open_lesson(i: int):
 	if OS.has_feature("web"):
-		JavaScriptBridge.eval("window.location.href='../index.html#adventure-lesson=" + str(int(i / 5.0)) + "," + str(i % 5) + "'", true)
+		JavaScriptBridge.eval("window.location.href='../index.html#adventure-lesson=" + str(first_unit + int(i / 5.0)) + "," + str(i % 5) + "'", true)
 		return
 	selected_station = i
 	question_index = 0
@@ -457,7 +472,7 @@ func advance_question():
 func refresh_progress():
 	xp_label.text = str(xp)+" XP  •  "+str(completed.size())+"/10"
 	for i in range(station_labels.size()):
-		station_labels[i].text = ("★ " if completed.has(i) else "")+(("Greetings\n" if i == 0 else "Family\n" if i == 5 else "")+station_names[i])
+		station_labels[i].text = ("★ " if completed.has(i) else "")+((unit_names[first_unit]+"\n" if i == 0 else unit_names[first_unit+1]+"\n" if i == 5 else "")+station_names[i])
 		station_labels[i].modulate = Color("#a9ffab") if completed.has(i) else Color.WHITE
 		if completed.has(i):
 			station_tops[i].material_override = material(Color("#27b785"))
@@ -474,7 +489,7 @@ func load_progress():
 			xp = int(state.get("xp",0))
 			completed.clear()
 			for i in range(station_names.size()):
-				var key := str(int(i / 5.0))+"-"+str(i % 5)
+				var key := str(first_unit + int(i / 5.0))+"-"+str(i % 5)
 				if key in state.get("done",[]):
 					completed.append(i)
 		return
@@ -482,3 +497,7 @@ func load_progress():
 	if cfg.load("user://prototype20.cfg") == OK or cfg.load("user://prototype19.cfg") == OK:
 		xp = int(cfg.get_value("progress","xp",0))
 		completed.assign(cfg.get_value("progress","completed",[]))
+
+func change_section(index: int):
+	var unit: int = section_picker.get_item_id(index)
+	JavaScriptBridge.eval("location.href=location.pathname+'?unit="+str(unit)+"'",true)
