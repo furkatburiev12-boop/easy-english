@@ -402,6 +402,9 @@ func setup_lessons():
 	column.add_child(close)
 	lesson_layer.hide()
 func open_lesson(i: int):
+	if OS.has_feature("web"):
+		JavaScriptBridge.eval("window.location.href='../index.html#adventure-lesson=" + str(int(i / 5.0)) + "," + str(i % 5) + "'", true)
+		return
 	selected_station = i
 	question_index = 0
 	show_question()
