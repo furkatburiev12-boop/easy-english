@@ -1,6 +1,6 @@
 extends Node3D
 var camera: Camera3D
-var station_names := ["Vocabulary","Grammar","Practice","Conversation","Reading"]
+var station_names := ["Vocabulary","Grammar","Practice","Conversation","Reading","Vocabulary","Grammar","Practice","Conversation","Reading"]
 var station_positions: Array[Vector3] = []
 var lesson_panel: PanelContainer
 var lesson_title: Label
@@ -16,13 +16,7 @@ var xp_label: Label
 var next_button: Button
 var extra_questions := [["Which word means goodbye?","Which is a polite word?"],["She ___ my friend.","They ___ students."],["Choose the correct spelling.","Choose the correct spelling."],["What is your name?","Nice to meet you."],["Anna likes apples. What does she like?","Ben lives in a town. Where does he live?"]]
 var extra_answers := [[["Bye","Hello","Yes"],["Please","Table","Blue"]],[["is","am","are"],["are","is","am"]],[["Teacher","Techer","Teachar"],["School","Scool","Skool"]],[["My name is Ali.","I am ten years old.","Good night."],["Nice to meet you too.","I am a book.","Yesterday."]],[["Apples","Bananas","Rice"],["In a town","In a forest","On a ship"]]]
-var quiz_data := [
-[["What does Hello mean?","A greeting","A number","A color",0],["Which word means the opposite of goodbye?","Night","Hello","Thanks",1],["Which is a polite word?","Table","Seven","Please",2]],
-[["I ___ a student.","am","is","are",0],["She ___ happy.","am","is","are",1],["They ___ friends.","is","am","are",2]],
-[["Choose the correct spelling.","Friend","Freind","Frend",0],["Choose the correct spelling.","Helo","Hello","Hallo",1],["Choose the correct spelling.","Thenk","Thnaks","Thanks",2]],
-[["How are you?","I'm fine, thanks.","A book.","Monday.",0],["What is your name?","I'm ten.","My name is Ali.","I'm fine.",1],["Nice to meet you.","It's red.","I'm at home.","Nice to meet you too.",2]],
-[["Tom has a dog. What pet does Tom have?","A dog","A cat","A bird",0],["Anna lives in a small house. Where does she live?","A school","A house","A shop",1],["Ben reads a book every evening. When does he read?","Morning","Afternoon","Evening",2]]
-]
+var quiz_data := [[["Translate into Tajik: hello","салом","хайр","ташаккур",0],["Translate into Tajik: goodbye","хайр","ташаккур","лутфан",0],["Translate into Tajik: thanks","ташаккур","лутфан","бубахшед",0],["Translate into Tajik: please","лутфан","бубахшед","ном",0],["Translate into Tajik: sorry","бубахшед","ном","дӯст",0],["Translate into Tajik: name","ном","дӯст","субҳ",0],["Translate into Tajik: friend","дӯст","субҳ","шаб",0],["Translate into Tajik: morning","субҳ","шаб","шом",0],["Translate into Tajik: night","шаб","шом","хуш омадед",0],["Translate into Tajik: evening","шом","хуш омадед","ҳа",0],["Translate into Tajik: welcome","хуш омадед","ҳа","не",0],["Translate into Tajik: yes","ҳа","не","хуб",0],["Translate into Tajik: no","не","хуб","нағз",0],["Translate into Tajik: good","хуб","нағз","вохӯрдан",0],["Translate into Tajik: fine","нағз","вохӯрдан","имрӯз",0],["Translate into Tajik: meet","вохӯрдан","имрӯз","фардо",0],["Translate into Tajik: today","имрӯз","фардо","салом",0],["Translate into Tajik: tomorrow","фардо","салом","хайр",0]],[["Use am with I, is with he/she/it, and are with you/we/they. Negative: I am not. Question: Are you a student?\n\nChoose the correct example.","I am Ali.","I is Ali.","I are Ali.",0]],[["Choose the English word: салом","hello","thanks","please",0],["Choose the English word: хайр","goodbye","please","sorry",0],["Choose the English word: ташаккур","thanks","sorry","name",0],["Choose the English word: лутфан","please","name","friend",0],["Choose the English word: бубахшед","sorry","friend","morning",0],["Choose the English word: ном","name","morning","night",0],["Choose the English word: дӯст","friend","night","evening",0],["Choose the English word: субҳ","morning","evening","welcome",0]],[["Hello! What is your name?","My name is Ali.","A number.","Yesterday.",0]],[["My name is Ali. I am a student.\n\nWhat is his name?","Ali","Tom","John",0]],[["Translate into Tajik: mother","модар","падар","бародар",0],["Translate into Tajik: father","падар","бародар","хоҳар",0],["Translate into Tajik: brother","бародар","хоҳар","писар",0],["Translate into Tajik: sister","хоҳар","писар","духтар",0],["Translate into Tajik: son","писар","духтар","оила",0],["Translate into Tajik: daughter","духтар","оила","кӯдак",0],["Translate into Tajik: family","оила","кӯдак","волидон",0],["Translate into Tajik: baby","кӯдак","волидон","амак",0],["Translate into Tajik: parents","волидон","амак","хола",0],["Translate into Tajik: uncle","амак","хола","амакбача",0],["Translate into Tajik: aunt","хола","амакбача","бибӣ",0],["Translate into Tajik: cousin","амакбача","бибӣ","бобо",0],["Translate into Tajik: grandmother","бибӣ","бобо","фарзанд",0],["Translate into Tajik: grandfather","бобо","фарзанд","кӯдакон",0],["Translate into Tajik: child","фарзанд","кӯдакон","шавҳар",0],["Translate into Tajik: children","кӯдакон","шавҳар","ҳамсар",0],["Translate into Tajik: husband","шавҳар","ҳамсар","модар",0],["Translate into Tajik: wife","ҳамсар","модар","падар",0]],[["My, your, his, her, our and their show possession. They come before nouns: my book, her sister.\n\nChoose the correct example.","This is my mother.","This is I mother.","This is me mother.",0]],[["Choose the English word: модар","mother","brother","sister",0],["Choose the English word: падар","father","sister","son",0],["Choose the English word: бародар","brother","son","daughter",0],["Choose the English word: хоҳар","sister","daughter","family",0],["Choose the English word: писар","son","family","baby",0],["Choose the English word: духтар","daughter","baby","parents",0],["Choose the English word: оила","family","parents","uncle",0],["Choose the English word: кӯдак","baby","uncle","aunt",0]],[["Who is she?","She is my sister.","A number.","Yesterday.",0]],[["I have one brother and two sisters.\n\nHow many sisters?","Two","One","Three",0]]]
 var questions := ["What does Hello mean?","I ___ a student.","Choose the correct spelling.","How are you?","Tom has a dog. What pet does Tom have?"]
 var answers := [["A greeting","A number","A color"],["am","is","are"],["Friend","Freind","Frend"],["I'm fine, thanks.","Good night yesterday.","A book."],["A dog","A cat","A bird"]]
 var travel := 0.0
@@ -120,7 +114,7 @@ func _ready():
 	roadbed.size = Vector3(4.15,0.12,1.12)
 	var gold := material(Color("#e8b74c"),0.35)
 	var purple := material(Color("#8051bb"))
-	for i in range(48):
+	for i in range(98):
 		var z := -float(i)*0.96
 		var x := path_x(z)
 		var angle := atan(cos(z*0.13)*0.52)
@@ -139,6 +133,10 @@ func _ready():
 			station_positions.append(Vector3(x,0.65,z))
 			var label := Label3D.new()
 			label.text = station_names[station_positions.size()-1]
+			if station_positions.size() == 1:
+				label.text = "Greetings\nVocabulary"
+			elif station_positions.size() == 6:
+				label.text = "Family\nVocabulary"
 			label.font_size = 48
 			label.pixel_size = 0.009
 			label.billboard = BaseMaterial3D.BILLBOARD_ENABLED
@@ -183,7 +181,7 @@ func _ready():
 	var bark := material(Color("#62432c"))
 	var leaves := [material(Color("#338a58")),material(Color("#60b94e")),material(Color("#94d65b"))]
 	for i in range(18):
-		var z := rng.randf_range(-42,5)
+		var z := rng.randf_range(-92,5)
 		var x: float = path_x(z)+ (1 if i%2==0 else -1)*rng.randf_range(4,17)
 		var real_tree: Node3D = null
 		if real_tree != null:
@@ -203,7 +201,7 @@ func _ready():
 			crown_origins.append(crown.position)
 	var flower_colors := [material(Color("#ff8ab3")),material(Color("#ffe16b")),material(Color("#e8b7ff"))]
 	for i in range(40):
-		var z := rng.randf_range(-42,3)
+		var z := rng.randf_range(-92,3)
 		var x: float = path_x(z) + (1 if i%2==0 else -1)*rng.randf_range(3.0,10.0)
 		ball(Vector3(x,0.18,z),Vector3(0.65,0.4,0.65),leaves[i%3])
 		for j in range(5):
@@ -293,13 +291,13 @@ func _unhandled_input(event):
 	elif event is InputEventScreenDrag:
 		if event.position.distance_to(touch_start) > 12:
 			touch_moved = true
-		target_travel = clampf(target_travel-event.relative.y*0.035,0,32)
+		target_travel = clampf(target_travel-event.relative.y*0.035,0,85)
 		update_camera()
 	elif event is InputEventMouseButton and event.pressed:
 		if event.button_index == MOUSE_BUTTON_LEFT:
 			select_station(event.position)
 		if event.button_index == MOUSE_BUTTON_WHEEL_DOWN:
-			target_travel = minf(32,target_travel+2)
+			target_travel = minf(85,target_travel+2)
 		elif event.button_index == MOUSE_BUTTON_WHEEL_UP:
 			target_travel = maxf(0,target_travel-2)
 		update_camera()
@@ -371,7 +369,7 @@ func setup_lessons():
 	column.add_child(next_button)
 	xp_label = Label.new()
 	layer.add_child(xp_label)
-	xp_label.position = Vector2(16,65)
+	xp_label.position = Vector2(16,100)
 	xp_label.add_theme_font_size_override("font_size",24)
 	xp_label.add_theme_constant_override("outline_size",8)
 	load_progress()
@@ -389,9 +387,10 @@ func open_lesson(i: int):
 	show_question()
 func show_question():
 	var i := selected_station
-	var q: String = questions[i] if question_index == 0 else extra_questions[i][question_index-1]
-	var choices: Array = answers[i] if question_index == 0 else extra_answers[i][question_index-1]
-	lesson_title.text = station_names[i]+"  •  "+str(question_index+1)+"/3\n\n"+q
+	var item: Array = quiz_data[i][question_index]
+	var q: String = item[0]
+	var choices: Array = item.slice(1,4)
+	lesson_title.text = ("Greetings" if i < 5 else "Family")+" • "+station_names[i]+" • "+str(question_index+1)+"/"+str(quiz_data[i].size())+"\n\n"+q
 	var column := lesson_title.get_parent()
 	for j in range(3):
 		var button := column.get_node("Answer"+str(j)) as Button
@@ -403,7 +402,7 @@ func show_question():
 	lesson_panel.reset_size()
 	lesson_panel.position = (get_viewport().get_visible_rect().size-lesson_panel.size)*0.5
 func check_answer(i: int):
-	if (i+question_index)%3 != 0:
+	if (i+question_index)%3 != int(quiz_data[selected_station][question_index][4]):
 		lesson_feedback.modulate = Color("#ff9b9b")
 		lesson_feedback.text = "Try again!"
 		return
@@ -411,10 +410,10 @@ func check_answer(i: int):
 	lesson_feedback.text = "Correct! Well done!"
 	for j in range(3):
 		(lesson_title.get_parent().get_node("Answer"+str(j)) as Button).disabled = true
-	next_button.text = "Finish lesson" if question_index == 2 else "Continue"
+	next_button.text = "Finish lesson" if question_index == quiz_data[selected_station].size()-1 else "Continue"
 	next_button.show()
 func advance_question():
-	if question_index < 2:
+	if question_index < quiz_data[selected_station].size()-1:
 		question_index += 1
 		show_question()
 	else:
@@ -425,15 +424,15 @@ func advance_question():
 		refresh_progress()
 		lesson_panel.hide()
 func refresh_progress():
-	xp_label.text = "★ "+str(xp)+" XP  •  "+str(completed.size())+"/5"
+	xp_label.text = "★ "+str(xp)+" XP  •  "+str(completed.size())+"/10"
 	for i in range(station_labels.size()):
-		station_labels[i].text = ("★ " if completed.has(i) else "")+station_names[i]
+		station_labels[i].text = ("★ " if completed.has(i) else "")+(("Greetings\n" if i == 0 else "Family\n" if i == 5 else "")+station_names[i])
 		station_labels[i].modulate = Color("#ffe16b") if completed.has(i) else Color.WHITE
 func save_progress():
 	var cfg := ConfigFile.new()
 	cfg.set_value("progress","xp",xp)
 	cfg.set_value("progress","completed",completed)
-	cfg.save("user://prototype19.cfg")
+	cfg.save("user://prototype20.cfg")
 func load_progress():
 	var cfg := ConfigFile.new()
 	if cfg.load("user://prototype19.cfg") == OK:
