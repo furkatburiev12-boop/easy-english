@@ -13,6 +13,7 @@ var question_index := 0
 var xp := 0
 var completed: Array[int] = []
 var station_labels: Array[Label3D] = []
+var station_tops: Array[MeshInstance3D] = []
 var xp_label: Label
 var next_button: Button
 var extra_questions := [["Which word means goodbye?","Which is a polite word?"],["She ___ my friend.","They ___ students."],["Choose the correct spelling.","Choose the correct spelling."],["What is your name?","Nice to meet you."],["Anna likes apples. What does she like?","Ben lives in a town. Where does he live?"]]
@@ -154,7 +155,7 @@ func _ready():
 			top.top_radius = 0.72
 			top.bottom_radius = 0.8
 			top.height = 0.28
-			mesh_at(top,Vector3(x,0.55,z),purple)
+			station_tops.append(mesh_at(top,Vector3(x,0.55,z),purple))
 			var jewel := material(Color("#fff0a0"),0.25)
 			var icon_type: int = int(i / 10.0) % 5
 			if icon_type == 0:
@@ -457,13 +458,26 @@ func refresh_progress():
 	xp_label.text = str(xp)+" XP  •  "+str(completed.size())+"/10"
 	for i in range(station_labels.size()):
 		station_labels[i].text = ("★ " if completed.has(i) else "")+(("Greetings\n" if i == 0 else "Family\n" if i == 5 else "")+station_names[i])
-		station_labels[i].modulate = Color("#ffe16b") if completed.has(i) else Color.WHITE
+		station_labels[i].modulate = Color("#a9ffab") if completed.has(i) else Color.WHITE
+		if completed.has(i):
+			station_tops[i].material_override = material(Color("#27b785"))
 func save_progress():
 	var cfg := ConfigFile.new()
 	cfg.set_value("progress","xp",xp)
 	cfg.set_value("progress","completed",completed)
 	cfg.save("user://prototype20.cfg")
 func load_progress():
+	if OS.has_feature("web"):
+		var raw = JavaScriptBridge.eval("(()=>{try{return localStorage.getItem('easyEnglish')||'{}'}catch(e){return '{}'}})()", true)
+		var state = JSON.parse_string(str(raw))
+		if state is Dictionary:
+			xp = int(state.get("xp",0))
+			completed.clear()
+			for i in range(station_names.size()):
+				var key := str(int(i / 5.0))+"-"+str(i % 5)
+				if key in state.get("done",[]):
+					completed.append(i)
+		return
 	var cfg := ConfigFile.new()
 	if cfg.load("user://prototype20.cfg") == OK or cfg.load("user://prototype19.cfg") == OK:
 		xp = int(cfg.get_value("progress","xp",0))
