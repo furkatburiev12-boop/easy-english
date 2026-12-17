@@ -65,13 +65,13 @@ func _ready():
 	env.environment.background_color = Color("#a8e3fa")
 	env.environment.ambient_light_source = Environment.AMBIENT_SOURCE_COLOR
 	env.environment.ambient_light_color = Color("#d6e8ff")
-	env.environment.ambient_light_energy = 0.65
+	env.environment.ambient_light_energy = 0.48
 	add_child(env)
 	var sun := DirectionalLight3D.new()
 	sun.rotation_degrees = Vector3(-48,-35,0)
 	sun.shadow_enabled = true
 	sun.directional_shadow_max_distance = 45.0
-	sun.light_energy = 0.65
+	sun.light_energy = 0.48
 	add_child(sun)
 	var grass := material(Color("#527d32"))
 	var noise := FastNoiseLite.new()
@@ -82,7 +82,7 @@ func _ready():
 	tex.seamless = true
 	tex.noise = noise
 	var gradient := Gradient.new()
-	gradient.colors = PackedColorArray([Color("#65ad48"), Color("#a2d76a")])
+	gradient.colors = PackedColorArray([Color("#438c45"), Color("#78b951")])
 	tex.color_ramp = gradient
 	grass.albedo_color = Color.WHITE
 	grass.albedo_texture = tex
@@ -99,13 +99,13 @@ func _ready():
 		var angle := atan(cos(z*0.13)*0.52)
 		for j in range(5):
 			var tile := BoxMesh.new()
-			tile.size = Vector3(0.77,0.15,0.95)
+			tile.size = Vector3(0.81,0.15,1.04)
 			var stone := material(Color("#8051bb").lightened(rng.randf_range(0,0.13)))
 			var n := mesh_at(tile,Vector3(x+(j-2)*0.78,0.04,z),stone)
 			n.rotation.y = angle
 		for side in [-1,1]:
 			var edge := BoxMesh.new()
-			edge.size = Vector3(0.19,0.22,0.97)
+			edge.size = Vector3(0.22,0.22,1.06)
 			mesh_at(edge,Vector3(x+side*2.05,0.1,z),gold).rotation.y = angle
 		if i%10 == 4:
 			var base := CylinderMesh.new()
@@ -144,7 +144,7 @@ func _ready():
 			crowns.append(crown)
 			crown_origins.append(crown.position)
 	var flower_colors := [material(Color("#ff8ab3")),material(Color("#ffe16b")),material(Color("#e8b7ff"))]
-	for i in range(24):
+	for i in range(40):
 		var z := rng.randf_range(-42,3)
 		var x: float = path_x(z) + (1 if i%2==0 else -1)*rng.randf_range(3.0,10.0)
 		ball(Vector3(x,0.18,z),Vector3(0.65,0.4,0.65),leaves[i%3])
@@ -156,9 +156,10 @@ func _ready():
 	for i in range(10):
 		ball(Vector3((-1 if i%2==0 else 1)*22,-2,-float(i)*8-12),Vector3(24,24+rng.randf_range(0,10),24),hills[i%3])
 	var cloud := material(Color("#fff9ef"))
+	cloud.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
 	for i in range(6):
 		for j in range(4):
-			ball(Vector3(-22+i*9+j*1.7,14+sin(j)*0.7,-38-i*4),Vector3(5,2.5,3),cloud)
+			ball(Vector3(-22+i*9+j*1.7,14+sin(j)*1.1,-38-i*4),Vector3(5,3.2,3),cloud)
 	var wall := material(Color("#ffe2aa"))
 	var roof := material(Color("#dc7964"))
 	for i in range(3):
@@ -176,9 +177,20 @@ func _ready():
 		var door := BoxMesh.new()
 		door.size = Vector3(0.8,1.4,0.15)
 		mesh_at(door,Vector3(x,0.7,z+1.5),bark)
+		var glass := material(Color("#65b9d8"),0.3)
+		for side in [-1,1]:
+			var frame := BoxMesh.new()
+			frame.size = Vector3(0.68,0.78,0.16)
+			mesh_at(frame,Vector3(x+side*0.95,1.55,z+1.52),bark)
+			var pane := BoxMesh.new()
+			pane.size = Vector3(0.48,0.58,0.18)
+			mesh_at(pane,Vector3(x+side*0.95,1.55,z+1.61),glass)
+		var chimney := BoxMesh.new()
+		chimney.size = Vector3(0.48,1.3,0.48)
+		mesh_at(chimney,Vector3(x+0.85,3.7,z),bark)
 	var rock := material(Color("#69746d"))
 	for i in range(18):
-		ball(Vector3(13+rng.randf_range(-2,2),rng.randf_range(0,6),-22+rng.randf_range(-4,4)),Vector3(5,6,5),rock)
+		ball(Vector3(8+rng.randf_range(-2,2),rng.randf_range(0,6),-16+rng.randf_range(-2,2)),Vector3(5,6,5),rock)
 	var blue := material(Color("#55cce8"),0.2)
 	var flow := Shader.new()
 	flow.code = """shader_type spatial;
@@ -195,14 +207,14 @@ void fragment(){
 	flowing.shader = flow
 	var fall := QuadMesh.new()
 	fall.size = Vector2(2.3,6.5)
-	mesh_at(fall,Vector3(10,3.25,-18.8),flowing)
+	mesh_at(fall,Vector3(6.8,3.25,-12.8),flowing)
 	var pool := PlaneMesh.new()
 	pool.size = Vector2(6,5)
-	mesh_at(pool,Vector3(10,0.16,-17),flowing)
+	mesh_at(pool,Vector3(6.8,0.16,-11),flowing)
 	for i in range(45):
-		var drop := ball(Vector3(10+rng.randf_range(-0.8,0.8),rng.randf_range(0,7),-20),Vector3(0.15,0.8,0.15),blue)
+		var drop := ball(Vector3(6.8+rng.randf_range(-0.8,0.8),rng.randf_range(0,7),-12.7),Vector3(0.15,0.8,0.15),blue)
 		water.append(drop)
-	ball(Vector3(10,0,-19),Vector3(7,0.25,5),blue)
+	ball(Vector3(6.8,0,-12),Vector3(7,0.25,5),blue)
 	if camera == null:
 		camera = Camera3D.new()
 		add_child(camera)
