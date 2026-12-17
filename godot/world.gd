@@ -3,6 +3,7 @@ var camera: Camera3D
 var station_names := ["Vocabulary","Grammar","Practice","Conversation","Reading","Vocabulary","Grammar","Practice","Conversation","Reading"]
 var station_positions: Array[Vector3] = []
 var lesson_panel: PanelContainer
+var lesson_layer: CanvasLayer
 var lesson_title: Label
 var lesson_feedback: Label
 var touch_start := Vector2.ZERO
@@ -320,7 +321,7 @@ func _process(delta):
 			drop.position.y = 7
 
 func select_station(pos: Vector2):
-	if lesson_panel.visible:
+	if lesson_layer.visible:
 		return
 	var best := 85.0
 	var chosen := -1
@@ -337,11 +338,16 @@ func select_station(pos: Vector2):
 func setup_lessons():
 	var layer := CanvasLayer.new()
 	add_child(layer)
+	lesson_layer = CanvasLayer.new()
+	lesson_layer.layer = 5
+	add_child(lesson_layer)
+	lesson_layer.hide()
 	lesson_panel = PanelContainer.new()
-	layer.add_child(lesson_panel)
-	lesson_panel.hide()
+	lesson_layer.add_child(lesson_panel)
+	lesson_layer.hide()
 	lesson_panel.set_anchors_and_offsets_preset(Control.PRESET_TOP_LEFT)
 	lesson_panel.custom_minimum_size = Vector2(minf(460,get_viewport().get_visible_rect().size.x*0.88),0)
+	lesson_panel.size = Vector2(1,1)
 	var style := StyleBoxFlat.new()
 	style.bg_color = Color("#30205c")
 	style.set_corner_radius_all(20)
@@ -382,14 +388,15 @@ func setup_lessons():
 	lesson_feedback.add_theme_font_size_override("font_size",20)
 	var close := Button.new()
 	close.text = "Back to adventure"
-	close.pressed.connect(func(): lesson_panel.hide())
+	close.pressed.connect(func(): lesson_layer.hide())
 	column.add_child(close)
-	lesson_panel.hide()
+	lesson_layer.hide()
 func open_lesson(i: int):
 	selected_station = i
 	question_index = 0
 	show_question()
-	lesson_panel.show()
+	lesson_layer.show()
+	call_deferred("center_lesson")
 func show_question():
 	var i := selected_station
 	var item: Array = quiz_data[i][question_index]
@@ -404,7 +411,10 @@ func show_question():
 	lesson_feedback.text = ""
 	next_button.hide()
 	lesson_panel.custom_minimum_size.x = minf(460,get_viewport().get_visible_rect().size.x-32)
-	lesson_panel.reset_size()
+	call_deferred("center_lesson")
+func center_lesson():
+	lesson_panel.set_anchors_and_offsets_preset(Control.PRESET_TOP_LEFT)
+	lesson_panel.size = lesson_panel.get_combined_minimum_size()
 	lesson_panel.position = (get_viewport().get_visible_rect().size-lesson_panel.size)*0.5
 func check_answer(i: int):
 	if (i+question_index)%3 != int(quiz_data[selected_station][question_index][4]):
@@ -427,7 +437,7 @@ func advance_question():
 			xp += 30
 			save_progress()
 		refresh_progress()
-		lesson_panel.hide()
+		lesson_layer.hide()
 func refresh_progress():
 	xp_label.text = str(xp)+" XP  •  "+str(completed.size())+"/10"
 	for i in range(station_labels.size()):
