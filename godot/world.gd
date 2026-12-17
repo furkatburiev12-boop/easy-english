@@ -23,8 +23,8 @@ func mesh_at(mesh: Mesh, p: Vector3, m: Material) -> MeshInstance3D:
 	return n
 func ball(p: Vector3, s: Vector3, m: Material):
 	var sphere := SphereMesh.new()
-	sphere.radial_segments = 12
-	sphere.rings = 6
+	sphere.radial_segments = 24
+	sphere.rings = 12
 	var n := mesh_at(sphere, p, m)
 	n.scale = s
 	return n
@@ -62,16 +62,16 @@ func _ready():
 	var env := WorldEnvironment.new()
 	env.environment = Environment.new()
 	env.environment.background_mode = Environment.BG_COLOR
-	env.environment.background_color = Color("#a4d8ef")
+	env.environment.background_color = Color("#a8e3fa")
 	env.environment.ambient_light_source = Environment.AMBIENT_SOURCE_COLOR
 	env.environment.ambient_light_color = Color("#d6e8ff")
-	env.environment.ambient_light_energy = 0.45
+	env.environment.ambient_light_energy = 0.65
 	add_child(env)
 	var sun := DirectionalLight3D.new()
 	sun.rotation_degrees = Vector3(-48,-35,0)
 	sun.shadow_enabled = true
 	sun.directional_shadow_max_distance = 45.0
-	sun.light_energy = 0.85
+	sun.light_energy = 0.65
 	add_child(sun)
 	var grass := material(Color("#527d32"))
 	var noise := FastNoiseLite.new()
@@ -82,7 +82,7 @@ func _ready():
 	tex.seamless = true
 	tex.noise = noise
 	var gradient := Gradient.new()
-	gradient.colors = PackedColorArray([Color("#315a20"), Color("#83a84b")])
+	gradient.colors = PackedColorArray([Color("#65ad48"), Color("#a2d76a")])
 	tex.color_ramp = gradient
 	grass.albedo_color = Color.WHITE
 	grass.albedo_texture = tex
@@ -123,11 +123,11 @@ func _ready():
 			marker.size = Vector3(0.65,0.18,0.48)
 			mesh_at(marker,Vector3(x,0.81,z),jewel).rotation.y = angle
 	var bark := material(Color("#62432c"))
-	var leaves := [material(Color("#285b29")),material(Color("#407c32")),material(Color("#65963d"))]
+	var leaves := [material(Color("#338a58")),material(Color("#60b94e")),material(Color("#94d65b"))]
 	for i in range(65):
 		var z := rng.randf_range(-205,5)
 		var x := path_x(z)+ (1 if i%2==0 else -1)*rng.randf_range(4,17)
-		var real_tree := asset_at("res://nature/tree/model.gltf",Vector3(x,0,z),rng.randf_range(4.5,7.0)) if ResourceLoader.exists("res://nature/tree/model.gltf") else null
+		var real_tree: Node3D = null
 		if real_tree != null:
 			plants.append(real_tree)
 			plant_origins.append(real_tree.rotation)
@@ -137,31 +137,45 @@ func _ready():
 		trunk.bottom_radius = 0.3
 		trunk.height = 3.0
 		mesh_at(trunk,Vector3(x,1.5,z),bark)
-		for j in range(15):
+		for j in range(9):
 			var a := float(j)*2.399
 			var radius := rng.randf_range(0.25,1.3)
-			var crown := ball(Vector3(x+cos(a)*radius,3.1+rng.randf_range(0,2.2),z+sin(a)*radius),Vector3(1.25,1.45,1.2),leaves[j%3])
+			var crown := ball(Vector3(x+cos(a)*radius,3.1+rng.randf_range(0,2.2),z+sin(a)*radius),Vector3(2.1,2.3,2.0),leaves[j%3])
 			crowns.append(crown)
 			crown_origins.append(crown.position)
-	for i in range(28):
+	var flower_colors := [material(Color("#ff8ab3")),material(Color("#ffe16b")),material(Color("#e8b7ff"))]
+	for i in range(72):
 		var z := rng.randf_range(-42,3)
-		var x := path_x(z) + (1 if i%2==0 else -1)*rng.randf_range(3.0,8.0)
-		var plant := asset_at("res://nature/vegetation/model.gltf",Vector3(x,0,z),rng.randf_range(0.4,0.95))
-		if plant != null:
-			plants.append(plant)
-			plant_origins.append(plant.rotation)
-	for i in range(12):
-		var z := rng.randf_range(-42,2)
-		var x := path_x(z) + (1 if i%2==0 else -1)*rng.randf_range(3.4,12.0)
-		asset_at("res://nature/rock/model.gltf",Vector3(x,0,z),rng.randf_range(0.5,2.0))
-	var mountain := material(Color("#667b75"))
+		var x: float = path_x(z) + (1 if i%2==0 else -1)*rng.randf_range(3.0,10.0)
+		ball(Vector3(x,0.18,z),Vector3(0.65,0.4,0.65),leaves[i%3])
+		for j in range(5):
+			var angle: float = j*TAU/5
+			ball(Vector3(x+cos(angle)*0.13,0.43,z+sin(angle)*0.13),Vector3(0.22,0.13,0.22),flower_colors[i%3])
+		ball(Vector3(x,0.48,z),Vector3(0.15,0.15,0.15),gold)
+	var hills := [material(Color("#77b9a0")),material(Color("#91c9b5")),material(Color("#a5cdd2"))]
 	for i in range(10):
-		var peak := CylinderMesh.new()
-		peak.top_radius = 0.8
-		peak.bottom_radius = 12.0
-		peak.height = rng.randf_range(13,24)
-		peak.radial_segments = 9
-		mesh_at(peak,Vector3((-1 if i%2==0 else 1)*24,peak.height*0.35,-float(i)*7-10),mountain)
+		ball(Vector3((-1 if i%2==0 else 1)*22,-2,-float(i)*8-12),Vector3(24,24+rng.randf_range(0,10),24),hills[i%3])
+	var cloud := material(Color("#fff9ef"))
+	for i in range(6):
+		for j in range(4):
+			ball(Vector3(-22+i*9+j*1.7,14+sin(j)*0.7,-38-i*4),Vector3(5,2.5,3),cloud)
+	var wall := material(Color("#ffe2aa"))
+	var roof := material(Color("#dc7964"))
+	for i in range(3):
+		var z: float = -9-i*12
+		var x: float = path_x(z)-7
+		var house := BoxMesh.new()
+		house.size = Vector3(3,2.5,3)
+		mesh_at(house,Vector3(x,1.25,z),wall)
+		var cap := CylinderMesh.new()
+		cap.top_radius = 0
+		cap.bottom_radius = 2.5
+		cap.height = 1.8
+		cap.radial_segments = 4
+		mesh_at(cap,Vector3(x,3.4,z),roof).rotation.y = PI/4
+		var door := BoxMesh.new()
+		door.size = Vector3(0.8,1.4,0.15)
+		mesh_at(door,Vector3(x,0.7,z+1.5),bark)
 	var rock := material(Color("#69746d"))
 	for i in range(18):
 		ball(Vector3(13+rng.randf_range(-2,2),rng.randf_range(0,6),-22+rng.randf_range(-4,4)),Vector3(5,6,5),rock)
