@@ -1,5 +1,15 @@
 extends Node3D
 var camera: Camera3D
+var station_names := ["Vocabulary","Grammar","Practice","Conversation","Reading"]
+var station_positions: Array[Vector3] = []
+var lesson_panel: PanelContainer
+var lesson_title: Label
+var lesson_feedback: Label
+var touch_start := Vector2.ZERO
+var touch_moved := false
+var selected_station := 0
+var questions := ["What does Hello mean?","I ___ a student.","Choose the correct spelling.","How are you?","Tom has a dog. What pet does Tom have?"]
+var answers := [["A greeting","A number","A color"],["am","is","are"],["Friend","Freind","Frend"],["I'm fine, thanks.","Good night yesterday.","A book."],["A dog","A cat","A bird"]]
 var travel := 0.0
 var elapsed := 0.0
 var crowns: Array[MeshInstance3D] = []
@@ -111,6 +121,15 @@ func _ready():
 			edge.size = Vector3(0.22,0.22,1.06)
 			mesh_at(edge,Vector3(x+cos(angle)*side*2.05,0.1,z-sin(angle)*side*2.05),gold).rotation.y = angle
 		if i%10 == 4:
+			station_positions.append(Vector3(x,0.65,z))
+			var label := Label3D.new()
+			label.text = station_names[station_positions.size()-1]
+			label.font_size = 48
+			label.pixel_size = 0.009
+			label.billboard = BaseMaterial3D.BILLBOARD_ENABLED
+			label.outline_size = 12
+			label.position = Vector3(x,1.85,z)
+			add_child(label)
 			var base := CylinderMesh.new()
 			base.top_radius = 0.8
 			base.bottom_radius = 0.95
@@ -243,15 +262,26 @@ void fragment(){
 		add_child(camera)
 	camera.current = true
 	update_camera()
+	setup_lessons()
 	print("WORLD_LANDSCAPE_READY")
 func update_camera():
 	camera.position = Vector3(path_x(-travel)*0.4,7,5-travel)
 	camera.look_at(Vector3(path_x(-travel-12)*0.4,0,-travel-12), Vector3.UP)
-func _input(event):
-	if event is InputEventScreenDrag:
+func _unhandled_input(event):
+	if event is InputEventScreenTouch:
+		if event.pressed:
+			touch_start = event.position
+			touch_moved = false
+		elif not touch_moved:
+			select_station(event.position)
+	elif event is InputEventScreenDrag:
+		if event.position.distance_to(touch_start) > 12:
+			touch_moved = true
 		target_travel = clampf(target_travel-event.relative.y*0.035,0,32)
 		update_camera()
 	elif event is InputEventMouseButton and event.pressed:
+		if event.button_index == MOUSE_BUTTON_LEFT:
+			select_station(event.position)
 		if event.button_index == MOUSE_BUTTON_WHEEL_DOWN:
 			target_travel = minf(32,target_travel+2)
 		elif event.button_index == MOUSE_BUTTON_WHEEL_UP:
@@ -270,3 +300,66 @@ func _process(delta):
 		drop.position.y -= delta*5
 		if drop.position.y < 0:
 			drop.position.y = 7
+
+func select_station(pos: Vector2):
+	if lesson_panel.visible:
+		return
+	var best := 85.0
+	var chosen := -1
+	for i in range(station_positions.size()):
+		var p := station_positions[i]
+		if camera.is_position_behind(p):
+			continue
+		var distance := camera.unproject_position(p).distance_to(pos)
+		if distance < best:
+			best = distance
+			chosen = i
+	if chosen >= 0:
+		open_lesson(chosen)
+func setup_lessons():
+	var layer := CanvasLayer.new()
+	add_child(layer)
+	lesson_panel = PanelContainer.new()
+	layer.add_child(lesson_panel)
+	lesson_panel.set_anchors_and_offsets_preset(Control.PRESET_CENTER)
+	lesson_panel.custom_minimum_size = Vector2(280,0)
+	var style := StyleBoxFlat.new()
+	style.bg_color = Color("#30205c")
+	style.set_corner_radius_all(20)
+	style.content_margin_left = 18
+	style.content_margin_right = 18
+	style.content_margin_top = 18
+	style.content_margin_bottom = 18
+	lesson_panel.add_theme_stylebox_override("panel",style)
+	var column := VBoxContainer.new()
+	column.add_theme_constant_override("separation",12)
+	lesson_panel.add_child(column)
+	lesson_title = Label.new()
+	lesson_title.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	column.add_child(lesson_title)
+	for i in range(3):
+		var button := Button.new()
+		button.custom_minimum_size.y = 44
+		button.name = "Answer"+str(i)
+		button.pressed.connect(check_answer.bind(i))
+		column.add_child(button)
+	lesson_feedback = Label.new()
+	column.add_child(lesson_feedback)
+	var close := Button.new()
+	close.text = "Back to adventure"
+	close.pressed.connect(func(): lesson_panel.hide())
+	column.add_child(close)
+	lesson_panel.hide()
+func open_lesson(i: int):
+	selected_station = i
+	lesson_title.text = station_names[i]+"\n"+questions[i]
+	var column := lesson_title.get_parent()
+	for j in range(3):
+		var button := column.get_node("Answer"+str(j)) as Button
+		button.text = answers[i][j]
+	lesson_feedback.text = ""
+	lesson_panel.show()
+	lesson_panel.reset_size()
+	lesson_panel.position = (get_viewport().get_visible_rect().size-lesson_panel.size)*0.5
+func check_answer(i: int):
+	lesson_feedback.text = "Correct! Well done!" if i == 0 else "Try again!"
