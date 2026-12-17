@@ -91,12 +91,15 @@ func _ready():
 	var ground := BoxMesh.new()
 	ground.size = Vector3(100,0.5,260)
 	mesh_at(ground,Vector3(0,-0.3,-100),grass)
+	var roadbed := BoxMesh.new()
+	roadbed.size = Vector3(4.15,0.12,1.12)
 	var gold := material(Color("#e8b74c"),0.35)
 	var purple := material(Color("#8051bb"))
 	for i in range(220):
 		var z := -float(i)*0.96
 		var x := path_x(z)
 		var angle := atan(cos(z*0.13)*0.52)
+		mesh_at(roadbed,Vector3(x,-0.015,z),purple).rotation.y = angle
 		for j in range(5):
 			var tile := BoxMesh.new()
 			tile.size = Vector3(0.81,0.15,1.04)
@@ -152,7 +155,7 @@ func _ready():
 			var angle: float = j*TAU/5
 			ball(Vector3(x+cos(angle)*0.13,0.43,z+sin(angle)*0.13),Vector3(0.22,0.13,0.22),flower_colors[i%3])
 		ball(Vector3(x,0.48,z),Vector3(0.15,0.15,0.15),gold)
-	var hills := [material(Color("#77b9a0")),material(Color("#91c9b5")),material(Color("#a5cdd2"))]
+	var hills := [material(Color("#438c75")),material(Color("#68a990")),material(Color("#83b5a8"))]
 	for i in range(10):
 		ball(Vector3((-1 if i%2==0 else 1)*22,-2,-float(i)*8-12),Vector3(24,24+rng.randf_range(0,10),24),hills[i%3])
 	var cloud := material(Color("#fff9ef"))
@@ -177,6 +180,14 @@ func _ready():
 		var door := BoxMesh.new()
 		door.size = Vector3(0.8,1.4,0.15)
 		mesh_at(door,Vector3(x,0.7,z+1.5),bark)
+		var window := BoxMesh.new()
+		window.size = Vector3(0.58,0.68,0.12)
+		var glass := material(Color("#77cce5"),0.3)
+		for side in [-1,1]:
+			mesh_at(window,Vector3(x+side*0.98,1.55,z+1.53),glass)
+		var chimney := BoxMesh.new()
+		chimney.size = Vector3(0.48,1.4,0.48)
+		mesh_at(chimney,Vector3(x+0.85,3.65,z),roof)
 		var glass := material(Color("#65b9d8"),0.3)
 		for side in [-1,1]:
 			var frame := BoxMesh.new()
