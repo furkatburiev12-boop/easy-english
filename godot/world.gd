@@ -23,8 +23,8 @@ func mesh_at(mesh: Mesh, p: Vector3, m: Material) -> MeshInstance3D:
 	return n
 func ball(p: Vector3, s: Vector3, m: Material):
 	var sphere := SphereMesh.new()
-	sphere.radial_segments = 24
-	sphere.rings = 12
+	sphere.radial_segments = 16
+	sphere.rings = 8
 	var n := mesh_at(sphere, p, m)
 	n.scale = s
 	return n
@@ -137,14 +137,14 @@ func _ready():
 		trunk.bottom_radius = 0.3
 		trunk.height = 3.0
 		mesh_at(trunk,Vector3(x,1.5,z),bark)
-		for j in range(9):
+		for j in range(5):
 			var a := float(j)*2.399
 			var radius := rng.randf_range(0.25,1.3)
 			var crown := ball(Vector3(x+cos(a)*radius,3.1+rng.randf_range(0,2.2),z+sin(a)*radius),Vector3(2.1,2.3,2.0),leaves[j%3])
 			crowns.append(crown)
 			crown_origins.append(crown.position)
 	var flower_colors := [material(Color("#ff8ab3")),material(Color("#ffe16b")),material(Color("#e8b7ff"))]
-	for i in range(72):
+	for i in range(24):
 		var z := rng.randf_range(-42,3)
 		var x: float = path_x(z) + (1 if i%2==0 else -1)*rng.randf_range(3.0,10.0)
 		ball(Vector3(x,0.18,z),Vector3(0.65,0.4,0.65),leaves[i%3])
@@ -203,13 +203,14 @@ void fragment(){
 		var drop := ball(Vector3(10+rng.randf_range(-0.8,0.8),rng.randf_range(0,7),-20),Vector3(0.15,0.8,0.15),blue)
 		water.append(drop)
 	ball(Vector3(10,0,-19),Vector3(7,0.25,5),blue)
-	camera = Camera3D.new()
-	add_child(camera)
+	if camera == null:
+		camera = Camera3D.new()
+		add_child(camera)
 	camera.current = true
 	update_camera()
 func update_camera():
 	camera.position = Vector3(path_x(-travel)*0.4,7,5-travel)
-	camera.look_at(Vector3(path_x(-travel-12)*0.4,0,-travel-12))
+	camera.look_at_from_position(camera.position, Vector3(path_x(-travel-12)*0.4,0,-travel-12), Vector3.UP)
 func _input(event):
 	if event is InputEventScreenDrag:
 		target_travel = clampf(target_travel-event.relative.y*0.035,0,185)
