@@ -88,6 +88,11 @@ func _ready():
 	if OS.has_feature("web") and str(JavaScriptBridge.eval("new URLSearchParams(location.search).get('end') || '0'",true)) == "1":
 		travel = 85.0
 		target_travel = 85.0
+	if OS.has_feature("web"):
+		var station := int(str(JavaScriptBridge.eval("new URLSearchParams(location.search).get('station') || '-1'",true)))
+		if station >= 0:
+			travel = clampf(float(station)*9.6,0,85)
+			target_travel = travel
 	rng.seed = 2026 + first_unit
 	var env := WorldEnvironment.new()
 	env.environment = Environment.new()
@@ -439,6 +444,18 @@ func setup_lessons():
 		section_picker.add_theme_font_size_override("font_size",20)
 		populate_topics(current)
 		section_picker.item_selected.connect(change_section)
+		var nav := HBoxContainer.new()
+		layer.add_child(nav)
+		nav.set_anchors_and_offsets_preset(Control.PRESET_BOTTOM_WIDE)
+		nav.offset_top = -60
+		nav.offset_bottom = -4
+		for k in range(5):
+			var b := Button.new()
+			b.text = ["Learn","Games","Tests","Ranks","Profile"][k]
+			b.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+			b.add_theme_font_size_override("font_size",16)
+			b.pressed.connect(open_tab.bind(k))
+			nav.add_child(b)
 	xp_label.add_theme_font_size_override("font_size",24)
 	xp_label.add_theme_constant_override("outline_size",8)
 	load_progress()
@@ -545,3 +562,9 @@ func change_section(index: int):
 	var selected: int = section_picker.get_item_id(index)
 	var unit: int = mini(selected,90)
 	JavaScriptBridge.eval("location.href=location.pathname+'?unit="+str(unit)+("&end=1" if selected == 91 else "")+"'",true)
+
+func open_tab(k: int):
+	if k == 0:
+		return
+	var tab: String = ["","games","tests","rankings","profile"][k]
+	JavaScriptBridge.eval("location.href='../index.html#adventure-tab="+tab+"'",true)
