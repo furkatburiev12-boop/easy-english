@@ -160,10 +160,13 @@ jobs:
           mkdir -p godot-preview godot-diagnostic-24
           cp -a preview/. godot-preview/
           cp -a preview/. godot-diagnostic-24/
+          fresh="godot-release-$(printf %.12s "$GITHUB_SHA")"
+          mkdir -p "$fresh"
+          cp -a preview/. "$fresh"/
           git config --global --add safe.directory "$GITHUB_WORKSPACE"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -f godot-preview godot-diagnostic-24
+          git add -f godot-preview godot-diagnostic-24 "$fresh"
           if ! git diff --cached --quiet; then
             git commit -m "Publish Godot 3D browser preview"
             git push origin HEAD:main
