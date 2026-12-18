@@ -283,13 +283,27 @@ jobs:
               v=v.replace('\u200d','').replace('\u200c','').replace('_','')
               if v: ipa[w.lower()]=v
           ipa.update({'hello':'həˈləʊ','goodbye':'ɡʊdˈbaɪ','thanks':'θæŋks','please':'pliːz','sorry':'ˈsɒri','name':'neɪm','friend':'frend'})
-          js='const ipa201='+json.dumps(ipa,ensure_ascii=False)+';const wordRow201=wordRow;wordRow=function(w,i,k){let h=wordRow201(w,i,k);let v=ipa201[w[0].trim().toLowerCase()];if(!v)return h;return h.replace("</b>","</b><small class=\"ipa201\" style=\"display:block;color:#9674d5;font-size:0.9em;font-weight:500;line-height:1.5;overflow-wrap:anywhere\">/"+v+"/</small>")};'
+          js='const ipa201='+json.dumps(ipa,ensure_ascii=False)+';const wordRow201=wordRow;wordRow=function(w,i,k){let h=wordRow201(w,i,k);let v=ipa201[w[0].trim().toLowerCase()];if(!v)return h;return h.replace("</b>",`</b><small class="ipa201" style="display:block;color:#9674d5;font-size:0.9em;font-weight:500;line-height:1.5;overflow-wrap:anywhere">/${v}/</small>`)};'
           pos=s.rfind('</script>')
           assert pos>=0
           p.write_text(s[:pos]+js+s[pos:])
           print('Offline IPA entries:',len(ipa))
           PY
           sed -i 's/versionCode 200/versionCode 201/; s/versionName "20.0"/versionName "20.1"/' android-build/app/build.gradle
+      - name: Validate scripts and bump 20.2
+        run: |
+          python3 - <<'PY'
+          import re, subprocess
+          from pathlib import Path
+          p=Path('android-build/app/src/main/assets/index.html')
+          s=p.read_text().replace('Easy English 20.1','Easy English 20.2')
+          p.write_text(s)
+          for i, script in enumerate(re.findall(r'<script(?:\s[^>]*)?>(.*?)</script>',s,re.S)):
+              f=Path('/tmp/easy-script-'+str(i)+'.js')
+              f.write_text(script)
+              subprocess.run(['node','--check',str(f)],check=True)
+          PY
+          sed -i 's/versionCode 201/versionCode 202/; s/versionName "20.1"/versionName "20.2"/' android-build/app/build.gradle
       - name: Restore permanent signing key
         env:
           KEY: ${{ secrets.EASY_ENGLISH_KEYSTORE }}
@@ -307,5 +321,5 @@ jobs:
           grep -qi 9982591ac52f15929038392117001c12c6d79f3c32e3aff96921301b20a2bf61 /tmp/easy-cert.txt
       - uses: actions/upload-artifact@v4
         with:
-          name: Easy-English-20.1-APK
+          name: Easy-English-20.2-APK
           path: android-build/app/build/outputs/apk/debug/app-debug.apk
