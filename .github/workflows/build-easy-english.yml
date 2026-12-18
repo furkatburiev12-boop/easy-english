@@ -309,82 +309,57 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Package natural British female vocabulary audio 20.3
+      - name: Package approved Sonia and Ryan vocabulary recordings 20.4
+        timeout-minutes: 180
         run: |
-          python -m venv /tmp/easy-voice
-          /tmp/easy-voice/bin/pip install 'piper-tts==1.2.0'
-          MODEL=https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_GB/jenny_dioco/medium
-          curl --fail --location --retry 3 "$MODEL/en_GB-jenny_dioco-medium.onnx" -o /tmp/jenny.onnx
-          curl --fail --location --retry 3 "$MODEL/en_GB-jenny_dioco-medium.onnx.json" -o /tmp/jenny.onnx.json
-          curl --fail --location --retry 3 "$MODEL/MODEL_CARD" -o android-build/app/src/main/assets/voice-license.txt
-          /tmp/easy-voice/bin/python - <<'PY'
-          import json, re, wave, subprocess
+          python -m pip install edge-tts
+          python - <<'PY'
+          import asyncio,json,re,subprocess
           from pathlib import Path
-          from piper.voice import PiperVoice
+          import edge_tts
           p=Path('android-build/app/src/main/assets/index.html')
-          s=p.read_text().replace('Easy English 20.2','Easy English 20.3')
+          s=p.read_text().replace('Easy English 20.2','Easy English 20.4')
           match=re.search(r'const ipa201=(\{.*?\});const wordRow201=',s)
-          assert match, 'IPA dictionary not found'
-          words=json.loads(match.group(1))
-          voice=PiperVoice.load('/tmp/jenny.onnx')
-          folder=p.parent/'voice203'
-          folder.mkdir(exist_ok=True)
-          index={}
-          for n,w in enumerate(sorted(words)):
-              if not w.strip(): continue
-              wav=folder/(str(n)+'.wav')
-              with wave.open(str(wav),'wb') as out:
-                  voice.synthesize(w,out,length_scale=1.05)
-              mp3=wav.with_suffix('.mp3')
-              subprocess.run(['ffmpeg','-loglevel','error','-y','-i',str(wav),'-codec:a','libmp3lame','-b:a','48k',str(mp3)],check=True)
-              wav.unlink()
-              index[w]='voice203/'+mp3.name
-          js='const voice203='+json.dumps(index)+';const oldSpeak203=speak;let player203=null;let speechToken203=0;speak=function(value){let token=++speechToken203;let word=String(value).trim().toLowerCase();let url=voice203[word];if(player203){player203.pause();player203=null}if(!url)return oldSpeak203(value);if(window.speechSynthesis)window.speechSynthesis.cancel();let a=new Audio(url);player203=a;a.play().catch(()=>{if(token===speechToken203)oldSpeak203(value)})};'
-          pos=s.rfind('</script>')
-          assert pos>=0
-          p.write_text(s[:pos]+js+s[pos:])
-          print('Packaged British female recordings:',len(index))
-          for i,script in enumerate(re.findall(r'<script(?:\s[^>]*)?>(.*?)</script>',s[:pos]+js+s[pos:],re.S)):
-              f=Path('/tmp/voice-script-'+str(i)+'.js')
-              f.write_text(script)
-              subprocess.run(['node','--check',str(f)],check=True)
-          PY
-          sed -i 's/versionCode 202/versionCode 203/; s/versionName "20.2"/versionName "20.3"/' android-build/app/build.gradle
-      - name: Add selectable British male voice and playback speed 20.3
-        run: |
-          MODEL=https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_GB/alan/medium
-          curl --fail --location --retry 3 "$MODEL/en_GB-alan-medium.onnx" -o /tmp/alan.onnx
-          curl --fail --location --retry 3 "$MODEL/en_GB-alan-medium.onnx.json" -o /tmp/alan.onnx.json
-          curl --fail --location --retry 3 "$MODEL/MODEL_CARD" -o android-build/app/src/main/assets/voice-alan-license.txt
-          /tmp/easy-voice/bin/python - <<'PY'
-          import json,re,wave,subprocess
-          from pathlib import Path
-          from piper.voice import PiperVoice
-          p=Path('android-build/app/src/main/assets/index.html')
-          s=p.read_text()
-          words=json.loads(re.search(r'const voice203=(\{.*?\});const oldSpeak203=',s).group(1))
-          voice=PiperVoice.load('/tmp/alan.onnx')
-          folder=p.parent/'voice203male'
-          folder.mkdir(exist_ok=True)
-          index={}
-          for n,w in enumerate(sorted(words)):
-              wav=folder/(str(n)+'.wav')
-              with wave.open(str(wav),'wb') as out:
-                  voice.synthesize(w,out,length_scale=1.05)
-              mp3=wav.with_suffix('.mp3')
-              subprocess.run(['ffmpeg','-loglevel','error','-y','-i',str(wav),'-codec:a','libmp3lame','-b:a','48k',str(mp3)],check=True)
-              wav.unlink()
-              index[w]='voice203male/'+mp3.name
-          js='const male203='+json.dumps(index)+';'+'''speak=function(value){let token=++speechToken203;let word=String(value).trim().toLowerCase();let url=(s.voice203==="male"?male203:voice203)[word];if(player203){player203.pause();player203=null}if(!url)return oldSpeak203(value);if(window.speechSynthesis)window.speechSynthesis.cancel();let a=new Audio(url);a.playbackRate=s.slow203?0.75:1;player203=a;a.play().catch(()=>{if(token===speechToken203)oldSpeak203(value)})};const profileVoice203=profile;profile=function(){profileVoice203();let a=app.querySelector("article");if(!a)return;let sec=document.createElement("section");let h=document.createElement("h3");h.textContent=t("Pronunciation voice","Овози талаффуз","Голос произношения");sec.append(h);for(let v of ["female","male"]){let b=document.createElement("button");b.textContent=( (s.voice203||"female")===v?"✓ ":"")+(v==="female"?t("British female","Овози занона","Женский британский"):t("British male","Овози мардона","Мужской британский"));b.onclick=()=>{s.voice203=v;save();profile();speak("hello")};sec.append(b)}let b=document.createElement("button");b.textContent=s.slow203?t("Speed: slow","Суръат: суст","Скорость: медленная"):t("Speed: normal","Суръат: муқаррарӣ","Скорость: обычная");b.onclick=()=>{s.slow203=!s.slow203;save();profile();speak("hello")};sec.append(b);a.append(sec)};'''
+          assert match, 'IPA dictionary missing'
+          words=sorted(json.loads(match.group(1)))
+          async def generate():
+              indexes=[]
+              for name,foldername in [('Sonia','voice204female'),('Ryan','voice204male')]:
+                  folder=p.parent/foldername
+                  folder.mkdir(exist_ok=True)
+                  index={}
+                  for n,w in enumerate(words):
+                      target=folder/(str(n)+'.mp3')
+                      for attempt in range(5):
+                          try:
+                              await edge_tts.Communicate(w,'en-GB-'+name+'Neural',rate='-10%').save(str(target))
+                              if target.stat().st_size<500:
+                                  raise RuntimeError('Empty audio')
+                              break
+                          except Exception:
+                              target.unlink(missing_ok=True)
+                              if attempt==4: raise
+                              await asyncio.sleep(5*2**attempt)
+                      index[w]=foldername+'/'+target.name
+                      if n%100==0: print(name,n,len(words),flush=True)
+                      await asyncio.sleep(0.3)
+                  indexes.append(index)
+              return indexes
+          female,male=asyncio.run(generate())
+          assert len(female)==len(male)==len(words)
+          js='const voice203='+json.dumps(female)+';const male203='+json.dumps(male)+';const oldSpeak203=speak;let player203=null;let speechToken203=0;'
+          js+="speak=function(value){let token=++speechToken203;let word=String(value).trim().toLowerCase();let url=(s.voice203===\"male\"?male203:voice203)[word];if(player203){player203.pause();player203=null}if(!url)return oldSpeak203(value);if(window.speechSynthesis)window.speechSynthesis.cancel();let a=new Audio(url);a.playbackRate=s.slow203?0.75:1;player203=a;a.play().catch(()=>{if(token===speechToken203)oldSpeak203(value)})};const profileVoice203=profile;profile=function(){profileVoice203();let a=app.querySelector(\"article\");if(!a)return;let sec=document.createElement(\"section\");let h=document.createElement(\"h3\");h.textContent=t(\"Pronunciation voice\",\"Овози талаффуз\",\"Голос произношения\");sec.append(h);for(let v of [\"female\",\"male\"]){let b=document.createElement(\"button\");b.textContent=( (s.voice203||\"female\")===v?\"✓ \":\"\")+(v===\"female\"?t(\"Sonia — British female\",\"Овози занона\",\"Женский британский\"):t(\"Ryan — British male\",\"Овози мардона\",\"Мужской британский\"));b.onclick=()=>{s.voice203=v;save();profile();speak(\"hello\")};sec.append(b)}let b=document.createElement(\"button\");b.textContent=s.slow203?t(\"Speed: slow\",\"Суръат: суст\",\"Скорость: медленная\"):t(\"Speed: normal\",\"Суръат: муқаррарӣ\",\"Скорость: обычная\");b.onclick=()=>{s.slow203=!s.slow203;save();profile();speak(\"hello\")};sec.append(b);a.append(sec)};"
           pos=s.rfind('</script>')
           assert pos>=0
           s=s[:pos]+js+s[pos:]
           p.write_text(s)
           for i,script in enumerate(re.findall(r'<script(?:\s[^>]*)?>(.*?)</script>',s,re.S)):
-              f=Path('/tmp/dual-voice-'+str(i)+'.js')
+              f=Path('/tmp/neural-script-'+str(i)+'.js')
               f.write_text(script)
               subprocess.run(['node','--check',str(f)],check=True)
+          print('Packaged recordings:',len(female)+len(male))
           PY
+          sed -i 's/versionCode 202/versionCode 204/; s/versionName "20.2"/versionName "20.4"/' android-build/app/build.gradle
       - name: Restore permanent signing key
         env:
           KEY: ${{ secrets.EASY_ENGLISH_KEYSTORE }}
@@ -402,5 +377,5 @@ jobs:
           grep -qi 9982591ac52f15929038392117001c12c6d79f3c32e3aff96921301b20a2bf61 /tmp/easy-cert.txt
       - uses: actions/upload-artifact@v4
         with:
-          name: Easy-English-20.3-APK
+          name: Easy-English-20.4-APK
           path: android-build/app/build/outputs/apk/debug/app-debug.apk
