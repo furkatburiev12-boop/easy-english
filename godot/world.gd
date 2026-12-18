@@ -136,21 +136,35 @@ func _ready():
 			var edge := BoxMesh.new()
 			edge.size = Vector3(0.22,0.22,1.06)
 			mesh_at(edge,Vector3(x+cos(angle)*side*2.05,0.1,z-sin(angle)*side*2.05),gold).rotation.y = angle
+		if i == 0 or i == 50:
+			var topic_index := mini(first_unit + int(i / 50.0),91)
+			var banner := Label3D.new()
+			banner.text = "UNIT "+str(topic_index+1)+"\n"+unit_names[topic_index]
+			banner.font_size = 58
+			banner.pixel_size = 0.009
+			banner.billboard = BaseMaterial3D.BILLBOARD_ENABLED
+			banner.modulate = Color("#fff0b0")
+			banner.outline_size = 8
+			banner.position = Vector3(x,3.6,z-1.5)
+			add_child(banner)
+			var header := BoxMesh.new()
+			header.size = Vector3(4.9,1.65,0.22)
+			mesh_at(header,Vector3(x,3.6,z-1.7),purple)
+			for side in [-1,1]:
+				var pillar := BoxMesh.new()
+				pillar.size = Vector3(0.22,4.4,0.24)
+				mesh_at(pillar,Vector3(x+side*2.4,2.2,z-1.7),gold)
 		if i%10 == 4:
 			station_positions.append(Vector3(x,0.65,z))
 			var label := Label3D.new()
 			label.text = station_names[station_positions.size()-1]
-			if station_positions.size() == 1:
-				label.text = unit_names[first_unit]+"\nVocabulary"
-			elif station_positions.size() == 6:
-				label.text = unit_names[mini(first_unit+1,91)]+"\nVocabulary"
-			label.font_size = 34
+			label.font_size = 46
 			label.pixel_size = 0.009
 			label.billboard = BaseMaterial3D.BILLBOARD_ENABLED
 			label.outline_size = 4
 			label.no_depth_test = true
 			label.render_priority = 2
-			label.position = Vector3(x,2.05,z)
+			label.position = Vector3(x,2.2,z)
 			var plaque := Sprite3D.new()
 			var plaque_image := Image.create(320,128,false,Image.FORMAT_RGBA8)
 			plaque_image.fill(Color.TRANSPARENT)
@@ -160,11 +174,11 @@ func _ready():
 					var dy := maxf(absf(py-63.5)-44.0,0.0)
 					var dist := Vector2(dx,dy).length()
 					if dist <= 19.0:
-						plaque_image.set_pixel(px,py,Color("#38235e") if dist < 14.0 and px > 5 and px < 314 and py > 5 and py < 122 else Color("#d9ad50"))
+						plaque_image.set_pixel(px,py,Color("#38235e").lerp(Color("#6845a0"),1.0-float(py)/128.0) if dist < 14.0 and px > 5 and px < 314 and py > 5 and py < 122 else Color("#d9ad50"))
 			plaque.texture = ImageTexture.create_from_image(plaque_image)
-			plaque.pixel_size = 0.009
+			plaque.pixel_size = 0.0125
 			plaque.billboard = BaseMaterial3D.BILLBOARD_ENABLED
-			plaque.position = Vector3(x,2.05,z-0.04)
+			plaque.position = Vector3(x,2.2,z-0.04)
 			add_child(plaque)
 			add_child(label)
 			station_labels.append(label)
@@ -543,7 +557,7 @@ func refresh_progress():
 			recommended = k
 			break
 	for i in range(station_labels.size()):
-		station_labels[i].text = ("★ " if completed.has(i) else "")+((unit_names[first_unit]+"\n" if i == 0 else unit_names[mini(first_unit+1,91)]+"\n" if i == 5 else "")+station_names[i])
+		station_labels[i].text = ("★ " if completed.has(i) else "")+station_names[i]
 		station_labels[i].modulate = Color("#a9ffab") if completed.has(i) else Color.WHITE
 		if completed.has(i):
 			station_tops[i].material_override = material(Color("#27b785"))
