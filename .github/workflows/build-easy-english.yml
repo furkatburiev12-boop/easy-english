@@ -304,9 +304,12 @@ jobs:
               subprocess.run(['node','--check',str(f)],check=True)
           PY
           sed -i 's/versionCode 201/versionCode 202/; s/versionName "20.1"/versionName "20.2"/' android-build/app/build.gradle
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
       - name: Package natural British female vocabulary audio 20.3
         run: |
-          python3 -m venv /tmp/easy-voice
+          python -m venv /tmp/easy-voice
           /tmp/easy-voice/bin/pip install 'piper-tts==1.2.0'
           MODEL=https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_GB/jenny_dioco/medium
           curl --fail --location --retry 3 "$MODEL/en_GB-jenny_dioco-medium.onnx" -o /tmp/jenny.onnx
