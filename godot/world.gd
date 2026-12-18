@@ -145,26 +145,27 @@ func _ready():
 			banner.billboard = BaseMaterial3D.BILLBOARD_ENABLED
 			banner.modulate = Color("#fff0b0")
 			banner.outline_size = 8
-			banner.position = Vector3(x,3.6,z-1.5)
+			banner.no_depth_test = true
+			banner.position = Vector3(x-4.8,3.6,z-1.2)
 			add_child(banner)
 			var header := BoxMesh.new()
 			header.size = Vector3(4.9,1.65,0.22)
-			mesh_at(header,Vector3(x,3.6,z-1.7),purple)
+			mesh_at(header,Vector3(x-4.8,3.6,z-1.7),purple)
 			for side in [-1,1]:
 				var pillar := BoxMesh.new()
 				pillar.size = Vector3(0.22,4.4,0.24)
-				mesh_at(pillar,Vector3(x+side*2.4,2.2,z-1.7),gold)
+				mesh_at(pillar,Vector3(x-4.8+side*2.4,2.2,z-1.7),gold)
 		if i%10 == 4:
 			station_positions.append(Vector3(x,0.65,z))
 			var label := Label3D.new()
 			label.text = station_names[station_positions.size()-1]
-			label.font_size = 46
+			label.font_size = 34
 			label.pixel_size = 0.009
 			label.billboard = BaseMaterial3D.BILLBOARD_ENABLED
 			label.outline_size = 4
 			label.no_depth_test = true
 			label.render_priority = 2
-			label.position = Vector3(x,2.2,z)
+			label.position = Vector3(x,2.9,z)
 			var plaque := Sprite3D.new()
 			var plaque_image := Image.create(320,128,false,Image.FORMAT_RGBA8)
 			plaque_image.fill(Color.TRANSPARENT)
@@ -176,46 +177,46 @@ func _ready():
 					if dist <= 19.0:
 						plaque_image.set_pixel(px,py,Color("#38235e").lerp(Color("#6845a0"),1.0-float(py)/128.0) if dist < 14.0 and px > 5 and px < 314 and py > 5 and py < 122 else Color("#d9ad50"))
 			plaque.texture = ImageTexture.create_from_image(plaque_image)
-			plaque.pixel_size = 0.0125
+			plaque.pixel_size = 0.010
 			plaque.billboard = BaseMaterial3D.BILLBOARD_ENABLED
-			plaque.position = Vector3(x,2.2,z-0.04)
+			plaque.position = Vector3(x,2.9,z-0.04)
 			add_child(plaque)
 			add_child(label)
 			station_labels.append(label)
 			var base := CylinderMesh.new()
-			base.top_radius = 1.0
-			base.bottom_radius = 1.12
-			base.height = 0.35
-			mesh_at(base,Vector3(x,0.25,z),gold)
+			base.top_radius = 1.65
+			base.bottom_radius = 1.82
+			base.height = 0.48
+			mesh_at(base,Vector3(x,0.32,z),gold)
 			var top := CylinderMesh.new()
-			top.top_radius = 0.9
-			top.bottom_radius = 1.0
-			top.height = 0.28
-			station_tops.append(mesh_at(top,Vector3(x,0.55,z),purple))
+			top.top_radius = 1.48
+			top.bottom_radius = 1.65
+			top.height = 0.48
+			station_tops.append(mesh_at(top,Vector3(x,0.80,z),purple))
 			var jewel := material(Color("#fff0a0"),0.25)
 			var icon_type: int = int(i / 10.0) % 5
 			if icon_type == 0:
 				var page := BoxMesh.new()
-				page.size = Vector3(0.35,0.12,0.55)
-				mesh_at(page,Vector3(x-0.18,0.82,z),jewel).rotation.z = -0.15
-				mesh_at(page,Vector3(x+0.18,0.82,z),jewel).rotation.z = 0.15
+				page.size = Vector3(0.65,0.20,0.95)
+				mesh_at(page,Vector3(x-0.34,1.22,z),jewel).rotation.z = -0.15
+				mesh_at(page,Vector3(x+0.34,1.22,z),jewel).rotation.z = 0.15
 			elif icon_type == 1:
 				var pencil := CylinderMesh.new()
-				pencil.top_radius = 0.09
-				pencil.bottom_radius = 0.09
-				pencil.height = 0.85
-				mesh_at(pencil,Vector3(x,1.05,z),gold).rotation.z = -0.6
+				pencil.top_radius = 0.15
+				pencil.bottom_radius = 0.15
+				pencil.height = 1.45
+				mesh_at(pencil,Vector3(x,1.65,z),gold).rotation.z = -0.6
 			elif icon_type == 2:
 				var ring := TorusMesh.new()
-				ring.inner_radius = 0.19
-				ring.outer_radius = 0.34
-				mesh_at(ring,Vector3(x,1.04,z),gold).rotation.x = PI/2
+				ring.inner_radius = 0.32
+				ring.outer_radius = 0.62
+				mesh_at(ring,Vector3(x,1.65,z),gold).rotation.x = PI/2
 			elif icon_type == 3:
-				ball(Vector3(x,1.02,z),Vector3(0.85,0.65,0.55),material(Color("#69d4e8")))
+				ball(Vector3(x,1.48,z),Vector3(1.5,1.05,0.95),material(Color("#69d4e8")))
 			else:
 				var book := BoxMesh.new()
-				book.size = Vector3(0.65,0.2,0.48)
-				mesh_at(book,Vector3(x,0.85,z),jewel)
+				book.size = Vector3(1.2,0.32,0.88)
+				mesh_at(book,Vector3(x,1.22,z),jewel)
 	var bark := material(Color("#62432c"))
 	var leaves := [material(Color("#338a58")),material(Color("#60b94e")),material(Color("#94d65b"))]
 	for i in range(10):
