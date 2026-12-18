@@ -267,7 +267,9 @@ jobs:
       - name: Offline British IPA vocabulary 20.1
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y espeak-ng
+          sudo apt-get install -y espeak-ng ffmpeg
+          ffmpeg -version
+          ffmpeg -hide_banner -encoders 2>/dev/null | grep libmp3lame
           python3 - <<'PY'
           import re, json, subprocess
           from pathlib import Path
