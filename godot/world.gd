@@ -144,21 +144,32 @@ func _ready():
 				label.text = unit_names[first_unit]+"\nVocabulary"
 			elif station_positions.size() == 6:
 				label.text = unit_names[mini(first_unit+1,91)]+"\nVocabulary"
-			label.font_size = 48
+			label.font_size = 42
 			label.pixel_size = 0.009
 			label.billboard = BaseMaterial3D.BILLBOARD_ENABLED
-			label.outline_size = 12
-			label.position = Vector3(x,1.85,z)
+			label.outline_size = 4
+			label.no_depth_test = true
+			label.render_priority = 2
+			label.position = Vector3(x,2.05,z)
+			var plaque := Sprite3D.new()
+			var plaque_image := Image.create(256,96,false,Image.FORMAT_RGBA8)
+			plaque_image.fill(Color("#d9ad50"))
+			plaque_image.fill_rect(Rect2i(5,5,246,86),Color("#38235e"))
+			plaque.texture = ImageTexture.create_from_image(plaque_image)
+			plaque.pixel_size = 0.009
+			plaque.billboard = BaseMaterial3D.BILLBOARD_ENABLED
+			plaque.position = Vector3(x,2.05,z-0.04)
+			add_child(plaque)
 			add_child(label)
 			station_labels.append(label)
 			var base := CylinderMesh.new()
-			base.top_radius = 0.8
-			base.bottom_radius = 0.95
+			base.top_radius = 1.0
+			base.bottom_radius = 1.12
 			base.height = 0.35
 			mesh_at(base,Vector3(x,0.25,z),gold)
 			var top := CylinderMesh.new()
-			top.top_radius = 0.72
-			top.bottom_radius = 0.8
+			top.top_radius = 0.9
+			top.bottom_radius = 1.0
 			top.height = 0.28
 			station_tops.append(mesh_at(top,Vector3(x,0.55,z),purple))
 			var jewel := material(Color("#fff0a0"),0.25)
@@ -268,6 +279,24 @@ void fragment(){
 """
 	var flowing := ShaderMaterial.new()
 	flowing.shader = flow
+	var river := SurfaceTool.new()
+	river.begin(Mesh.PRIMITIVE_TRIANGLES)
+	for k in range(50):
+		var z0 := 4.0-float(k)*2.0
+		var z1 := z0-2.0
+		var x0 := path_x(z0)+8.5+sin(z0*0.08)*1.2
+		var x1 := path_x(z1)+8.5+sin(z1*0.08)*1.2
+		var a := Vector3(x0-1.8,0.02,z0)
+		var b := Vector3(x0+1.8,0.02,z0)
+		var c := Vector3(x1-1.8,0.02,z1)
+		var d := Vector3(x1+1.8,0.02,z1)
+		var vertices := [a,b,c,b,d,c]
+		var uvs := [Vector2(0,k*0.2),Vector2(1,k*0.2),Vector2(0,(k+1)*0.2),Vector2(1,k*0.2),Vector2(1,(k+1)*0.2),Vector2(0,(k+1)*0.2)]
+		for v in range(6):
+			river.set_normal(Vector3.UP)
+			river.set_uv(uvs[v])
+			river.add_vertex(vertices[v])
+	mesh_at(river.commit(),Vector3.ZERO,flowing)
 	var fall := QuadMesh.new()
 	fall.size = Vector2(2.3,6.5)
 	mesh_at(fall,Vector3(6.8,3.25,-12.8),flowing)
