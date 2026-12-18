@@ -135,7 +135,7 @@ func _ready():
 		var x := path_x(z)
 		var angle := atan(cos(z*0.13)*0.52)
 		mesh_at(roadbed,Vector3(x,0.04,z),purple).rotation.y = angle
-		for j in range(5):
+		for j in range(0):
 			var tile := BoxMesh.new()
 			tile.size = Vector3(0.76,0.20,0.91)
 			var stone := material(Color("#8051bb").lightened(rng.randf_range(0,0.13)))
@@ -446,9 +446,11 @@ func setup_lessons():
 		section_picker.item_selected.connect(change_section)
 		var nav := HBoxContainer.new()
 		layer.add_child(nav)
-		nav.set_anchors_and_offsets_preset(Control.PRESET_BOTTOM_WIDE)
-		nav.offset_top = -60
-		nav.offset_bottom = -4
+		nav.position = Vector2(8,get_viewport().get_visible_rect().size.y-64)
+		nav.size = Vector2(get_viewport().get_visible_rect().size.x-16,56)
+		get_viewport().size_changed.connect(func():
+			nav.position = Vector2(8,get_viewport().get_visible_rect().size.y-64)
+			nav.size = Vector2(get_viewport().get_visible_rect().size.x-16,56))
 		for k in range(5):
 			var b := Button.new()
 			b.text = ["Learn","Games","Tests","Ranks","Profile"][k]
