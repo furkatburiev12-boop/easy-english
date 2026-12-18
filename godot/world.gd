@@ -306,7 +306,7 @@ func _unhandled_input(event):
 	elif event is InputEventScreenDrag:
 		if event.position.distance_to(touch_start) > 12:
 			touch_moved = true
-		target_travel = clampf(target_travel-event.relative.y*0.035,0,85)
+		target_travel = clampf(target_travel+event.relative.y*0.035,0,85)
 		update_camera()
 	elif event is InputEventMouseButton and event.pressed:
 		if event.button_index == MOUSE_BUTTON_LEFT:
