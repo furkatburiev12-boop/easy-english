@@ -304,6 +304,47 @@ jobs:
               subprocess.run(['node','--check',str(f)],check=True)
           PY
           sed -i 's/versionCode 201/versionCode 202/; s/versionName "20.1"/versionName "20.2"/' android-build/app/build.gradle
+      - name: Package natural British female vocabulary audio 20.3
+        run: |
+          python3 -m venv /tmp/easy-voice
+          /tmp/easy-voice/bin/pip install 'piper-tts==1.2.0'
+          MODEL=https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_GB/jenny_dioco/medium
+          curl --fail --location --retry 3 "$MODEL/en_GB-jenny_dioco-medium.onnx" -o /tmp/jenny.onnx
+          curl --fail --location --retry 3 "$MODEL/en_GB-jenny_dioco-medium.onnx.json" -o /tmp/jenny.onnx.json
+          curl --fail --location --retry 3 "$MODEL/MODEL_CARD" -o android-build/app/src/main/assets/voice-license.txt
+          /tmp/easy-voice/bin/python - <<'PY'
+          import json, re, wave, subprocess
+          from pathlib import Path
+          from piper.voice import PiperVoice
+          p=Path('android-build/app/src/main/assets/index.html')
+          s=p.read_text().replace('Easy English 20.2','Easy English 20.3')
+          match=re.search(r'const ipa201=(\{.*?\});const wordRow201=',s)
+          assert match, 'IPA dictionary not found'
+          words=json.loads(match.group(1))
+          voice=PiperVoice.load('/tmp/jenny.onnx')
+          folder=p.parent/'voice203'
+          folder.mkdir(exist_ok=True)
+          index={}
+          for n,w in enumerate(sorted(words)):
+              if not w.strip(): continue
+              wav=folder/(str(n)+'.wav')
+              with wave.open(str(wav),'wb') as out:
+                  voice.synthesize(w,out,length_scale=1.05)
+              mp3=wav.with_suffix('.mp3')
+              subprocess.run(['ffmpeg','-loglevel','error','-y','-i',str(wav),'-codec:a','libmp3lame','-b:a','48k',str(mp3)],check=True)
+              wav.unlink()
+              index[w]='voice203/'+mp3.name
+          js='const voice203='+json.dumps(index)+';const oldSpeak203=speak;let player203=null;let speechToken203=0;speak=function(value){let token=++speechToken203;let word=String(value).trim().toLowerCase();let url=voice203[word];if(player203){player203.pause();player203=null}if(!url)return oldSpeak203(value);if(window.speechSynthesis)window.speechSynthesis.cancel();let a=new Audio(url);player203=a;a.play().catch(()=>{if(token===speechToken203)oldSpeak203(value)})};'
+          pos=s.rfind('</script>')
+          assert pos>=0
+          p.write_text(s[:pos]+js+s[pos:])
+          print('Packaged British female recordings:',len(index))
+          for i,script in enumerate(re.findall(r'<script(?:\s[^>]*)?>(.*?)</script>',s[:pos]+js+s[pos:],re.S)):
+              f=Path('/tmp/voice-script-'+str(i)+'.js')
+              f.write_text(script)
+              subprocess.run(['node','--check',str(f)],check=True)
+          PY
+          sed -i 's/versionCode 202/versionCode 203/; s/versionName "20.2"/versionName "20.3"/' android-build/app/build.gradle
       - name: Restore permanent signing key
         env:
           KEY: ${{ secrets.EASY_ENGLISH_KEYSTORE }}
@@ -321,5 +362,5 @@ jobs:
           grep -qi 9982591ac52f15929038392117001c12c6d79f3c32e3aff96921301b20a2bf61 /tmp/easy-cert.txt
       - uses: actions/upload-artifact@v4
         with:
-          name: Easy-English-20.2-APK
+          name: Easy-English-20.3-APK
           path: android-build/app/build/outputs/apk/debug/app-debug.apk
