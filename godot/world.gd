@@ -144,7 +144,7 @@ func _ready():
 				label.text = unit_names[first_unit]+"\nVocabulary"
 			elif station_positions.size() == 6:
 				label.text = unit_names[mini(first_unit+1,91)]+"\nVocabulary"
-			label.font_size = 42
+			label.font_size = 34
 			label.pixel_size = 0.009
 			label.billboard = BaseMaterial3D.BILLBOARD_ENABLED
 			label.outline_size = 4
@@ -152,9 +152,15 @@ func _ready():
 			label.render_priority = 2
 			label.position = Vector3(x,2.05,z)
 			var plaque := Sprite3D.new()
-			var plaque_image := Image.create(256,96,false,Image.FORMAT_RGBA8)
-			plaque_image.fill(Color("#d9ad50"))
-			plaque_image.fill_rect(Rect2i(5,5,246,86),Color("#38235e"))
+			var plaque_image := Image.create(320,128,false,Image.FORMAT_RGBA8)
+			plaque_image.fill(Color.TRANSPARENT)
+			for py in range(128):
+				for px in range(320):
+					var dx := maxf(absf(px-159.5)-140.0,0.0)
+					var dy := maxf(absf(py-63.5)-44.0,0.0)
+					var dist := Vector2(dx,dy).length()
+					if dist <= 19.0:
+						plaque_image.set_pixel(px,py,Color("#38235e") if dist < 14.0 and px > 5 and px < 314 and py > 5 and py < 122 else Color("#d9ad50"))
 			plaque.texture = ImageTexture.create_from_image(plaque_image)
 			plaque.pixel_size = 0.009
 			plaque.billboard = BaseMaterial3D.BILLBOARD_ENABLED
@@ -270,9 +276,9 @@ func _ready():
 	flow.code = """shader_type spatial;
 render_mode cull_disabled;
 void fragment(){
-	float streak = sin(UV.x*95.0 + sin(UV.y*13.0+TIME*2.0)*1.4);
-	float ripple = sin(UV.y*42.0+TIME*8.0+UV.x*8.0);
-	ALBEDO = mix(vec3(0.05,0.34,0.48),vec3(0.75,0.94,1.0),smoothstep(0.1,0.9,streak*0.65+ripple*0.35));
+	float streak = sin(UV.x*12.0 + sin(UV.y*4.0+TIME*0.7)*1.4);
+	float ripple = sin(UV.y*16.0+TIME*2.0+UV.x*5.0);
+	ALBEDO = mix(vec3(0.05,0.48,0.57),vec3(0.22,0.72,0.73),smoothstep(-0.4,0.9,streak*0.65+ripple*0.35));
 	ROUGHNESS = 0.22;
 	SPECULAR = 0.7;
 }
@@ -297,6 +303,21 @@ void fragment(){
 			river.set_uv(uvs[v])
 			river.add_vertex(vertices[v])
 	mesh_at(river.commit(),Vector3.ZERO,flowing)
+	var timber := material(Color("#93603c"))
+	var rail := material(Color("#66432c"))
+	for bz in [-25.0,-62.0]:
+		var bx := path_x(bz)+8.5+sin(bz*0.08)*1.2
+		var deck := BoxMesh.new()
+		deck.size = Vector3(5.0,0.22,1.8)
+		mesh_at(deck,Vector3(bx,0.38,bz),timber)
+		for side in [-1,1]:
+			var beam := BoxMesh.new()
+			beam.size = Vector3(5.0,0.12,0.12)
+			mesh_at(beam,Vector3(bx,1.05,bz+side*0.8),rail)
+			for end in [-1,1]:
+				var post := BoxMesh.new()
+				post.size = Vector3(0.16,0.8,0.16)
+				mesh_at(post,Vector3(bx+end*2.3,0.72,bz+side*0.8),rail)
 	var fall := QuadMesh.new()
 	fall.size = Vector2(2.3,6.5)
 	mesh_at(fall,Vector3(6.8,3.25,-12.8),flowing)
