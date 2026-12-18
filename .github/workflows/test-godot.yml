@@ -107,6 +107,10 @@ jobs:
           s=s.replace('console.error(err);','console.error(err); report(String(err));')
           s=s.replace('statusProgress.value = current;','statusProgress.value = current; report("Downloading "+Math.round(current/total*100)+"%");')
           s=s.replace('"ensureCrossOriginIsolationHeaders":true','"ensureCrossOriginIsolationHeaders":false')
+          import os
+          rev=os.environ['GITHUB_SHA'][:12]
+          hook='<script>(()=>{const rev="'+rev+'";const f=window.fetch.bind(window);window.fetch=(input,init)=>{const u=new URL(typeof input==="string"?input:input.url||String(input),location.href);if(u.origin===location.origin&&/\\.(pck|wasm|bin|js)$/.test(u.pathname)){u.searchParams.set("rev",rev);return f(u.href,init);}return f(input,init);};})();</script>'
+          s=s.replace('<head>','<head>'+hook,1).replace('index.js?v=24','index.js?v='+rev)
           p.write_text(s)
           PY
       - uses: actions/upload-artifact@v4
