@@ -29,7 +29,6 @@ var elapsed := 0.0
 var crowns: Array[MeshInstance3D] = []
 var crown_origins: Array[Vector3] = []
 var target_travel := 0.0
-var road_transition := false
 var plants: Array[Node3D] = []
 var plant_origins: Array[Vector3] = []
 var water: Array[MeshInstance3D] = []
@@ -85,15 +84,7 @@ func asset_at(path: String, p: Vector3, height: float) -> Node3D:
 func _ready():
 	if OS.has_feature("web"):
 		first_unit = clampi(int(str(JavaScriptBridge.eval("new URLSearchParams(location.search).get('unit') || '0'", true))),0,91)
-	if OS.has_feature("web") and str(JavaScriptBridge.eval("new URLSearchParams(location.search).get('end') || '0'",true)) == "1":
-		travel = 85.0
-		target_travel = 85.0
-	if OS.has_feature("web"):
-		var station := int(str(JavaScriptBridge.eval("new URLSearchParams(location.search).get('station') || '-1'",true)))
-		if station >= 0:
-			travel = clampf(float(station)*9.6,0,85)
-			target_travel = travel
-	rng.seed = 2026 + first_unit
+	rng.seed = 2026
 	var env := WorldEnvironment.new()
 	env.environment = Environment.new()
 	env.environment.background_mode = Environment.BG_COLOR
@@ -137,7 +128,7 @@ func _ready():
 		mesh_at(roadbed,Vector3(x,0.04,z),purple).rotation.y = angle
 		for j in range(0):
 			var tile := BoxMesh.new()
-			tile.size = Vector3(0.76,0.20,0.91)
+			tile.size = Vector3(0.81,0.15,1.04)
 			var stone := material(Color("#8051bb").lightened(rng.randf_range(0,0.13)))
 			var n := mesh_at(tile,Vector3(x+cos(angle)*(j-2)*0.78,0.04,z-sin(angle)*(j-2)*0.78),stone)
 			n.rotation.y = angle
@@ -302,8 +293,6 @@ func update_camera():
 	camera.position = Vector3(path_x(-travel)*0.4,7,5-travel)
 	camera.look_at(Vector3(path_x(-travel-12)*0.4,0,-travel-12), Vector3.UP)
 func _unhandled_input(event):
-	if road_transition or lesson_layer.visible:
-		return
 	if event is InputEventScreenTouch:
 		if event.pressed:
 			touch_start = event.position
@@ -313,30 +302,16 @@ func _unhandled_input(event):
 	elif event is InputEventScreenDrag:
 		if event.position.distance_to(touch_start) > 12:
 			touch_moved = true
-		move_road(-event.relative.y*0.035)
+		target_travel = clampf(target_travel-event.relative.y*0.035,0,85)
 		update_camera()
 	elif event is InputEventMouseButton and event.pressed:
 		if event.button_index == MOUSE_BUTTON_LEFT:
 			select_station(event.position)
 		if event.button_index == MOUSE_BUTTON_WHEEL_DOWN:
-			move_road(2)
+			target_travel = minf(85,target_travel+2)
 		elif event.button_index == MOUSE_BUTTON_WHEEL_UP:
-			move_road(-2)
+			target_travel = maxf(0,target_travel-2)
 		update_camera()
-func move_road(amount: float):
-	if road_transition:
-		return
-	var destination := target_travel + amount
-	if OS.has_feature("web") and destination > 87 and first_unit < 90:
-		road_transition = true
-		JavaScriptBridge.eval("location.href=location.pathname+'?unit="+str(mini(first_unit+2,90))+"'",true)
-		return
-	if OS.has_feature("web") and destination < -3 and first_unit > 0:
-		road_transition = true
-		JavaScriptBridge.eval("location.href=location.pathname+'?unit="+str(maxi(first_unit-2,0))+"&end=1'",true)
-		return
-	target_travel = clampf(destination,0,85)
-
 func _process(delta):
 	elapsed += delta
 	if absf(travel-target_travel) > 0.005:
@@ -444,20 +419,6 @@ func setup_lessons():
 		section_picker.add_theme_font_size_override("font_size",20)
 		populate_topics(current)
 		section_picker.item_selected.connect(change_section)
-		var nav := HBoxContainer.new()
-		layer.add_child(nav)
-		nav.position = Vector2(8,get_viewport().get_visible_rect().size.y-64)
-		nav.size = Vector2(get_viewport().get_visible_rect().size.x-16,56)
-		get_viewport().size_changed.connect(func():
-			nav.position = Vector2(8,get_viewport().get_visible_rect().size.y-64)
-			nav.size = Vector2(get_viewport().get_visible_rect().size.x-16,56))
-		for k in range(5):
-			var b := Button.new()
-			b.text = ["Learn","Games","Tests","Ranks","Profile"][k]
-			b.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-			b.add_theme_font_size_override("font_size",16)
-			b.pressed.connect(open_tab.bind(k))
-			nav.add_child(b)
 	xp_label.add_theme_font_size_override("font_size",24)
 	xp_label.add_theme_constant_override("outline_size",8)
 	load_progress()
@@ -561,12 +522,5 @@ func populate_topics(k: int):
 	section_picker.select(first_unit-int(bounds[k]) if first_unit >= bounds[k] and first_unit < bounds[k+1] else -1)
 
 func change_section(index: int):
-	var selected: int = section_picker.get_item_id(index)
-	var unit: int = mini(selected,90)
-	JavaScriptBridge.eval("location.href=location.pathname+'?unit="+str(unit)+("&end=1" if selected == 91 else "")+"'",true)
-
-func open_tab(k: int):
-	if k == 0:
-		return
-	var tab: String = ["","games","tests","rankings","profile"][k]
-	JavaScriptBridge.eval("location.href='../index.html#adventure-tab="+tab+"'",true)
+	var unit: int = mini(section_picker.get_item_id(index),90)
+	JavaScriptBridge.eval("location.href=location.pathname+'?unit="+str(unit)+"'",true)
