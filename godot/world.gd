@@ -83,7 +83,7 @@ func asset_at(path: String, p: Vector3, height: float) -> Node3D:
 	return root
 func _ready():
 	if OS.has_feature("web"):
-		first_unit = clampi(int(str(JavaScriptBridge.eval("new URLSearchParams(location.search).get('unit') || '0'", true))),0,90)
+		first_unit = clampi(int(str(JavaScriptBridge.eval("new URLSearchParams(location.search).get('unit') || '0'", true))),0,91)
 	rng.seed = 2026
 	var env := WorldEnvironment.new()
 	env.environment = Environment.new()
@@ -143,7 +143,7 @@ func _ready():
 			if station_positions.size() == 1:
 				label.text = unit_names[first_unit]+"\nVocabulary"
 			elif station_positions.size() == 6:
-				label.text = unit_names[first_unit+1]+"\nVocabulary"
+				label.text = unit_names[mini(first_unit+1,91)]+"\nVocabulary"
 			label.font_size = 48
 			label.pixel_size = 0.009
 			label.billboard = BaseMaterial3D.BILLBOARD_ENABLED
@@ -398,14 +398,26 @@ func setup_lessons():
 	layer.add_child(xp_label)
 	xp_label.position = Vector2(16,24)
 	if OS.has_feature("web"):
+		var menu := VBoxContainer.new()
+		layer.add_child(menu)
+		menu.position = Vector2(16,62)
+		var levels := HBoxContainer.new()
+		menu.add_child(levels)
+		var bounds := [0,12,32,52,72,92]
+		var current := 0
+		for k in range(5):
+			if first_unit >= bounds[k]:
+				current = k
+			var button := Button.new()
+			button.text = ["A1","A2","B1","B2","C1"][k]
+			button.custom_minimum_size = Vector2(65,44)
+			button.pressed.connect(select_level.bind(k))
+			levels.add_child(button)
 		section_picker = OptionButton.new()
-		layer.add_child(section_picker)
-		section_picker.position = Vector2(16,62)
-		section_picker.custom_minimum_size = Vector2(280,48)
-		for u in range(0,92,2):
-			var lev: String = "A1" if u < 12 else "A2" if u < 32 else "B1" if u < 52 else "B2" if u < 72 else "C1"
-			section_picker.add_item(lev+" • "+str(u+1)+"–"+str(u+2)+" • "+unit_names[u],u)
-		section_picker.select(int(first_unit / 2.0))
+		menu.add_child(section_picker)
+		section_picker.custom_minimum_size = Vector2(340,48)
+		section_picker.add_theme_font_size_override("font_size",20)
+		populate_topics(current)
 		section_picker.item_selected.connect(change_section)
 	xp_label.add_theme_font_size_override("font_size",24)
 	xp_label.add_theme_constant_override("outline_size",8)
@@ -472,7 +484,7 @@ func advance_question():
 func refresh_progress():
 	xp_label.text = str(xp)+" XP  •  "+str(completed.size())+"/10"
 	for i in range(station_labels.size()):
-		station_labels[i].text = ("★ " if completed.has(i) else "")+((unit_names[first_unit]+"\n" if i == 0 else unit_names[first_unit+1]+"\n" if i == 5 else "")+station_names[i])
+		station_labels[i].text = ("★ " if completed.has(i) else "")+((unit_names[first_unit]+"\n" if i == 0 else unit_names[mini(first_unit+1,91)]+"\n" if i == 5 else "")+station_names[i])
 		station_labels[i].modulate = Color("#a9ffab") if completed.has(i) else Color.WHITE
 		if completed.has(i):
 			station_tops[i].material_override = material(Color("#27b785"))
@@ -498,6 +510,17 @@ func load_progress():
 		xp = int(cfg.get_value("progress","xp",0))
 		completed.assign(cfg.get_value("progress","completed",[]))
 
+func select_level(k: int):
+	populate_topics(k)
+	section_picker.show_popup()
+
+func populate_topics(k: int):
+	var bounds := [0,12,32,52,72,92]
+	section_picker.clear()
+	for u in range(bounds[k],bounds[k+1]):
+		section_picker.add_item(str(u+1)+" • "+unit_names[u],u)
+	section_picker.select(first_unit-int(bounds[k]) if first_unit >= bounds[k] and first_unit < bounds[k+1] else -1)
+
 func change_section(index: int):
-	var unit: int = section_picker.get_item_id(index)
+	var unit: int = mini(section_picker.get_item_id(index),90)
 	JavaScriptBridge.eval("location.href=location.pathname+'?unit="+str(unit)+"'",true)
