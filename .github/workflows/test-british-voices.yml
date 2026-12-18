@@ -1,0 +1,28 @@
+name: Test British pronunciation
+on:
+  workflow_dispatch:
+jobs:
+  samples:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Generate voice samples
+        run: |
+          pip install edge-tts
+          python - <<'PY'
+          import asyncio, pathlib, edge_tts
+          words = ['hello','goodbye','thanks','please','sorry','name','friend','teacher','three','think','this','water','world','comfortable','vegetable','Wednesday','honest','university','through','pronunciation']
+          async def main():
+              p=pathlib.Path('samples')
+              p.mkdir()
+              for voice in ['Sonia','Ryan']:
+                  for i,word in enumerate(words,1):
+                      await edge_tts.Communicate(word, 'en-GB-'+voice+'Neural', rate='-10%').save(str(p/f'{voice}-{i:02d}-{word}.mp3'))
+          asyncio.run(main())
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: British-voice-test
+          path: samples/
