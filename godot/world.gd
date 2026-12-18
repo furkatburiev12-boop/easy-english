@@ -288,6 +288,10 @@ void fragment(){
 	update_camera()
 	camera.make_current()
 	setup_lessons()
+	if OS.has_feature("web"):
+		var requested := int(str(JavaScriptBridge.eval("new URLSearchParams(location.search).get('station') || '-1'", true)))
+		if requested >= 0 and requested < station_positions.size():
+			target_travel = clampf(-station_positions[requested].z-4.0,0.0,85.0)
 	print("WORLD_LANDSCAPE_READY")
 func update_camera():
 	camera.position = Vector3(path_x(-travel)*0.4,7,5-travel)
@@ -483,11 +487,19 @@ func advance_question():
 		lesson_layer.hide()
 func refresh_progress():
 	xp_label.text = str(xp)+" XP  •  "+str(completed.size())+"/10"
+	var recommended := -1
+	for k in range(station_labels.size()):
+		if not completed.has(k):
+			recommended = k
+			break
 	for i in range(station_labels.size()):
 		station_labels[i].text = ("★ " if completed.has(i) else "")+((unit_names[first_unit]+"\n" if i == 0 else unit_names[mini(first_unit+1,91)]+"\n" if i == 5 else "")+station_names[i])
 		station_labels[i].modulate = Color("#a9ffab") if completed.has(i) else Color.WHITE
 		if completed.has(i):
 			station_tops[i].material_override = material(Color("#27b785"))
+		elif i == recommended:
+			station_tops[i].material_override = material(Color("#e8b74c"))
+			station_labels[i].modulate = Color("#ffe39a")
 func save_progress():
 	var cfg := ConfigFile.new()
 	cfg.set_value("progress","xp",xp)
