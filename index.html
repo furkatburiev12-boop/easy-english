@@ -91,13 +91,14 @@ if(!units[i]||j<0||j>4)return;
 level=i<12?0:i<32?1:i<52?2:i<72?3:4;
 const returnURL=()=> './godot-preview/?unit='+Math.min(i,90)+'&station='+((i===91?5:0)+j);
 const nav=document.getElementById('nav');
-function bar(){nav.innerHTML='<button onclick="location.href=window.adventureReturn()">🗺️ Learning</button><button onclick="games()">🎮 Games</button><button onclick="menu14()">🏅 Competitions</button><button onclick="adventureRank()">📊 Rankings</button><button onclick="profile()">👤 Profile</button>';}
+function bar(){nav.style.cssText='display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;padding:8px 2px;box-sizing:border-box;width:100%;overflow:hidden';nav.innerHTML='<button onclick="location.href=window.adventureReturn()">🗺️ Learning</button><button onclick="games()">🎮 Games</button><button onclick="menu14()">🏅 Tests</button><button onclick="adventureRank()">📊 Rankings</button><button onclick="profile()">👤 Profile</button>';nav.querySelectorAll('button').forEach(b=>{b.style.cssText='min-width:0;width:100%;margin:0;padding:8px 1px;font-size:11px;white-space:normal;line-height:1.4;overflow-wrap:anywhere';});}
 window.adventureReturn=returnURL;
 window.adventureRank=()=>show('<article><h2>Personal progress</h2><p>XP: '+s.xp+'</p><p>Completed: '+s.done.length+'/'+units.length*5+'</p><p>Online rankings are not available yet.</p></article>');
 const oldHome=home;
 home=function(){oldHome();bar();};
 const oldComplete=complete;
-complete=function(u,k){oldComplete(u,k);i=k===4?Math.min(u+1,units.length-1):u;j=k===4?0:k+1;show('<article><h2>✓ Lesson completed</h2><p>'+s.xp+' XP</p><button onclick="location.href=window.adventureReturn()">Continue adventure</button></article>');bar();};
+complete=function(u,k){oldComplete(u,k);i=k===4?Math.min(u+1,units.length-1):u;j=k===4?0:k+1;show('<article><h2>✓ Lesson completed</h2><p>'+s.xp+' XP</p><button onclick="location.href=window.adventureReturn()">Continue adventure</button><button onclick="window.adventureNext()">Next lesson</button></article>');bar();};
+window.adventureNext=()=>lesson(i,j);
 bar();
 if(m)lesson(i,j);else if(tab[1]==='games')games();else if(tab[1]==='profile')profile();else if(tab[1]==='tests')menu14();else adventureRank();
 })();
