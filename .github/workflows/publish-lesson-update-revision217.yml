@@ -1,0 +1,58 @@
+name: Publish complete B2 lesson revision 217
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/publish-lesson-update-revision217.yml'
+concurrency:
+  group: easy-english-content-updates
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Download current signed content
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/lesson-base"
+          gh release download content-updates --pattern 'lessons.*' --dir "$RUNNER_TEMP/lesson-base"
+      - name: Verify current release, build and sign revision 217
+        env:
+          KEY: ${{ secrets.EASY_ENGLISH_KEYSTORE }}
+        run: |
+          set -euo pipefail
+          umask 077
+          test -n "$KEY" || { echo "Signing key is missing"; exit 1; }
+          KEY_DIR="$(mktemp -d)"
+          trap 'rm -rf "$KEY_DIR"' EXIT
+          printf '%s' "$KEY" | base64 -d > "$KEY_DIR/debug.keystore"
+          keytool -importkeystore -srckeystore "$KEY_DIR/debug.keystore" -srcstorepass android -srcalias androiddebugkey -destkeystore "$KEY_DIR/lesson-key.p12" -deststoretype PKCS12 -deststorepass android -noprompt
+          openssl pkcs12 -in "$KEY_DIR/lesson-key.p12" -passin pass:android -nocerts -nodes -out "$KEY_DIR/lesson-key.pem"
+          openssl pkey -in "$KEY_DIR/lesson-key.pem" -pubout -out "$KEY_DIR/public.pem"
+          openssl dgst -sha256 -verify "$KEY_DIR/public.pem" -signature "$RUNNER_TEMP/lesson-base/lessons.sig" "$RUNNER_TEMP/lesson-base/lessons.json"
+          python3 scripts/revision217/build.py "$RUNNER_TEMP/lesson-base" "$RUNNER_TEMP/lesson-release"
+          openssl dgst -sha256 -sign "$KEY_DIR/lesson-key.pem" -out "$RUNNER_TEMP/lesson-release/lessons.sig" "$RUNNER_TEMP/lesson-release/lessons.json"
+          openssl dgst -sha256 -verify "$KEY_DIR/public.pem" -signature "$RUNNER_TEMP/lesson-release/lessons.sig" "$RUNNER_TEMP/lesson-release/lessons.json"
+      - name: Publish signed lightweight update
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          # Reject publication if the current manifest changed during the build.
+          mkdir -p "$RUNNER_TEMP/current"
+          gh release download content-updates --pattern lessons.json --dir "$RUNNER_TEMP/current"
+          cmp "$RUNNER_TEMP/current/lessons.json" "$RUNNER_TEMP/lesson-base/lessons.json"
+          gh release upload content-updates "$RUNNER_TEMP/lesson-release/lessons.html" "$RUNNER_TEMP/lesson-release/lessons.sig" "$RUNNER_TEMP/lesson-release/lessons.json" --clobber
