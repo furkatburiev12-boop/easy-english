@@ -1,0 +1,29 @@
+name: Generate Easy English 23.6 A2 full-quality recordings
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/generate-easy-english-236-audio.yml'
+jobs:
+  audio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Generate 240 original-quality Ryan and Sonia clips
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          python -m pip install edge-tts
+          python scripts/revision236/audio.py "$RUNNER_TEMP/a2-voices/audio.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Easy-English-23.6-A2-Voices
+          path: ${{ runner.temp }}/a2-voices/audio.json
