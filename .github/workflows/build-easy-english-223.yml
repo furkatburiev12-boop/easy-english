@@ -1,0 +1,105 @@
+name: Build Easy English 22.3 continuous manual offline recording
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/build-easy-english-223.yml'
+concurrency:
+  group: easy-english-content-updates
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: android-actions/setup-android@v3
+        with:
+          packages: 'platform-tools platforms;android-35 build-tools;35.0.0'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.9'
+      - name: Download approved original APK and signed lesson content
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/original" "$RUNNER_TEMP/lesson-base"
+          gh run download 50527617451 --name Easy-English-22.1-APK --dir "$RUNNER_TEMP/original"
+          test -s "$RUNNER_TEMP/original/Easy-English-22.1.apk"
+          "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --print-certs "$RUNNER_TEMP/original/Easy-English-22.1.apk" | tee "$RUNNER_TEMP/original-cert.txt"
+          grep -qi 9982591ac52f15929038392117001c12c6d79f3c32e3aff96921301b20a2bf61 "$RUNNER_TEMP/original-cert.txt"
+          gh release download content-updates --pattern 'lessons.*' --dir "$RUNNER_TEMP/lesson-base"
+          gh release download app-22.1 --pattern vosk-model-small-en-us-0.15.zip --dir "$RUNNER_TEMP"
+          sha256sum "$RUNNER_TEMP/vosk-model-small-en-us-0.15.zip"
+      - name: Restore original signing key and verify current content
+        env:
+          KEY: ${{ secrets.EASY_ENGLISH_KEYSTORE }}
+        run: |
+          set -euo pipefail
+          umask 077
+          test -n "$KEY"
+          mkdir -p "$HOME/.android"
+          printf '%s' "$KEY" | base64 -d > "$HOME/.android/debug.keystore"
+          chmod 600 "$HOME/.android/debug.keystore"
+          DIR="$(mktemp -d)"
+          trap 'rm -rf "$DIR"' EXIT
+          keytool -importkeystore -srckeystore "$HOME/.android/debug.keystore" -srcstorepass android -srcalias androiddebugkey -destkeystore "$DIR/key.p12" -deststoretype PKCS12 -deststorepass android -noprompt
+          openssl pkcs12 -in "$DIR/key.p12" -passin pass:android -nocerts -nodes -out "$DIR/key.pem"
+          openssl pkey -in "$DIR/key.pem" -pubout -out "$DIR/public.pem"
+          openssl dgst -sha256 -verify "$DIR/public.pem" -signature "$RUNNER_TEMP/lesson-base/lessons.sig" "$RUNNER_TEMP/lesson-base/lessons.json"
+          bash -e -o pipefail scripts/revision213/run.sh 1
+          python3 scripts/revision223/build.py "$RUNNER_TEMP/original/Easy-English-22.1.apk" "$RUNNER_TEMP/lesson-base" "$RUNNER_TEMP/lesson-release" "$RUNNER_TEMP/vosk-model-small-en-us-0.15.zip"
+          cp /usr/share/common-licenses/Apache-2.0 android-build/app/src/main/assets/VOSK-LICENSE.txt
+          node scripts/revision223/test.js
+          openssl dgst -sha256 -sign "$DIR/key.pem" -out "$RUNNER_TEMP/lesson-release/lessons.sig" "$RUNNER_TEMP/lesson-release/lessons.json"
+          openssl dgst -sha256 -verify "$DIR/public.pem" -signature "$RUNNER_TEMP/lesson-release/lessons.sig" "$RUNNER_TEMP/lesson-release/lessons.json"
+      - name: Compile and verify APK
+        run: |
+          set -euo pipefail
+          gradle -p android-build :app:assembleDebug
+          APK=android-build/app/build/outputs/apk/debug/app-debug.apk
+          "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --print-certs "$APK" | tee "$RUNNER_TEMP/cert.txt"
+          grep -qi 9982591ac52f15929038392117001c12c6d79f3c32e3aff96921301b20a2bf61 "$RUNNER_TEMP/cert.txt"
+          cp "$APK" "$RUNNER_TEMP/Easy-English-22.3.apk"
+          python3 - <<'PY'
+          import os,zipfile,hashlib,json
+          from pathlib import Path
+          tmp=Path(os.environ["RUNNER_TEMP"])
+          with zipfile.ZipFile(tmp/"Easy-English-22.3.apk") as z,zipfile.ZipFile(tmp/"original/Easy-English-22.1.apk") as old:
+              for name in old.namelist():
+                  if name.startswith("assets/") and name.endswith(".mp3"):
+                      assert hashlib.sha256(old.read(name)).digest()==hashlib.sha256(z.read(name)).digest(),name
+              assert z.read("assets/index.html")== (tmp/"lesson-release/lessons.html").read_bytes()
+              assert any(n.startswith("lib/arm64-v8a/") and "vosk" in n for n in z.namelist()), "Vosk arm64 missing"
+              assert any(n.startswith("lib/armeabi-v7a/") and "vosk" in n for n in z.namelist()), "Vosk armv7 missing"
+              assert not any("vosk-model-small" in n for n in z.namelist()), "Model must be separate"
+              assert "assets/VOSK-LICENSE.txt" in z.namelist()
+              assert z.read("assets/audio-fingerprint.txt").decode()==json.loads((tmp/"lesson-release/lessons.json").read_text())["audio"]
+          print("Compiled APK contains Vosk native libraries, updated lessons and identical audio; model stays separate")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Easy-English-22.3-APK
+          path: ${{ runner.temp }}/Easy-English-22.3.apk
+      - name: Publish native APK, then compatible signed lessons
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh release view app-22.3 >/dev/null 2>&1 || gh release create app-22.3 --title "Easy English 22.3 — manual offline recording" --notes "Install over the existing app without uninstalling. Keeps recording until Finish speaking or the 30-second safety limit, instead of stopping at the first recognized segment. Results stay visible until Continue or Retry. Uses the same Vosk English model stored by 22.1; no repeat model download. Microphone permission required. Online speaking remains optional. All 1257 vocabulary entries and existing pronunciation recordings retained."
+          gh release upload app-22.3 "$RUNNER_TEMP/Easy-English-22.3.apk" --clobber
+          mkdir -p "$RUNNER_TEMP/current"
+          gh release download content-updates --pattern lessons.json --dir "$RUNNER_TEMP/current"
+          cmp "$RUNNER_TEMP/current/lessons.json" "$RUNNER_TEMP/lesson-base/lessons.json"
+          gh release upload content-updates "$RUNNER_TEMP/lesson-release/lessons.html" "$RUNNER_TEMP/lesson-release/lessons.sig" "$RUNNER_TEMP/lesson-release/lessons.json" --clobber
