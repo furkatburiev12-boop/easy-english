@@ -8,7 +8,7 @@ raw=(base/"lessons.html").read_bytes()
 assert manifest["revision"]==227,"Expected signed revision 227"
 assert hashlib.sha256(raw).hexdigest()==manifest["sha256"],"Invalid base checksum"
 source=raw.decode("utf-8")
-start=source.index("function recordingPanel222(c,target){")
+start=source.index("function recordingPanel222(c,target,e){")
 end=source.index("function grade13(",start)
 assert source[start:end].strip()==(here.parent/"revision227"/"speech.js").read_text().strip(),"Unexpected previous speaking code"
 prefix,suffix=source[:start],source[end:]
