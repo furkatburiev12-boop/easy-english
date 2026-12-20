@@ -1,0 +1,1189 @@
+{
+  "ipa": {
+    "afternoon": "ˌɑːftəˈnuːn",
+    "answer": "ˈɑːnsə",
+    "apple": "ˈæpəl",
+    "apricot": "ˈeɪprɪkɒt",
+    "arrival": "əˈraɪvəl",
+    "arrive": "əˈraɪv",
+    "aunt": "ɑːnt",
+    "autumn": "ˈɔːtəm",
+    "baby": "ˈbeɪbi",
+    "backpack": "ˈbækpæk",
+    "bag": "bæɡ",
+    "bakery": "ˈbeɪkəri",
+    "balcony": "ˈbælkəni",
+    "banana": "bəˈnɑːnə",
+    "bank": "bæŋk",
+    "bathroom": "ˈbɑːθruːm",
+    "bear": "beə",
+    "bed": "bed",
+    "bee": "biː",
+    "beetroot": "ˈbiːtruːt",
+    "belt": "belt",
+    "bird": "bɜːd",
+    "black": "blæk",
+    "blanket": "ˈblæŋkɪt",
+    "blue": "bluː",
+    "board": "bɔːd",
+    "book": "bʊk",
+    "boots": "buːts",
+    "bread": "bred",
+    "bridge": "brɪdʒ",
+    "brother": "ˈbrʌðə",
+    "brush": "brʌʃ",
+    "bus": "bʌs",
+    "butter": "ˈbʌtə",
+    "button": "ˈbʌtən",
+    "cabbage": "ˈkæbɪdʒ",
+    "camel": "ˈkæməl",
+    "car": "kɑː",
+    "carpet": "ˈkɑːpɪt",
+    "carrot": "ˈkærət",
+    "cat": "kæt",
+    "ceiling": "ˈsiːlɪŋ",
+    "chair": "tʃeə",
+    "chalk": "tʃɔːk",
+    "cheese": "tʃiːz",
+    "cherry": "ˈtʃeri",
+    "chicken": "ˈtʃɪkɪn",
+    "child": "tʃaɪld",
+    "children": "ˈtʃɪldrən",
+    "city": "ˈsɪti",
+    "classroom": "ˈklɑːsruːm",
+    "clean": "kliːn",
+    "cloud": "klaʊd",
+    "coat": "kəʊt",
+    "coffee": "ˈkɒfi",
+    "cold": "kəʊld",
+    "comb": "kəʊm",
+    "come": "kʌm",
+    "cook": "kʊk",
+    "cool": "kuːl",
+    "country": "ˈkʌntri",
+    "cousin": "ˈkʌzən",
+    "cow": "kaʊ",
+    "crossing": "ˈkrɒsɪŋ",
+    "cucumber": "ˈkjuːkʌmbə",
+    "cupboard": "ˈkʌbəd",
+    "curtain": "ˈkɜːtən",
+    "daughter": "ˈdɔːtə",
+    "departure": "dɪˈpɑːtʃə",
+    "desk": "desk",
+    "dog": "dɒɡ",
+    "donkey": "ˈdɒŋki",
+    "door": "dɔː",
+    "double": "ˈdʌbəl",
+    "dozen": "ˈdʌzən",
+    "dress": "dres",
+    "drink": "drɪŋk",
+    "driver": "ˈdraɪvə",
+    "duck": "dʌk",
+    "eat": "iːt",
+    "egg": "eɡ",
+    "eight": "eɪt",
+    "eighteen": "ˌeɪˈtiːn",
+    "elephant": "ˈelɪfənt",
+    "eleven": "ɪˈlevən",
+    "eraser": "ɪˈreɪzə",
+    "exercise": "ˈeksəsaɪz",
+    "family": "ˈfæməli",
+    "father": "ˈfɑːðə",
+    "fifteen": "ˌfɪfˈtiːn",
+    "fifth": "fɪfθ",
+    "fifty": "ˈfɪfti",
+    "fine": "faɪn",
+    "fish": "fɪʃ",
+    "five": "faɪv",
+    "floor": "flɔː",
+    "flour": "ˈflaʊə",
+    "fog": "fɒɡ",
+    "forty": "ˈfɔːti",
+    "fountain": "ˈfaʊntɪn",
+    "four": "fɔː",
+    "fourteen": "ˌfɔːˈtiːn",
+    "fourth": "fɔːθ",
+    "fox": "fɒks",
+    "fridge": "frɪdʒ",
+    "frost": "frɒst",
+    "garden": "ˈɡɑːdən",
+    "garlic": "ˈɡɑːlɪk",
+    "get dressed": "ɡet ˈdrest",
+    "gloves": "ɡlʌvz",
+    "glue": "ɡluː",
+    "go": "ɡəʊ",
+    "goat": "ɡəʊt",
+    "good": "ɡʊd",
+    "good night": "ˌɡʊd ˈnaɪt",
+    "goose": "ɡuːs",
+    "granddaughter": "ˈɡrændɔːtə",
+    "grandfather": "ˈɡrændfɑːðə",
+    "grandmother": "ˈɡrændmʌðə",
+    "grandson": "ˈɡrændsʌn",
+    "grape": "ɡreɪp",
+    "green": "ɡriːn",
+    "greet": "ɡriːt",
+    "half": "hɑːf",
+    "hat": "hæt",
+    "homework": "ˈhəʊmwɜːk",
+    "honey": "ˈhʌni",
+    "horse": "hɔːs",
+    "hospital": "ˈhɒspɪtəl",
+    "hot": "hɒt",
+    "hotel": "həʊˈtel",
+    "house": "haʊs",
+    "how": "haʊ",
+    "hundred": "ˈhʌndrəd",
+    "husband": "ˈhʌsbənd",
+    "ice": "aɪs",
+    "introduce": "ˌɪntrəˈdjuːs",
+    "jacket": "ˈdʒækɪt",
+    "journey": "ˈdʒɜːni",
+    "key": "kiː",
+    "kitchen": "ˈkɪtʃən",
+    "lamp": "læmp",
+    "learn": "lɜːn",
+    "leave": "liːv",
+    "left": "left",
+    "lemon": "ˈlemən",
+    "lesson": "ˈlesən",
+    "library": "ˈlaɪbrəri",
+    "lightning": "ˈlaɪtnɪŋ",
+    "lion": "ˈlaɪən",
+    "listen": "ˈlɪsən",
+    "luggage": "ˈlʌɡɪdʒ",
+    "map": "mæp",
+    "market": "ˈmɑːkɪt",
+    "meat": "miːt",
+    "meet": "miːt",
+    "milk": "mɪlk",
+    "million": "ˈmɪljən",
+    "mirror": "ˈmɪrə",
+    "morning": "ˈmɔːnɪŋ",
+    "mosque": "mɒsk",
+    "mother": "ˈmʌðə",
+    "mountain": "ˈmaʊntən",
+    "mouse": "maʊs",
+    "museum": "mjuˈziːəm",
+    "near": "nɪə",
+    "nephew": "ˈnefjuː",
+    "nice": "naɪs",
+    "nickname": "ˈnɪkneɪm",
+    "niece": "niːs",
+    "night": "naɪt",
+    "nine": "naɪn",
+    "nineteen": "ˌnaɪnˈtiːn",
+    "ninety": "ˈnaɪnti",
+    "no": "nəʊ",
+    "notebook": "ˈnəʊtbʊk",
+    "one": "wʌn",
+    "orange": "ˈɒrɪndʒ",
+    "paper": "ˈpeɪpə",
+    "parents": "ˈpeərənts",
+    "park": "pɑːk",
+    "passport": "ˈpɑːspɔːt",
+    "pavement": "ˈpeɪvmənt",
+    "peach": "piːtʃ",
+    "pear": "peə",
+    "pen": "pen",
+    "pencil": "ˈpensəl",
+    "pepper": "ˈpepə",
+    "pharmacy": "ˈfɑːməsi",
+    "pillow": "ˈpɪləʊ",
+    "plane": "pleɪn",
+    "platform": "ˈplætfɔːm",
+    "play": "pleɪ",
+    "pleased": "pliːzd",
+    "plum": "plʌm",
+    "pocket": "ˈpɒkɪt",
+    "question": "ˈkwestʃən",
+    "rabbit": "ˈræbɪt",
+    "rain": "reɪn",
+    "rainbow": "ˈreɪnbəʊ",
+    "read": "riːd",
+    "red": "red",
+    "relative": "ˈrelətɪv",
+    "rest": "rest",
+    "restaurant": "ˈrestrɒnt",
+    "rice": "raɪs",
+    "right": "raɪt",
+    "road": "rəʊd",
+    "roof": "ruːf",
+    "room": "ruːm",
+    "ruler": "ˈruːlə",
+    "run": "rʌn",
+    "salt": "sɔːlt",
+    "sandals": "ˈsændəlz",
+    "scarf": "skɑːf",
+    "school": "skuːl",
+    "scissors": "ˈsɪsəz",
+    "season": "ˈsiːzən",
+    "seat": "siːt",
+    "see you": "ˈsiː juː",
+    "seven": "ˈsevən",
+    "seventeen": "ˌsevənˈtiːn",
+    "seventy": "ˈsevənti",
+    "shave": "ʃeɪv",
+    "sheep": "ʃiːp",
+    "shelf": "ʃelf",
+    "shirt": "ʃɜːt",
+    "shoes": "ʃuːz",
+    "shop": "ʃɒp",
+    "shorts": "ʃɔːts",
+    "sister": "ˈsɪstə",
+    "six": "sɪks",
+    "sixteen": "ˌsɪksˈtiːn",
+    "sixty": "ˈsɪksti",
+    "skirt": "skɜːt",
+    "sky": "skaɪ",
+    "sleep": "sliːp",
+    "snow": "snəʊ",
+    "socks": "sɒks",
+    "sofa": "ˈsəʊfə",
+    "son": "sʌn",
+    "soup": "suːp",
+    "spring": "sprɪŋ",
+    "stadium": "ˈsteɪdiəm",
+    "stairs": "steəz",
+    "station": "ˈsteɪʃən",
+    "stepfather": "ˈstepfɑːðə",
+    "stepmother": "ˈstepmʌðə",
+    "storm": "stɔːm",
+    "stranger": "ˈstreɪndʒə",
+    "street": "striːt",
+    "student": "ˈstjuːdənt",
+    "study": "ˈstʌdi",
+    "subject": "ˈsʌbdʒɪkt",
+    "sugar": "ˈʃʊɡə",
+    "suitcase": "ˈsuːtkeɪs",
+    "summer": "ˈsʌmə",
+    "sun": "sʌn",
+    "sunny": "ˈsʌni",
+    "surname": "ˈsɜːneɪm",
+    "sweep": "swiːp",
+    "table": "ˈteɪbəl",
+    "taxi": "ˈtæksi",
+    "tea": "tiː",
+    "teacher": "ˈtiːtʃə",
+    "ten": "ten",
+    "tenth": "tenθ",
+    "thank you": "ˈθæŋk juː",
+    "third": "θɜːd",
+    "thirteen": "ˌθɜːˈtiːn",
+    "thirty": "ˈθɜːti",
+    "thousand": "ˈθaʊzənd",
+    "three": "θriː",
+    "thunder": "ˈθʌndə",
+    "ticket": "ˈtɪkɪt",
+    "tiger": "ˈtaɪɡə",
+    "today": "təˈdeɪ",
+    "tomato": "təˈmɑːtəʊ",
+    "tomorrow": "təˈmɒrəʊ",
+    "train": "treɪn",
+    "trip": "trɪp",
+    "trousers": "ˈtraʊzəz",
+    "twelve": "twelv",
+    "twenty": "ˈtwenti",
+    "twin": "twɪn",
+    "twins": "twɪnz",
+    "two": "tuː",
+    "uniform": "ˈjuːnɪfɔːm",
+    "village": "ˈvɪlɪdʒ",
+    "visit": "ˈvɪzɪt",
+    "wake up": "ˌweɪk ˈʌp",
+    "walk": "wɔːk",
+    "wall": "wɔːl",
+    "warm": "wɔːm",
+    "wash": "wɒʃ",
+    "wash up": "ˌwɒʃ ˈʌp",
+    "watch": "wɒtʃ",
+    "water": "ˈwɔːtə",
+    "weather": "ˈweðə",
+    "welcome": "ˈwelkʌm",
+    "what": "wɒt",
+    "where": "weə",
+    "white": "waɪt",
+    "who": "huː",
+    "wife": "waɪf",
+    "wind": "wɪnd",
+    "window": "ˈwɪndəʊ",
+    "winter": "ˈwɪntə",
+    "wolf": "wʊlf",
+    "work": "wɜːk",
+    "write": "raɪt",
+    "yes": "jes",
+    "zero": "ˈzɪərəʊ"
+  },
+  "translations": {
+    "afternoon": [
+      "баъд аз нисфирӯзӣ",
+      "время после полудня, день"
+    ],
+    "student": [
+      "хонанда, донишҷӯ",
+      "ученик, студент"
+    ],
+    "nice": [
+      "хуб, хушоянд",
+      "хороший, приятный"
+    ],
+    "it": [
+      "он, ин (барои ашё ё ҳолат)",
+      "оно, он, она, это"
+    ],
+    "my": [
+      "аз они ман, -ам",
+      "мой, моя, моё, мои"
+    ],
+    "your": [
+      "аз они ту, аз они шумо, -ат, -атон",
+      "твой, ваш"
+    ],
+    "our": [
+      "аз они мо, -амон",
+      "наш"
+    ],
+    "uncle": [
+      "амак, тағо",
+      "дядя"
+    ],
+    "aunt": [
+      "хола, амма",
+      "тётя"
+    ],
+    "cousin": [
+      "амакбача, тағобача, холабача, аммабача",
+      "двоюродный брат, двоюродная сестра"
+    ],
+    "father": [
+      "падар",
+      "отец, папа"
+    ],
+    "mother": [
+      "модар",
+      "мать, мама"
+    ],
+    "stepfather": [
+      "падари ӯгай",
+      "отчим"
+    ],
+    "stepmother": [
+      "модари ӯгай",
+      "мачеха"
+    ],
+    "daughter": [
+      "духтар, фарзанди духтар",
+      "дочь"
+    ],
+    "niece": [
+      "ҷиян (духтар)",
+      "племянница"
+    ],
+    "nephew": [
+      "ҷиян (писар)",
+      "племянник"
+    ],
+    "grandson": [
+      "набера (писар)",
+      "внук"
+    ],
+    "granddaughter": [
+      "набера (духтар)",
+      "внучка"
+    ],
+    "nine": [
+      "нӯҳ",
+      "девять"
+    ],
+    "thirteen": [
+      "сездаҳ",
+      "тринадцать"
+    ],
+    "cherry": [
+      "гелос, олуболу",
+      "черешня, вишня"
+    ],
+    "cake": [
+      "торт, кулчаи ширин",
+      "торт, кекс"
+    ],
+    "floor": [
+      "фарш, ошёна",
+      "пол, этаж"
+    ],
+    "bag": [
+      "сумка, ҷузвдон",
+      "сумка, рюкзак"
+    ],
+    "pen": [
+      "ручка, худнавис",
+      "ручка"
+    ],
+    "clean": [
+      "тоза кардан, тоза",
+      "чистить, убирать, чистый"
+    ],
+    "brush": [
+      "бо чӯтка тоза кардан, шона кардан",
+      "чистить щёткой, расчёсывать"
+    ],
+    "exercise": [
+      "машқ, машқ кардан",
+      "упражнение, упражняться"
+    ],
+    "need": [
+      "ниёз доштан, лозим будан",
+      "нуждаться, быть необходимым"
+    ],
+    "walk": [
+      "пиёда рафтан, сайр кардан",
+      "ходить пешком, гулять"
+    ],
+    "hat": [
+      "кулоҳ",
+      "шляпа, шапка"
+    ],
+    "jacket": [
+      "куртка, камзӯл",
+      "куртка, жакет"
+    ],
+    "pocket": [
+      "ҷайб, киса",
+      "карман"
+    ],
+    "sandals": [
+      "сандалӣ, пойафзоли тобистона",
+      "сандалии"
+    ],
+    "scarf": [
+      "гарданбанд, рӯймол",
+      "шарф, платок"
+    ],
+    "blue": [
+      "кабуд",
+      "синий, голубой"
+    ],
+    "left": [
+      "чап, ба чап",
+      "левый, налево"
+    ],
+    "right": [
+      "рост, ба рост",
+      "правый, направо"
+    ],
+    "sunny": [
+      "офтобӣ",
+      "солнечный, солнечно"
+    ],
+    "cold": [
+      "хунук",
+      "холодный, холодно"
+    ],
+    "hot": [
+      "гарм, доғ",
+      "горячий, жаркий, жарко"
+    ],
+    "warm": [
+      "гарм",
+      "тёплый, тепло"
+    ],
+    "cool": [
+      "салқин",
+      "прохладный, прохладно"
+    ],
+    "frost": [
+      "сармо, яхбандӣ",
+      "мороз, заморозки"
+    ],
+    "snowy": [
+      "барфӣ, барфпӯш",
+      "снежный, заснеженный"
+    ],
+    "train": [
+      "қатора, поезд",
+      "поезд"
+    ],
+    "seat": [
+      "ҷойи нишаст",
+      "место, сиденье"
+    ],
+    "platform": [
+      "платформаи истгоҳи роҳи оҳан",
+      "железнодорожная платформа"
+    ],
+    "departure": [
+      "ҳаракат, рафтан, парвоз",
+      "отправление, вылет"
+    ],
+    "arrival": [
+      "расидан, омадан",
+      "прибытие, приезд"
+    ]
+  },
+  "examples": {
+    "evening": [
+      [
+        "I read in the evening.",
+        "Ман бегоҳӣ китоб мехонам.",
+        "Я читаю вечером."
+      ],
+      [
+        "See you this evening.",
+        "То вохӯрӣ имшаб.",
+        "Увидимся сегодня вечером."
+      ]
+    ],
+    "we": [
+      [
+        "We are friends.",
+        "Мо дӯстонем.",
+        "Мы друзья."
+      ],
+      [
+        "We live in a village.",
+        "Мо дар деҳа зиндагӣ мекунем.",
+        "Мы живём в деревне."
+      ]
+    ],
+    "they": [
+      [
+        "They are students.",
+        "Онҳо донишҷӯёнанд.",
+        "Они студенты."
+      ],
+      [
+        "They play football.",
+        "Онҳо футбол бозӣ мекунанд.",
+        "Они играют в футбол."
+      ]
+    ],
+    "cousin": [
+      [
+        "My cousin lives nearby.",
+        "Холабачаам дар наздикӣ зиндагӣ мекунад.",
+        "Моя двоюродная сестра живёт рядом."
+      ],
+      [
+        "I play football with my cousin.",
+        "Ман бо амакбачаам футбол бозӣ мекунам.",
+        "Я играю в футбол с двоюродным братом."
+      ]
+    ],
+    "young": [
+      [
+        "My brother is young.",
+        "Бародарам ҷавон аст.",
+        "Мой брат молодой."
+      ],
+      [
+        "That is a young woman.",
+        "Он зани ҷавон аст.",
+        "Это молодая женщина."
+      ]
+    ],
+    "one": [
+      [
+        "I have one pen.",
+        "Ман як ручка дорам.",
+        "У меня одна ручка."
+      ],
+      [
+        "One student is absent.",
+        "Як хонанда ғоиб аст.",
+        "Один ученик отсутствует."
+      ]
+    ],
+    "nine": [
+      [
+        "I go to bed at nine.",
+        "Ман соати нӯҳ ба хоб меравам.",
+        "Я ложусь спать в девять."
+      ],
+      [
+        "We saw nine birds.",
+        "Мо нӯҳ паррандаро дидем.",
+        "Мы увидели девять птиц."
+      ]
+    ],
+    "fourteen": [
+      [
+        "There are fourteen students in the room.",
+        "Дар ҳуҷра чордаҳ хонанда ҳаст.",
+        "В комнате четырнадцать учеников."
+      ],
+      [
+        "She bought fourteen eggs.",
+        "Ӯ чордаҳ тухм харид.",
+        "Она купила четырнадцать яиц."
+      ]
+    ],
+    "million": [
+      [
+        "A million people live in this city.",
+        "Дар ин шаҳр як миллион нафар зиндагӣ мекунанд.",
+        "В этом городе живёт миллион человек."
+      ],
+      [
+        "A million is a big number.",
+        "Миллион адади калон аст.",
+        "Миллион — большое число."
+      ]
+    ],
+    "zero": [
+      [
+        "The temperature is zero degrees.",
+        "Ҳарорат сифр дараҷа аст.",
+        "Температура ноль градусов."
+      ],
+      [
+        "Write zero in this box.",
+        "Дар ин катак сифр навис.",
+        "Напиши ноль в этой клетке."
+      ]
+    ],
+    "bread": [
+      [
+        "We buy fresh bread every day.",
+        "Мо ҳар рӯз нони тару тоза мехарем.",
+        "Мы покупаем свежий хлеб каждый день."
+      ],
+      [
+        "I eat bread with soup.",
+        "Ман нонро бо шӯрбо мехӯрам.",
+        "Я ем хлеб с супом."
+      ]
+    ],
+    "milk": [
+      [
+        "The child drinks milk.",
+        "Кӯдак шир менӯшад.",
+        "Ребёнок пьёт молоко."
+      ],
+      [
+        "She puts milk in her tea.",
+        "Ӯ ба чояш шир меандозад.",
+        "Она добавляет молоко в чай."
+      ]
+    ],
+    "rice": [
+      [
+        "We eat rice for lunch.",
+        "Мо барои хӯроки нисфирӯзӣ биринҷ мехӯрем.",
+        "Мы едим рис на обед."
+      ],
+      [
+        "The rice is ready.",
+        "Биринҷ тайёр аст.",
+        "Рис готов."
+      ]
+    ],
+    "honey": [
+      [
+        "I like tea with honey.",
+        "Ман чойро бо асал дӯст медорам.",
+        "Я люблю чай с мёдом."
+      ],
+      [
+        "Bees make honey.",
+        "Занбӯрҳо асал ҳосил мекунанд.",
+        "Пчёлы делают мёд."
+      ]
+    ],
+    "cherry": [
+      [
+        "The cherry is red.",
+        "Гелос сурх аст.",
+        "Черешня красная."
+      ],
+      [
+        "Put a cherry on the cake.",
+        "Як дона гелосро болои торт гузор.",
+        "Положи черешню на торт."
+      ]
+    ],
+    "floor": [
+      [
+        "The book is on the floor.",
+        "Китоб дар рӯи фарш аст.",
+        "Книга лежит на полу."
+      ],
+      [
+        "Our room is on the second floor.",
+        "Ҳуҷраи мо дар ошёнаи дуюм аст.",
+        "Наша комната на втором этаже."
+      ]
+    ],
+    "balcony": [
+      [
+        "We sit on the balcony.",
+        "Мо дар балкон менишинем.",
+        "Мы сидим на балконе."
+      ],
+      [
+        "There are flowers on the balcony.",
+        "Дар балкон гулҳо ҳастанд.",
+        "На балконе есть цветы."
+      ]
+    ],
+    "television": [
+      [
+        "We watch television at home.",
+        "Мо дар хона телевизор тамошо мекунем.",
+        "Мы смотрим телевизор дома."
+      ],
+      [
+        "The television is on.",
+        "Телевизор фурӯзон аст.",
+        "Телевизор включён."
+      ]
+    ],
+    "ruler": [
+      [
+        "Draw a straight line with a ruler.",
+        "Бо ҷадвал хати рост каш.",
+        "Проведи прямую линию линейкой."
+      ],
+      [
+        "My ruler is thirty centimetres long.",
+        "Дарозии ҷадвали ман сӣ сантиметр аст.",
+        "Длина моей линейки — тридцать сантиметров."
+      ]
+    ],
+    "homework": [
+      [
+        "Do your homework before dinner.",
+        "Вазифаи хонагиатонро пеш аз хӯроки шом иҷро кунед.",
+        "Сделайте домашнее задание до ужина."
+      ],
+      [
+        "I do my homework after dinner.",
+        "Ман баъди хӯроки шом вазифаи хонагиамро иҷро мекунам.",
+        "Я делаю домашнее задание после ужина."
+      ]
+    ],
+    "dictionary": [
+      [
+        "Look up the word in the dictionary.",
+        "Маънои калимаро аз луғат ёбед.",
+        "Найдите слово в словаре."
+      ],
+      [
+        "I have an English dictionary.",
+        "Ман луғати англисӣ дорам.",
+        "У меня есть английский словарь."
+      ]
+    ],
+    "difficult": [
+      [
+        "This question is difficult.",
+        "Ин савол душвор аст.",
+        "Этот вопрос трудный."
+      ],
+      [
+        "English is not difficult for her.",
+        "Забони англисӣ барои ӯ душвор нест.",
+        "Английский язык для неё несложный."
+      ]
+    ],
+    "clean": [
+      [
+        "I clean my room every day.",
+        "Ман ҳар рӯз ҳуҷраамро тоза мекунам.",
+        "Я каждый день убираю свою комнату."
+      ],
+      [
+        "Keep your classroom clean.",
+        "Синфатонро тоза нигоҳ доред.",
+        "Поддерживайте чистоту в классе."
+      ]
+    ],
+    "exercise": [
+      [
+        "Exercise is good for your health.",
+        "Машқ барои саломатӣ фоида дорад.",
+        "Физические упражнения полезны для здоровья."
+      ],
+      [
+        "I exercise every morning.",
+        "Ман ҳар саҳар машқ мекунам.",
+        "Я каждое утро занимаюсь физическими упражнениями."
+      ]
+    ],
+    "be": [
+      [
+        "Be quiet, please.",
+        "Лутфан, ором бошед.",
+        "Пожалуйста, ведите себя тихо."
+      ],
+      [
+        "I want to be a teacher.",
+        "Ман омӯзгор шудан мехоҳам.",
+        "Я хочу быть учителем."
+      ]
+    ],
+    "have": [
+      [
+        "I have a book.",
+        "Ман китоб дорам.",
+        "У меня есть книга."
+      ],
+      [
+        "Do you have a pen?",
+        "Шумо ручка доред?",
+        "У вас есть ручка?"
+      ]
+    ],
+    "like": [
+      [
+        "I like apples.",
+        "Ман себҳоро дӯст медорам.",
+        "Мне нравятся яблоки."
+      ],
+      [
+        "Do you like music?",
+        "Шумо мусиқиро дӯст медоред?",
+        "Вам нравится музыка?"
+      ]
+    ],
+    "get": [
+      [
+        "Get your bag, please.",
+        "Лутфан, сумкаатонро гиред.",
+        "Возьмите свою сумку, пожалуйста."
+      ],
+      [
+        "I get a letter from my friend every month.",
+        "Ман ҳар моҳ аз дӯстам мактуб мегирам.",
+        "Я каждый месяц получаю письмо от друга."
+      ]
+    ],
+    "dress": [
+      [
+        "She has a beautiful dress.",
+        "Ӯ куртаи зебо дорад.",
+        "У неё красивое платье."
+      ],
+      [
+        "This dress is too long.",
+        "Ин курта аз ҳад дароз аст.",
+        "Это платье слишком длинное."
+      ]
+    ],
+    "trousers": [
+      [
+        "These trousers are too short.",
+        "Ин шим аз ҳад кӯтоҳ аст.",
+        "Эти брюки слишком короткие."
+      ],
+      [
+        "He bought grey trousers.",
+        "Ӯ шими хокистарранг харид.",
+        "Он купил серые брюки."
+      ]
+    ],
+    "jacket": [
+      [
+        "Take your jacket with you.",
+        "Курткаатонро бо худ гиред.",
+        "Возьмите с собой куртку."
+      ],
+      [
+        "My jacket has two pockets.",
+        "Курткаи ман ду ҷайб дорад.",
+        "У моей куртки два кармана."
+      ]
+    ],
+    "belt": [
+      [
+        "He wears a leather belt.",
+        "Ӯ камарбанди чармин мебандад.",
+        "Он носит кожаный ремень."
+      ],
+      [
+        "This belt is too long.",
+        "Ин камарбанд аз ҳад дароз аст.",
+        "Этот ремень слишком длинный."
+      ]
+    ],
+    "boots": [
+      [
+        "We wear boots in the snow.",
+        "Мо дар ҳавои барфӣ мӯза мепӯшем.",
+        "Мы носим сапоги, когда на улице снег."
+      ],
+      [
+        "His boots are wet.",
+        "Мӯзаҳои ӯ тар шудаанд.",
+        "Его сапоги мокрые."
+      ]
+    ],
+    "cat": [
+      [
+        "The cat sleeps on the sofa.",
+        "Гурба рӯи диван мехобад.",
+        "Кошка спит на диване."
+      ],
+      [
+        "My cat likes fish.",
+        "Гурбаи ман моҳиро дӯст медорад.",
+        "Моя кошка любит рыбу."
+      ]
+    ],
+    "dog": [
+      [
+        "The dog runs in the garden.",
+        "Саг дар боғ медавад.",
+        "Собака бегает в саду."
+      ],
+      [
+        "Our dog is very friendly.",
+        "Саги мо хеле меҳрубон аст.",
+        "Наша собака очень дружелюбная."
+      ]
+    ],
+    "frost": [
+      [
+        "Frost can damage plants.",
+        "Сармо метавонад ба растаниҳо зарар расонад.",
+        "Мороз может повредить растения."
+      ],
+      [
+        "We expect frost tonight.",
+        "Имшаб эҳтимоли яхбандӣ ҳаст.",
+        "Сегодня ночью ожидаются заморозки."
+      ]
+    ],
+    "snowy": [
+      [
+        "It is snowy today.",
+        "Имрӯз ҳаво барфист.",
+        "Сегодня снежно."
+      ],
+      [
+        "We walk on a snowy street.",
+        "Мо дар кӯчаи барфпӯш роҳ меравем.",
+        "Мы идём по снежной улице."
+      ]
+    ],
+    "train": [
+      [
+        "I go to work by train.",
+        "Ман бо қатора ба кор меравам.",
+        "Я езжу на работу на поезде."
+      ],
+      [
+        "The train is at the station.",
+        "Қатора дар истгоҳ аст.",
+        "Поезд на станции."
+      ]
+    ]
+  },
+  "grammar": [
+    [
+      "Use am with I, is with he/she/it, and are with you/we/they: I am Ali. She is a teacher. We are students. Put not after the verb to make a negative. Put am/is/are before the subject to ask a question: Are you a student?",
+      "Бо I — am, бо he/she/it — is, бо you/we/they — are: I am Ali. She is a teacher. We are students. Барои ҷумлаи инкорӣ пас аз феъл not гузоред. Барои савол am/is/are пеш аз мубтадо меояд: Are you a student?",
+      "С I употребляется am, с he/she/it — is, с you/we/they — are: I am Ali. She is a teacher. We are students. Для отрицания поставьте not после глагола. В вопросе am/is/are ставится перед подлежащим: Are you a student?"
+    ],
+    [
+      "My, your, his, her, its, our and their are possessive adjectives. Put them before a noun: my book, her sister, their house. Use his for a man or boy, her for a woman or girl, and their for more than one person.",
+      "My, your, his, her, its, our, their мансубиятро нишон медиҳанд. Онҳо пеш аз исм меоянд: my book, her sister, their house. His барои мард ё писар, her барои зан ё духтар ва their барои чанд нафар истифода мешавад.",
+      "My, your, his, her, its, our, their — притяжательные определители. Они стоят перед существительным: my book, her sister, their house. His относится к мужчине или мальчику, her — к женщине или девочке, their — к нескольким людям."
+    ],
+    [
+      "Most plural nouns take -s (books). After s, sh, ch, x and often o, add -es (boxes). A consonant + y changes to -ies (baby → babies). Some plurals are irregular: child → children, man → men, foot → feet.",
+      "Аксари исмҳо дар шакли ҷамъ -s мегиранд (books). Пас аз s, sh, ch, x ва аксар вақт o, -es меояд (boxes). Агар пеш аз y ҳамсадо бошад, y ба -ies иваз мешавад (baby → babies). Баъзе шаклҳои ҷамъ истисноянд: child → children, man → men, foot → feet.",
+      "Большинство существительных во множественном числе получают -s (books). После s, sh, ch, x и часто o добавляется -es (boxes). После согласной y меняется на -ies (baby → babies). Есть неправильные формы: child → children, man → men, foot → feet."
+    ],
+    [
+      "Use a/an with one countable noun: a banana, an apple. Choose a before a consonant sound and an before a vowel sound (an hour). Use some with plural nouns and uncountable nouns: some apples, some rice. Do not say a rice.",
+      "A/an бо исми шумурдашаванда дар шакли танҳо истифода мешавад: a banana, an apple. A пеш аз садои ҳамсадо ва an пеш аз садои садонок меояд (an hour). Some бо исмҳои ҷамъ ва шумурданашаванда меояд: some apples, some rice. A rice нодуруст аст.",
+      "A/an употребляется с исчисляемым существительным в единственном числе: a banana, an apple. A — перед согласным звуком, an — перед гласным (an hour). Some употребляется с множественным числом и неисчисляемыми существительными: some apples, some rice. A rice — неправильно."
+    ],
+    [
+      "Use there is for one thing or uncountable nouns (There is a chair. There is some water). Use there are for plural nouns (There are two chairs). Negatives: there isn't / there aren't. Questions: Is there...? Are there...?",
+      "There is барои як чиз ё исми шумурданашаванда (There is a chair. There is some water). There are барои исми ҷамъ (There are two chairs). Инкор: there isn't / there aren't. Савол: Is there...? Are there...?",
+      "There is употребляется для одного предмета или неисчисляемого существительного (There is a chair. There is some water). There are — для множественного числа (There are two chairs). Отрицание: there isn't / there aren't. Вопрос: Is there...? Are there...?"
+    ],
+    [
+      "Use this for one nearby thing and these for several nearby things. Use that for one distant thing and those for several distant things. This is a book. These are books. That is a desk. Those are desks.",
+      "This барои як чизи наздик ва these барои чанд чизи наздик истифода мешавад. That барои як чизи дур ва those барои чанд чизи дур. This is a book. These are books. That is a desk. Those are desks.",
+      "This — один близкий предмет, these — несколько близких предметов. That — один далёкий предмет, those — несколько далёких предметов. This is a book. These are books. That is a desk. Those are desks."
+    ],
+    [
+      "Present simple describes habits and facts. Use the base verb with I/you/we/they, and usually add -s or -es with he/she/it: I work. He works. Use do/does for questions and don't/doesn't for negatives. After does or doesn't use the base verb: Does she work? She doesn't work.",
+      "Present Simple барои одатҳо ва далелҳо истифода мешавад. Бо I/you/we/they шакли асосии феъл меояд; бо he/she/it одатан -s ё -es илова мешавад: I work. He works. Барои савол do/does, барои инкор don't/doesn't. Пас аз does ё doesn't феъл дар шакли асосӣ мемонад: Does she work? She doesn't work.",
+      "Present Simple описывает привычки и факты. С I/you/we/they употребляется начальная форма глагола; с he/she/it обычно добавляется -s или -es: I work. He works. В вопросах do/does, в отрицаниях don't/doesn't. После does или doesn't глагол без окончания: Does she work? She doesn't work."
+    ],
+    [
+      "Adjectives describe nouns. They usually go before a noun (a red shirt) or after be (The shirt is red). They do not change with plural nouns: red shirts, not reds shirts.",
+      "Сифат хусусияти исмро нишон медиҳад. Он одатан пеш аз исм (a red shirt) ё пас аз феъли be (The shirt is red) меояд. Дар шакли ҷамъ сифат тағйир намеёбад: red shirts, на reds shirts.",
+      "Прилагательные описывают существительные. Обычно они стоят перед существительным (a red shirt) или после be (The shirt is red). Во множественном числе прилагательное не меняется: red shirts, не reds shirts."
+    ],
+    [
+      "Can expresses ability. Put can before the base verb without to: She can swim. Can is the same for every subject. Negative: cannot (can't). Question: Can you swim? Short answer: Yes, I can. / No, I can't.",
+      "Can қобилиятро нишон медиҳад. Пас аз can феъл дар шакли асосӣ бе to меояд: She can swim. Can бо ҳамаи шахсҳо якхела аст. Инкор: cannot (can't). Савол: Can you swim? Ҷавоби кӯтоҳ: Yes, I can. / No, I can't.",
+      "Can выражает умение. После can употребляется начальная форма глагола без to: She can swim. Can не меняется по лицам. Отрицание: cannot (can't). Вопрос: Can you swim? Краткий ответ: Yes, I can. / No, I can't."
+    ],
+    [
+      "Where asks about location: Where is the bank? Use near for close places, next to for beside, between for two places, opposite for across from, in front of and behind. The bank is next to the shop.",
+      "Where барои пурсидани ҷой истифода мешавад: Where is the bank? Near — дар наздикии, next to — дар паҳлӯи, between — байни, opposite — рӯ ба рӯи, in front of — дар пеши, behind — дар пушти. The bank is next to the shop.",
+      "Where употребляется в вопросах о месте: Where is the bank? Near — близко к, next to — рядом с, between — между, opposite — напротив, in front of — перед, behind — за. The bank is next to the shop."
+    ],
+    [
+      "Use it is with weather adjectives: It is sunny. It is cold. Use it is raining or it is snowing for rain or snow happening now. The question is: What is the weather like? It is windy.",
+      "Барои обу ҳаво it is бо сифат меояд: It is sunny. It is cold. Агар ҳоло борон ё барф борад, it is raining ё it is snowing мегӯем. Савол: What is the weather like? It is windy.",
+      "Для описания погоды употребляется it is с прилагательным: It is sunny. It is cold. Если дождь или снег идёт сейчас, говорим it is raining или it is snowing. Вопрос: What is the weather like? It is windy."
+    ],
+    [
+      "Would like expresses a polite wish. Use would like + noun (I would like a ticket) or would like + to + verb (I would like to travel). Would you like some tea? Yes, please. / No, thank you.",
+      "Would like хоҳиши боадабонаро ифода мекунад. Пас аз would like исм (I would like a ticket) ё to + феъл (I would like to travel) меояд. Would you like some tea? Yes, please. / No, thank you.",
+      "Would like выражает вежливое желание. После would like употребляется существительное (I would like a ticket) или to + глагол (I would like to travel). Would you like some tea? Yes, please. / No, thank you."
+    ]
+  ],
+  "quiz": [
+    [
+      "She ___ a teacher.",
+      "is",
+      "am",
+      "are"
+    ],
+    [
+      "___ you a student?",
+      "Are",
+      "Is",
+      "Am"
+    ],
+    [
+      "This is ___ brother. I am his sister.",
+      "my",
+      "me",
+      "I"
+    ],
+    [
+      "They live with ___ parents.",
+      "their",
+      "they",
+      "them"
+    ],
+    [
+      "I have two ___.",
+      "books",
+      "book",
+      "bookes"
+    ],
+    [
+      "There are three ___ in the room.",
+      "children",
+      "child",
+      "childs"
+    ],
+    [
+      "I eat ___ apple every day.",
+      "an",
+      "a",
+      "some"
+    ],
+    [
+      "We need ___ rice.",
+      "some",
+      "a",
+      "an"
+    ],
+    [
+      "There ___ a chair in the kitchen.",
+      "is",
+      "are",
+      "am"
+    ],
+    [
+      "There ___ two beds in my room.",
+      "are",
+      "is",
+      "am"
+    ],
+    [
+      "___ is my book here.",
+      "This",
+      "These",
+      "Those"
+    ],
+    [
+      "___ are our bags over there.",
+      "Those",
+      "That",
+      "This"
+    ],
+    [
+      "My brother ___ to school by bus.",
+      "goes",
+      "go",
+      "going"
+    ],
+    [
+      "Does your sister ___ English?",
+      "study",
+      "studies",
+      "studying"
+    ],
+    [
+      "She wears a ___ shirt.",
+      "red",
+      "reds",
+      "redly"
+    ],
+    [
+      "These shoes ___ black.",
+      "are",
+      "is",
+      "am"
+    ],
+    [
+      "A bird can ___.",
+      "fly",
+      "flies",
+      "to fly"
+    ],
+    [
+      "___ you swim?",
+      "Can",
+      "Does",
+      "Is"
+    ],
+    [
+      "The bank is next ___ the shop.",
+      "to",
+      "at",
+      "in"
+    ],
+    [
+      "The park is ___ the bank and the school.",
+      "between",
+      "under",
+      "into"
+    ],
+    [
+      "It ___ sunny today.",
+      "is",
+      "are",
+      "am"
+    ],
+    [
+      "Look! It is ___ now.",
+      "raining",
+      "rain",
+      "rains"
+    ],
+    [
+      "I would like ___ ticket, please.",
+      "a",
+      "an",
+      "two"
+    ],
+    [
+      "I would like ___ travel by train.",
+      "to",
+      "at",
+      "for"
+    ]
+  ]
+}
