@@ -1,0 +1,23 @@
+
+.settings229-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:6px}
+.settings229-head h2{margin:0;font-size:1.3em;min-width:0}
+.settings229-head #settingsBack229{width:auto;flex-shrink:0;min-height:42px;font-size:.85em;padding:9px 12px;margin:0}
+.settings229-group{padding:14px 0 5px;border-bottom:1px solid rgba(145,130,175,.38)}
+.settings229-group:last-child{border-bottom:0}
+.settings229-group h3{margin:0 0 8px;font-size:1.02em;color:inherit}
+.settings229-row{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:63px;padding:10px 0;border-top:1px solid rgba(145,130,175,.23);font-size: .96em}
+.settings229-label{flex:1;min-width:0;overflow-wrap:anywhere;font-weight:600}
+.settings229-row select{margin:0;min-width:104px;max-width:48%;width:auto;padding:10px 8px;font-size:.91em}
+.settings229-row input[type=checkbox]{appearance:none;-webkit-appearance:none;position:relative;width:48px;height:29px;flex:0 0 48px;border-radius:22px;background:#736b88;border:1px solid #9085aa;cursor:pointer;margin:0;padding:0}
+.settings229-row input[type=checkbox]:checked{background:#8050de;border-color:#895be4}
+.settings229-row input[type=checkbox]::after{content:'';position:absolute;width:21px;height:21px;top:3px;left:3px;border-radius:50%;background:#fff;box-shadow:0 1px 3px #0003}
+.settings229-row input[type=checkbox]:checked::after{left:22px}
+.settings229-row input:focus-visible,.settings229-row select:focus-visible,.settings229-action:focus-visible{outline:3px solid #a27cfc;outline-offset:2px}
+.settings229 .settings229-action{display:flex;align-items:center;justify-content:space-between;gap:12px;text-align:left;min-height:53px;margin:6px 0;padding:12px 14px;font-size:.95em;white-space:normal}
+.settings229-actiontext{display:flex;flex:1;flex-direction:column;gap:4px;min-width:0;overflow-wrap:anywhere}
+.settings229-actiontext small{font-size:.78em;opacity:.83;font-weight:400;line-height:1.35}
+.settings229-chevron{font-size:1.35em;opacity:.8}
+.settings229 .settings229-preview{min-height:44px;font-size:.9em}
+.settings229-note,.settings229-version{font-size:.83em;opacity:.8;line-height:1.45}
+.settings229-version{text-align:center;margin:18px 0 0}
+@media(max-width:340px){.settings229-head{flex-wrap:wrap}.settings229-row{gap:8px}.settings229-row select{min-width:92px}}
