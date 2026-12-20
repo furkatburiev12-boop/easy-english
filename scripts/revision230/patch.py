@@ -54,7 +54,13 @@ for gender,clips in audio.items():
         assert 500<len(blob)<30_000 and (blob.startswith(b"ID3") or blob[0]==255),(gender,w,"Invalid MP3")
 maps=re.search(r'const voice203=(.*?);const male203=(.*?);const oldSpeak203=',updated,re.S)
 assert maps and hashlib.sha256((maps[1]+maps[2]).encode()).hexdigest()==manifest["audio"]
-assert keys.isdisjoint(json.loads(maps[1])) and keys.isdisjoint(json.loads(maps[2]))
+# The APK also contains a few recordings for headwords absent from the dictionary.
+# Keep the existing approved voice whenever available and embed only missing clips.
+bundled={"female":json.loads(maps[1]),"male":json.loads(maps[2])}
+reused=sum(len(keys.intersection(bundled[g])) for g in bundled)
+audio={g:{w:b for w,b in audio[g].items() if w not in bundled[g]} for g in audio}
+assert all(keys.issubset(set(audio[g])|set(bundled[g])) for g in audio)
+print(f"Reused {reused} pre-existing pronunciation clips; embedding {548-reused} new clips.")
 anchor="const oldSpeak203=speak;let player203=null;let speechToken203=0;"
 assert updated.count(anchor)==1
 updated=updated.replace(anchor,anchor+"const a1Audio230="+js(audio)+";",1)
@@ -114,7 +120,8 @@ for(const gender of ['female','male']){
  for(const w of newKeys){
   s.slow203=false;speak(w.toUpperCase());
   const a=played.at(-1);
-  if(a.url!=='data:audio/mpeg;base64,'+a1Audio230[gender][w]||a.playbackRate!==1)throw Error('New clip does not play '+w);
+  const expected=(gender==='male'?male203:voice203)[w]||'data:audio/mpeg;base64,'+a1Audio230[gender][w];
+  if(a.url!==expected||a.playbackRate!==1)throw Error('New clip does not play '+w);
  }
 }
 s.slow203=true;speak('hello');
@@ -137,4 +144,4 @@ out.mkdir(parents=True,exist_ok=True)
 (out/"lessons.html").write_bytes(payload)
 manifest.update(revision=230,sha256=hashlib.sha256(payload).hexdigest())
 (out/"lessons.json").write_text(json.dumps(manifest,separators=(",",":")))
-print(f"Revision 230 ready: 600 A1 entries, 1531 total, 548 new offline neural recordings; {len(payload)} bytes.")
+print(f"Revision 230 ready: 600 A1 entries, 1531 total, 548 verified audio options ({548-reused} embedded, {reused} reused); {len(payload)} bytes.")
