@@ -1,0 +1,39 @@
+name: Generate Easy English A1 expansion voices
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/generate-easy-english-230-audio.yml'
+jobs:
+  audio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Download neural voice model and dependencies
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq espeak-ng ffmpeg
+          python -m pip install 'kokoro-onnx==0.4.9'
+          mkdir -p "$RUNNER_TEMP/kokoro"
+          curl -fL --retry 3 'https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.int8.onnx' -o "$RUNNER_TEMP/kokoro/model.onnx"
+          curl -fL --retry 3 'https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin' -o "$RUNNER_TEMP/kokoro/voices.bin"
+          sha256sum "$RUNNER_TEMP/kokoro/"*
+      - name: Synthesize and validate 548 offline pronunciation clips
+        env:
+          OMP_NUM_THREADS: '2'
+        run: |
+          set -euo pipefail
+          python scripts/revision230/audio.py "$RUNNER_TEMP/kokoro/model.onnx" "$RUNNER_TEMP/kokoro/voices.bin" "$RUNNER_TEMP/a1-audio/audio.json"
+          sha256sum "$RUNNER_TEMP/a1-audio/audio.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Easy-English-A1-274-Voices
+          path: ${{ runner.temp }}/a1-audio/audio.json
