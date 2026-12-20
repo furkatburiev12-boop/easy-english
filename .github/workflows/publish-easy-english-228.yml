@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/publish-easy-english-228.yml'
+      - 'scripts/revision228/**'
 concurrency:
   group: easy-english-content-updates
   cancel-in-progress: false
