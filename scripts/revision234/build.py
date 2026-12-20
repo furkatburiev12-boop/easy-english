@@ -83,12 +83,12 @@ assert fingerprint!=manifest["audio"]
 manifest["audio"]=fingerprint
 assert len(source.encode())<2_000_000
 # Validate real player routing for the complete new vocabulary and old voice maps.
-audit='const voice203='+maps[1]+';const male203='+maps[2]+';const hdAudio234='+encoded+';\\n'+r"""
+audit='const voice203='+maps[1]+';const male203='+maps[2]+';const hdAudio234='+encoded+';'+chr(10)+r"""
 let s={voice203:'female',slow203:false},speechToken203=0,player203=null,speak,played=[];
 const oldSpeak203=w=>{throw Error('Unexpected fallback '+w)};
 const window={speechSynthesis:{cancel(){}}};
 class Audio{constructor(url){this.url=url;played.push(this)}pause(){}play(){return Promise.resolve()}}
-"""+player+"\\n"+r"""
+"""+player+chr(10)+r"""
 const keys="""+json.dumps(sorted(keys))+r""";
 for(const gender of ['female','male']){
  s.voice203=gender;
@@ -153,7 +153,7 @@ j=j.replace('web.loadUrl("https://app.easyenglish.local/index.html");','File old
 # If removal fails, the loader must still prefer the bundled revision to older cached content.
 j=j.replace('if(path.equals("/index.html")&&f.isFile())','if(path.equals("/index.html")&&f.isFile()&&getPreferences(0).getInt("lessonRevision",205)>=234)')
 j=j.replace('int current=new File(getFilesDir(),"lesson-update.html").isFile()?getPreferences(0).getInt("lessonRevision",205):205;','int current=Math.max(234,new File(getFilesDir(),"lesson-update.html").isFile()?getPreferences(0).getInt("lessonRevision",234):234);')
-assert "int current=Math.max(225" in j and "recognizeOffline220(int id)" in j and "finishOffline221(int id)" in j and "destroySpeech220();" in j and model_sha in j
+assert "int current=Math.max(234" in j and "recognizeOffline220(int id)" in j and "finishOffline221(int id)" in j and "destroySpeech220();" in j and model_sha in j
 java.write_text(j)
 m=root/"AndroidManifest.xml"
 xml=m.read_text()
