@@ -1,0 +1,7 @@
+/* Only content moves; the title, counters and bottom navigation remain fixed. */
+html,body{overflow-x:clip}
+.pageExit272{
+ position:fixed;left:0;width:100%;overflow:hidden;z-index:1000;
+ pointer-events:none;contain:strict;will-change:transform;
+}
+@media(prefers-reduced-motion:reduce){.pageExit272{display:none!important}}
