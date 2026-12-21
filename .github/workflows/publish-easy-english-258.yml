@@ -27,20 +27,17 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Generate 566 original-quality C1 reading recordings
-        timeout-minutes: 45
-        run: |
-          set -euo pipefail
-          python -m pip install edge-tts
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg
-          command -v ffmpeg
-          python scripts/revision258/audio.py "$RUNNER_TEMP/c1-reading-audio/audio.json"
-          test -s "$RUNNER_TEMP/c1-reading-audio/audio.json"
-      - uses: actions/upload-artifact@v4
+      - name: Recover previously verified C1 recordings
+        uses: actions/download-artifact@v4
         with:
           name: Easy-English-25.8-C1-Reading-Voices
-          path: ${{ runner.temp }}/c1-reading-audio/audio.json
+          path: ${{ runner.temp }}/c1-reading-audio
+          run-id: 50750613882
+          github-token: ${{ github.token }}
+      - name: Verify original recording artifact
+        run: |
+          set -euo pipefail
+          printf '%s  %s\n' '98c6c933879f0ec34f80b1d64d48f30e7e89d83dabb3a69eb9db751a416b63f8' "$RUNNER_TEMP/c1-reading-audio/audio.json" | sha256sum -c -
       - name: Download, verify, patch and sign lessons
         env:
           GH_TOKEN: ${{ github.token }}
