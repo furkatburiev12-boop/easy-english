@@ -1,0 +1,1395 @@
+{
+  "ipa": {
+    "accomplishment": "əˈkʌmplɪʃmənt",
+    "account": "əˈkaʊnt",
+    "achieve": "əˈtʃiːv",
+    "achievement": "əˈtʃiːvmənt",
+    "advantage": "ədˈvɑːntɪdʒ",
+    "advice": "ədvˈaɪs",
+    "afford": "əfˈɔːd",
+    "agree": "əˈɡriː",
+    "ambition": "æmˈbɪʃən",
+    "apologize": "əˈpɒlədʒaɪz",
+    "application": "ˌæplɪˈkeɪʃən",
+    "apply": "əˈplaɪ",
+    "appointment": "əpˈɔɪntmənt",
+    "aspiration": "ˌæspəˈreɪʃən",
+    "attempt": "əˈtempt",
+    "avoid": "əˈvɔɪd",
+    "backup": "ˈbækʌp",
+    "balanced": "ˈbælənst",
+    "benefit": "ˈbenɪfˌɪt",
+    "broadcast": "ˈbrɔːdkæst",
+    "campaign": "kæmˈpeɪn",
+    "cancel": "ˈkænsəl",
+    "cancellation": "ˌkænsəˈleɪʃən",
+    "cause": "kɔːz",
+    "celebrate": "ˈseləbrˌeɪt",
+    "ceremony": "ˈserɪməni",
+    "challenge": "ˈtʃælɪndʒ",
+    "character": "ˈkærəktə",
+    "charity": "ˈtʃærəti",
+    "choice": "tʃɔɪs",
+    "clarify": "ˈklærɪfaɪ",
+    "colleague": "ˈkɒliːɡ",
+    "collect": "kəlˈekt",
+    "concentrate": "ˈkɒnsəntreɪt",
+    "concentration": "ˌkɒnsənˈtreɪʃən",
+    "confidence": "ˈkɒnfɪdəns",
+    "confident": "ˈkɒnfɪdənt",
+    "connection": "kəˈnekʃən",
+    "consequence": "ˈkɒnsɪkwəns",
+    "contract": "ˈkɒntrækt",
+    "correspondent": "ˌkɒrəˈspɒndənt",
+    "coverage": "ˈkʌvərɪdʒ",
+    "creative": "kriˈeɪtɪv",
+    "custom": "ˈkʌstəm",
+    "customer": "ˈkʌstəmə",
+    "deadline": "ˈdedlaɪn",
+    "defective": "dɪˈfektɪv",
+    "destination": "ˌdestɪˈneɪʃən",
+    "detour": "ˈdiːtʊə",
+    "disadvantage": "ˌdɪsədˈvɑːntɪdʒ",
+    "disagree": "ˌdɪsəˈɡriː",
+    "document": "ˈdɒkjuːmənt",
+    "effect": "ɪˈfekt",
+    "effective": "ɪˈfektɪv",
+    "effort": "ˈefət",
+    "encryption": "ɪnˈkrɪpʃən",
+    "endangered": "ɪnˈdeɪndʒəd",
+    "endurance": "ɪnˈdjʊərəns",
+    "evaluate": "ɪˈvæljueɪt",
+    "evidence": "ˈevɪdəns",
+    "exchange": "ekstʃˈeɪndʒ",
+    "exhibition": "ˌeksɪˈbɪʃən",
+    "experience": "ekspˈiərɪəns",
+    "experiment": "ɪkˈsperɪmənt",
+    "explain": "eksplˈeɪn",
+    "extinction": "ɪkˈstɪŋkʃən",
+    "faulty": "ˈfɒlti",
+    "feedback": "ˈfiːdbæk",
+    "festival": "ˈfestɪvəl",
+    "fluency": "ˈfluːənsi",
+    "form": "fɔːm",
+    "fraud": "frɔːd",
+    "furnished": "ˈfɜːnɪʃt",
+    "generation": "ˌdʒenəˈreɪʃən",
+    "gesture": "ˈdʒestʃə",
+    "goal": "ɡəʊl",
+    "guarantee": "ˌɡærənˈtiː",
+    "habit": "ˈhæbɪt",
+    "habitat": "ˈhæbɪtæt",
+    "headline": "ˈhedlaɪn",
+    "heritage": "ˈherɪtɪdʒ",
+    "hesitation": "ˌhezɪˈteɪʃən",
+    "improve": "ɪmprˈuːv",
+    "insurance": "ɪnˈʃʊərəns",
+    "interrupt": "ˌɪntəˈrʌpt",
+    "landlord": "ˈlændlɔːd",
+    "lease": "liːs",
+    "link": "lɪŋk",
+    "loyalty": "ˈlɔɪəlti",
+    "luggage": "ˈlʌɡɪdʒ",
+    "maintenance": "ˈmeɪntənəns",
+    "manage": "ˈmænɪdʒ",
+    "measure": "ˈmeʒə",
+    "method": "ˈmeθəd",
+    "milestone": "ˈmaɪlstəʊn",
+    "misunderstanding": "ˌmɪsʌndəˈstændɪŋ",
+    "moderation": "ˌmɒdəˈreɪʃən",
+    "mortgage": "ˈmɔːɡɪdʒ",
+    "municipality": "mjuːˌnɪsɪˈpæləti",
+    "mutual": "ˈmjuːtʃuːəl",
+    "neighbourhood": "ˈneɪbəhʊd",
+    "novel": "nɒvl",
+    "nutrition": "njuˈtrɪʃən",
+    "outreach": "aʊtrˈiːtʃ",
+    "password": "ˈpæswɜːd",
+    "patient": "ˈpeɪʃənt",
+    "permit": "ˈpɜːmɪt",
+    "perseverance": "ˌpɜːsɪˈvɪərəns",
+    "phishing": "ˈfɪʃɪŋ",
+    "plot": "plɒt",
+    "prefer": "prɪˈfɜː",
+    "preserve": "prɪˈzɜːv",
+    "prevent": "prɪˈvent",
+    "privacy": "ˈprɪvəsi",
+    "progress": "ˈprəʊɡres",
+    "promotion": "prəˈməʊʃən",
+    "protect": "prətˈekt",
+    "publish": "ˈpʌblɪʃ",
+    "purchase": "ˈpɜːtʃɪs",
+    "queue": "kjuː",
+    "recall": "rɪˈkɔːl",
+    "receipt": "rɪsˈiːt",
+    "recognition": "ˌrekəɡˈnɪʃən",
+    "recommend": "ˌrekəˈmend",
+    "reconcile": "ˈrekənsaɪl",
+    "recover": "rɪˈkʌvə",
+    "recovery": "rɪkˈʌvəri",
+    "recycle": "rɪsˈaɪkəl",
+    "refund": "rɪfˈʌnd",
+    "regularly": "ˈreɡjələli",
+    "reimbursement": "ˌriːɪmˈbɜːsmənt",
+    "reliable": "rɪˈlaɪəbəl",
+    "renovation": "ˌrenəˈveɪʃən",
+    "rent": "rent",
+    "repair": "rɪˈpeə",
+    "replacement": "rɪˈpleɪsmənt",
+    "report": "rɪˈpɔːt",
+    "research": "rɪˈsɜːtʃ",
+    "resentment": "rɪˈzentmənt",
+    "resource": "rɪzˈɔːs",
+    "respect": "rɪˈspekt",
+    "responsibility": "rɪˌspɒnsəˈbɪləti",
+    "result": "rɪzˈʌlt",
+    "retain": "rɪˈteɪn",
+    "review": "rɪˈvjuː",
+    "revise": "rɪvˈaɪz",
+    "risk": "rɪsk",
+    "routine": "ruːtˈiːn",
+    "rumour": "ˈruːmə",
+    "salary": "ˈsæləri",
+    "sculpture": "ˈskʌlptʃə",
+    "signature": "ˈsɪɡnətʃə",
+    "skill": "skɪl",
+    "source": "sɔːs",
+    "species": "ˈspiːʃiːz",
+    "stranded": "ˈstrændɪd",
+    "stress": "stres",
+    "success": "səksˈes",
+    "symptom": "ˈsɪmptəm",
+    "tenant": "ˈtenənt",
+    "theory": "ˈθiəri",
+    "threat": "θret",
+    "traditional": "trəˈdɪʃənəl",
+    "trust": "trʌst",
+    "vacancy": "ˈveɪkənsi",
+    "warranty": "ˈwɒrənti",
+    "wildlife": "ˈwaɪldlaɪf",
+    "workaround": "ˈwɜːkərˌaʊnd",
+    "qualification": "ˌkwɒlɪfɪˈkeɪʃən",
+    "recruit": "rɪˈkruːt",
+    "profession": "prəˈfeʃən",
+    "internship": "ˈɪntɜːnʃɪp",
+    "resign": "rɪˈzaɪn",
+    "resignation": "ˌrezɪɡˈneɪʃən",
+    "employment": "ɪmˈplɔɪmənt",
+    "unemployed": "ˌʌnɪmˈplɔɪd",
+    "occupation": "ˌɒkjəˈpeɪʃən",
+    "applicant": "ˈæplɪkənt",
+    "trainee": "ˌtreɪˈniː",
+    "supervisor": "ˈsuːpəvaɪzə",
+    "personnel": "ˌpɜːsəˈnel",
+    "dismissal": "dɪsˈmɪsəl",
+    "probation period": "prəˈbeɪʃən ˌpɪəriəd",
+    "itinerary": "aɪˈtɪnərəri",
+    "immigration": "ˌɪmɪˈɡreɪʃən",
+    "baggage": "ˈbæɡɪdʒ",
+    "nutritious": "njuˈtrɪʃəs",
+    "relaxation": "ˌriːlækˈseɪʃən",
+    "exhaustion": "ɪɡˈzɔːstʃən",
+    "digestion": "daɪˈdʒestʃən",
+    "fatigue": "fəˈtiːɡ",
+    "hygiene": "ˈhaɪdʒiːn",
+    "immunity": "ɪˈmjuːnəti",
+    "insomnia": "ɪnˈsɒmniə",
+    "audience": "ˈɔːdiəns",
+    "journalist": "ˈdʒɜːnəlɪst",
+    "edition": "ɪˈdɪʃən",
+    "advertisement": "ədˈvɜːtɪsmənt",
+    "publicity": "pʌbˈlɪsəti",
+    "publication": "ˌpʌblɪˈkeɪʃən",
+    "subscribe": "səbˈskraɪb",
+    "subscription": "səbˈskrɪpʃən",
+    "opportunity": "ˌɒpəˈtjuːnəti",
+    "succeed": "səkˈsiːd",
+    "determination": "dɪˌtɜːmɪˈneɪʃən",
+    "motivation": "ˌməʊtɪˈveɪʃən",
+    "inspire": "ɪnˈspaɪə",
+    "ambitious": "æmˈbɪʃəs",
+    "potential": "pəˈtenʃəl",
+    "pursue": "pəˈsjuː",
+    "aspire": "əˈspaɪə",
+    "commitment": "kəˈmɪtmənt",
+    "relationship": "rɪˈleɪʃənʃɪp",
+    "forgive": "fəˈɡɪv",
+    "considerate": "kənˈsɪdərət",
+    "acquaintance": "əˈkweɪntəns",
+    "apology": "əˈpɒlədʒi",
+    "sympathetic": "ˌsɪmpəˈθetɪk",
+    "sincere": "sɪnˈsɪə",
+    "sincerity": "sɪnˈserəti",
+    "complaint": "kəmˈpleɪnt",
+    "consumer": "kənˈsjuːmə",
+    "dissatisfied": "dɪsˈsætɪsfaɪd",
+    "complain": "kəmˈpleɪn",
+    "transaction": "trænˈzækʃən",
+    "authentic": "ɔːˈθentɪk",
+    "memorise": "ˈmeməraɪz",
+    "summarise": "ˈsʌməraɪz",
+    "practise": "ˈpræktɪs",
+    "revision": "rɪˈvɪʒən",
+    "comprehension": "ˌkɒmprɪˈhenʃən",
+    "volunteer": "ˌvɒlənˈtɪə",
+    "donate": "dəʊˈneɪt",
+    "donation": "dəʊˈneɪʃən",
+    "community": "kəˈmjuːnəti",
+    "generosity": "ˌdʒenəˈrɒsəti",
+    "participant": "pɑːˈtɪsɪpənt",
+    "participation": "pɑːˌtɪsɪˈpeɪʃən",
+    "cooperation": "kəʊˌɒpəˈreɪʃən",
+    "contribute": "kənˈtrɪbjuːt",
+    "decision": "dɪˈsɪʒən",
+    "consider": "kənˈsɪdə",
+    "alternative": "ɔːlˈtɜːnətɪv",
+    "compare": "kəmˈpeə",
+    "priority": "praɪˈɒrəti",
+    "uncertain": "ʌnˈsɜːtən",
+    "assess": "əˈses",
+    "feasible": "ˈfiːzəbəl",
+    "deposit": "dɪˈpɒzɪt",
+    "property": "ˈprɒpəti",
+    "residential": "ˌrezɪˈdenʃəl",
+    "electricity": "ɪˌlekˈtrɪsəti",
+    "insulation": "ˌɪnsjəˈleɪʃən",
+    "religious": "rɪˈlɪdʒəs",
+    "ancestor": "ˈænsestə",
+    "diversity": "daɪˈvɜːsəti",
+    "ritual": "ˈrɪtʃuəl",
+    "discover": "dɪˈskʌvə",
+    "observe": "əbˈzɜːv",
+    "hypothesis": "haɪˈpɒθəsɪs",
+    "observation": "ˌɒbzəˈveɪʃən",
+    "laboratory": "ləˈbɒrətri",
+    "equipment": "ɪˈkwɪpmənt",
+    "analysis": "əˈnæləsɪs",
+    "analyse": "ˈænəlaɪz",
+    "interpret": "ɪnˈtɜːprɪt",
+    "innovation": "ˌɪnəˈveɪʃən",
+    "scientific": "ˌsaɪənˈtɪfɪk",
+    "invention": "ɪnˈvenʃən",
+    "secure": "sɪˈkjʊə",
+    "permission": "pəˈmɪʃən",
+    "suspicious": "səˈspɪʃəs",
+    "authentication": "ɔːˌθentɪˈkeɪʃən",
+    "authority": "ɔːˈθɒrəti",
+    "administration": "ədˌmɪnɪˈstreɪʃən",
+    "identification": "aɪˌdentɪfɪˈkeɪʃən",
+    "eligible": "ˈelɪdʒəbəl",
+    "eligibility": "ˌelɪdʒəˈbɪləti",
+    "solution": "səˈluːʃən",
+    "obstacle": "ˈɒbstəkəl",
+    "identify": "aɪˈdentɪfaɪ",
+    "investigate": "ɪnˈvestɪɡeɪt",
+    "resolve": "rɪˈzɒlv",
+    "adjust": "əˈdʒʌst",
+    "approach": "əˈprəʊtʃ",
+    "efficient": "ɪˈfɪʃənt",
+    "performance": "pəˈfɔːməns",
+    "director": "dəˈrektə",
+    "producer": "prəˈdjuːsə",
+    "documentary": "ˌdɒkjəˈmentəri",
+    "genre": "ˈʒɒnrə",
+    "biodiversity": "ˌbaɪəʊdaɪˈvɜːsəti",
+    "conservation": "ˌkɒnsəˈveɪʃən",
+    "ecosystem": "ˈiːkəʊsɪstəm",
+    "sustainable": "səˈsteɪnəbəl",
+    "deforestation": "diːˌfɒrɪˈsteɪʃən",
+    "environmental": "ɪnˌvaɪrənˈmentəl",
+    "opinion": "əˈpɪnjən",
+    "communicate": "kəˈmjuːnɪkeɪt",
+    "conversation": "ˌkɒnvəˈseɪʃən",
+    "discuss": "dɪˈskʌs",
+    "discussion": "dɪˈskʌʃən",
+    "persuade": "pəˈsweɪd",
+    "respond": "rɪˈspɒnd",
+    "response": "rɪˈspɒns",
+    "explanation": "ˌekspləˈneɪʃən",
+    "determined": "dɪˈtɜːmɪnd",
+    "overcome": "ˌəʊvəˈkʌm",
+    "accomplish": "əˈkʌmplɪʃ",
+    "improvement": "ɪmˈpruːvmənt",
+    "persistent": "pəˈsɪstənt",
+    "dedication": "ˌdedɪˈkeɪʃən",
+    "excellent": "ˈeksələnt",
+    "victorious": "vɪkˈtɔːriəs",
+    "competitive": "kəmˈpetətɪv"
+  },
+  "translations": {
+    "32:apply": [
+      "ариза додан, дархост пешниҳод кардан",
+      "подавать заявление, заявку"
+    ],
+    "32:promotion": [
+      "болоравӣ дар вазифа",
+      "повышение по службе"
+    ],
+    "32:deadline": [
+      "муҳлати ниҳоӣ",
+      "крайний срок"
+    ],
+    "32:internship": [
+      "таҷрибаомӯзии корӣ",
+      "стажировка"
+    ],
+    "33:destination": [
+      "мақсади сафар, макони таъинот",
+      "пункт назначения"
+    ],
+    "33:departure": [
+      "ҳаракат, рафтан ё парвоз",
+      "отправление, вылет"
+    ],
+    "33:boarding pass": [
+      "корти саворшавӣ ба ҳавопаймо",
+      "посадочный талон"
+    ],
+    "33:overbooked": [
+      "аз шумораи ҷойҳои мавҷуд бештар фармоиш гирифташуда",
+      "перебронированный, с избыточным бронированием"
+    ],
+    "34:nutrition": [
+      "ғизогирӣ, ғизо",
+      "питание"
+    ],
+    "34:moderation": [
+      "риояи меъёр",
+      "умеренность"
+    ],
+    "34:well-being": [
+      "некӯаҳволӣ, ҳолати хуби ҷисмонию равонӣ",
+      "благополучие, хорошее самочувствие"
+    ],
+    "35:audience": [
+      "шунавандагон, тамошобинон, хонандагон",
+      "аудитория"
+    ],
+    "35:publicity": [
+      "ошкорбаёнӣ, таваҷҷуҳи омма",
+      "огласка, внимание общественности"
+    ],
+    "35:footage": [
+      "навори видеоӣ",
+      "видеоматериал, отснятые кадры"
+    ],
+    "36:achieve": [
+      "ба даст овардан, ба ҳадаф расидан",
+      "достигать, добиваться"
+    ],
+    "36:ambition": [
+      "орзуи бузург, ҳадафи баланд",
+      "амбиция, стремление"
+    ],
+    "36:ambitious": [
+      "дорои ҳадафҳои баланд",
+      "амбициозный"
+    ],
+    "37:patient": [
+      "пурсабр, босабр",
+      "терпеливый"
+    ],
+    "37:apology": [
+      "узрхоҳӣ",
+      "извинение"
+    ],
+    "37:sympathetic": [
+      "ҳамдард, дилсӯз",
+      "сочувствующий"
+    ],
+    "38:receipt": [
+      "расиди харид",
+      "кассовый чек"
+    ],
+    "38:purchase": [
+      "харид, харидан",
+      "покупка, покупать"
+    ],
+    "38:reimbursement": [
+      "ҷуброни хароҷот, баргардонидани маблағи сарфшуда",
+      "возмещение расходов"
+    ],
+    "39:feedback": [
+      "фикру мулоҳиза, баҳои бозгаштӣ",
+      "обратная связь, отзыв"
+    ],
+    "39:fluency": [
+      "равонии нутқ",
+      "беглость речи"
+    ],
+    "39:retain": [
+      "дар хотир нигоҳ доштан, ҳифз кардан",
+      "удерживать, сохранять в памяти"
+    ],
+    "40:volunteer": [
+      "ихтиёрӣ, шахси ихтиёран ёрӣ расонанда",
+      "волонтёр, доброволец"
+    ],
+    "40:charity": [
+      "хайрия, ташкилоти хайриявӣ",
+      "благотворительность, благотворительная организация"
+    ],
+    "40:donation": [
+      "ҳадяи хайриявӣ",
+      "пожертвование"
+    ],
+    "41:option": [
+      "вариант, имкони интихоб",
+      "вариант"
+    ],
+    "41:judgement": [
+      "қобилияти қазоват, доварӣ",
+      "суждение, рассудительность"
+    ],
+    "41:mandatory": [
+      "ҳатмӣ",
+      "обязательный"
+    ],
+    "42:deposit": [
+      "гаравпулӣ",
+      "залог, депозит"
+    ],
+    "42:renovation": [
+      "таъмиру навсозӣ",
+      "ремонт, обновление"
+    ],
+    "42:lease": [
+      "шартномаи иҷора",
+      "договор аренды"
+    ],
+    "43:ancestor": [
+      "аҷдод, ниёгон",
+      "предок"
+    ],
+    "43:heritage": [
+      "мерос, мероси фарҳангӣ",
+      "наследие"
+    ],
+    "43:handicraft": [
+      "ҳунари дастӣ, маҳсулоти дастӣ",
+      "ремесло, изделие ручной работы"
+    ],
+    "44:evidence": [
+      "далел, маҷмӯи далелҳо",
+      "доказательство, данные"
+    ],
+    "44:research": [
+      "таҳқиқот, таҳқиқ кардан",
+      "исследование, исследовать"
+    ],
+    "44:statistics": [
+      "омор, маълумоти оморӣ",
+      "статистика"
+    ],
+    "45:password": [
+      "рамзи махфӣ",
+      "пароль"
+    ],
+    "45:phishing": [
+      "фиреб барои ба даст овардани маълумоти махфӣ",
+      "фишинг"
+    ],
+    "45:backup": [
+      "нусхаи эҳтиётӣ",
+      "резервная копия"
+    ],
+    "46:appointment": [
+      "вақти таъиншудаи қабул",
+      "запись на приём"
+    ],
+    "46:permit": [
+      "иҷозатнома",
+      "разрешение"
+    ],
+    "46:authority": [
+      "мақомоти ваколатдор, салоҳият",
+      "орган власти, полномочия"
+    ],
+    "47:manage": [
+      "аз уҳда баромадан, идора кардан",
+      "справляться, управлять"
+    ],
+    "47:approach": [
+      "равиш, тарзи ҳал",
+      "подход"
+    ],
+    "47:workaround": [
+      "роҳи муваққатии ҳал",
+      "обходное решение"
+    ],
+    "48:performance": [
+      "ҳунарнамоӣ, иҷрои саҳнавӣ",
+      "выступление, исполнение"
+    ],
+    "48:plot": [
+      "сюжет, рафти воқеаҳои асар",
+      "сюжет"
+    ],
+    "48:character": [
+      "қаҳрамон, шахсияти асар",
+      "персонаж"
+    ],
+    "49:wildlife": [
+      "олами набототу ҳайвоноти ваҳшӣ",
+      "дикая природа"
+    ],
+    "49:habitat": [
+      "муҳити зисти табиии организм",
+      "среда обитания"
+    ],
+    "49:recycle": [
+      "аз нав коркард кардан",
+      "перерабатывать"
+    ],
+    "50:feedback": [
+      "фикру мулоҳиза, вокуниш",
+      "обратная связь, отзыв"
+    ],
+    "50:clarify": [
+      "равшан кардан, аниқ кардан",
+      "уточнять, прояснять"
+    ],
+    "50:persuade": [
+      "розӣ кунондан, бовар кунондан",
+      "убеждать"
+    ],
+    "51:determined": [
+      "боазм, қатъиятнок",
+      "решительный, целеустремлённый"
+    ],
+    "51:perseverance": [
+      "суботкорӣ, устуворӣ",
+      "настойчивость, упорство"
+    ],
+    "51:accomplishment": [
+      "дастовард, комёбӣ",
+      "достижение"
+    ]
+  },
+  "examples": {
+    "32:promotion": [
+      [
+        "She applied for a promotion last week.",
+        "Ӯ ҳафтаи гузашта барои вазифаи баландтар ариза дод.",
+        "На прошлой неделе она подала заявку на повышение."
+      ],
+      [
+        "His promotion brought more responsibility.",
+        "Болоравии вазифаи ӯ масъулияти бештар овард.",
+        "Повышение принесло ему больше ответственности."
+      ]
+    ],
+    "32:vacancy": [
+      [
+        "The company has a vacancy for a driver.",
+        "Ширкат барои ронанда ҷойи кори холӣ дорад.",
+        "В компании есть вакансия водителя."
+      ],
+      [
+        "I found a vacancy on the school's website.",
+        "Ман дар сомонаи мактаб ҷойи кори холӣ ёфтам.",
+        "Я нашёл вакансию на сайте школы."
+      ]
+    ],
+    "33:connection": [
+      [
+        "We missed our connection in Istanbul.",
+        "Мо дар Истанбул ба парвози минбаъдаамон нарасидем.",
+        "Мы пропустили стыковочный рейс в Стамбуле."
+      ],
+      [
+        "There is a short connection between the two flights.",
+        "Байни ду парвоз вақти кӯтоҳи гузариш ҳаст.",
+        "Между двумя рейсами короткая пересадка."
+      ]
+    ],
+    "33:departure": [
+      [
+        "The departure gate changed without warning.",
+        "Дарвозаи саворшавӣ бе огоҳӣ тағйир ёфт.",
+        "Выход на посадку изменился без предупреждения."
+      ],
+      [
+        "Please arrive before the departure time.",
+        "Лутфан пеш аз вақти ҳаракат ҳозир шавед.",
+        "Пожалуйста, приезжайте до времени отправления."
+      ]
+    ],
+    "34:routine": [
+      [
+        "He changed his morning routine.",
+        "Ӯ реҷаи саҳарии худро тағйир дод.",
+        "Он изменил свой утренний распорядок."
+      ],
+      [
+        "A regular routine helps her manage her time.",
+        "Реҷаи мунтазам ба ӯ дар идора кардани вақташ ёрӣ медиҳад.",
+        "Регулярный распорядок помогает ей распоряжаться временем."
+      ]
+    ],
+    "34:recover": [
+      [
+        "She recovered from the flu last week.",
+        "Ӯ ҳафтаи гузашта аз зуком шифо ёфт.",
+        "На прошлой неделе она поправилась после гриппа."
+      ],
+      [
+        "He took time to recover after the illness.",
+        "Ӯ барои шифо ёфтан пас аз беморӣ вақт ҷудо кард.",
+        "Он выделил время на восстановление после болезни."
+      ]
+    ],
+    "35:audience": [
+      [
+        "The news programme reaches a wide audience.",
+        "Барномаи хабарӣ ба доираи васеи тамошобинон мерасад.",
+        "Новостная программа охватывает широкую аудиторию."
+      ],
+      [
+        "The journalist adapted the article to her audience.",
+        "Рӯзноманигор мақоларо ба хонандагони худ мутобиқ кард.",
+        "Журналист адаптировала статью для своей аудитории."
+      ]
+    ],
+    "35:footage": [
+      [
+        "The report included footage of the festival.",
+        "Дар гузориш наворҳои ҷашнвора буданд.",
+        "В репортаже были кадры фестиваля."
+      ],
+      [
+        "The editor checked the footage before publishing it.",
+        "Муҳаррир пеш аз нашр наворро санҷид.",
+        "Редактор проверил видеоматериал перед публикацией."
+      ]
+    ],
+    "36:ambition": [
+      [
+        "Her ambition is to become an engineer.",
+        "Орзуи бузурги ӯ муҳандис шудан аст.",
+        "Её мечта — стать инженером."
+      ],
+      [
+        "He has the ambition to start a business.",
+        "Ӯ ҳадафи таъсиси тиҷоратро дорад.",
+        "Он стремится открыть свой бизнес."
+      ]
+    ],
+    "36:challenge": [
+      [
+        "Learning another language is a real challenge.",
+        "Омӯзиши забони дигар вазифаи воқеан душвор аст.",
+        "Изучение другого языка — серьёзная задача."
+      ],
+      [
+        "She accepted the challenge and started training.",
+        "Ӯ ин вазифаи душворро қабул кард ва ба тамрин оғоз намуд.",
+        "Она приняла вызов и начала тренироваться."
+      ]
+    ],
+    "37:patient": [
+      [
+        "He is patient with young children.",
+        "Ӯ бо кӯдакони хурдсол босабр аст.",
+        "Он терпелив с маленькими детьми."
+      ],
+      [
+        "Try to be patient when someone is learning.",
+        "Вақте касе чизе меомӯзад, кӯшиш кунед босабр бошед.",
+        "Старайтесь быть терпеливыми, когда кто-то учится."
+      ]
+    ],
+    "37:sympathy": [
+      [
+        "She expressed sympathy when her friend lost his job.",
+        "Ӯ ҳангоми аз кор мондани дӯсташ ҳамдардӣ баён кард.",
+        "Она выразила сочувствие, когда её друг потерял работу."
+      ],
+      [
+        "He listened with sympathy and offered support.",
+        "Ӯ бо ҳамдардӣ гӯш кард ва дастгирӣ пешниҳод намуд.",
+        "Он выслушал с сочувствием и предложил поддержку."
+      ]
+    ],
+    "38:complaint": [
+      [
+        "I made a complaint about the broken headphones.",
+        "Ман аз гӯшмонакҳои вайрон шикоят кардам.",
+        "Я подал жалобу на сломанные наушники."
+      ],
+      [
+        "The manager replied to my complaint.",
+        "Мудир ба шикояти ман ҷавоб дод.",
+        "Менеджер ответил на мою жалобу."
+      ]
+    ],
+    "38:purchase": [
+      [
+        "Keep the receipt for your purchase.",
+        "Расиди харидатонро нигоҳ доред.",
+        "Сохраните чек на покупку."
+      ],
+      [
+        "We purchased a new printer online.",
+        "Мо чопгари навро онлайн харидем.",
+        "Мы купили новый принтер онлайн."
+      ]
+    ],
+    "39:improve": [
+      [
+        "She reads short stories to improve her English.",
+        "Ӯ барои беҳтар кардани забони англисияш ҳикояҳои кӯтоҳ мехонад.",
+        "Она читает короткие рассказы, чтобы улучшить английский."
+      ],
+      [
+        "Regular practice can help you improve your speaking skills.",
+        "Машқи мунтазам метавонад ба беҳтар кардани маҳорати гуфтори шумо ёрӣ диҳад.",
+        "Регулярная практика помогает улучшить навыки устной речи."
+      ]
+    ],
+    "39:feedback": [
+      [
+        "The teacher gave us useful feedback on our essays.",
+        "Муаллим дар бораи иншоҳои мо фикру мулоҳизаи муфид дод.",
+        "Учитель дал нам полезные замечания по сочинениям."
+      ],
+      [
+        "I use feedback to improve my next assignment.",
+        "Ман фикру мулоҳизаро барои беҳтар кардани супориши навбатӣ истифода мебарам.",
+        "Я использую обратную связь, чтобы улучшить следующее задание."
+      ]
+    ],
+    "40:volunteer": [
+      [
+        "Twenty volunteers helped clean the park.",
+        "Бист ихтиёрӣ дар тоза кардани боғ ёрӣ доданд.",
+        "Двадцать волонтёров помогли убрать парк."
+      ],
+      [
+        "I volunteer at the library on Saturdays.",
+        "Ман рӯзҳои шанбе дар китобхона ихтиёран ёрӣ мерасонам.",
+        "По субботам я работаю волонтёром в библиотеке."
+      ]
+    ],
+    "40:collect": [
+      [
+        "We collect books for the local library.",
+        "Мо барои китобхонаи маҳаллӣ китоб ҷамъ мекунем.",
+        "Мы собираем книги для местной библиотеки."
+      ],
+      [
+        "The volunteers collected warm clothes for families.",
+        "Ихтиёриён барои оилаҳо либосҳои гарм ҷамъ карданд.",
+        "Волонтёры собрали тёплую одежду для семей."
+      ]
+    ],
+    "41:judgement": [
+      [
+        "Use your own judgement when choosing a course.",
+        "Ҳангоми интихоби курс бо ақли худ қазоват кунед.",
+        "При выборе курса полагайтесь на собственное суждение."
+      ],
+      [
+        "She showed good judgement in a difficult situation.",
+        "Ӯ дар вазъияти душвор қарори оқилона қабул кард.",
+        "Она проявила рассудительность в сложной ситуации."
+      ]
+    ],
+    "41:alternative": [
+      [
+        "We considered an alternative to the expensive plan.",
+        "Мо роҳи дигареро ба ҷойи нақшаи гарон баррасӣ кардем.",
+        "Мы рассмотрели альтернативу дорогому плану."
+      ],
+      [
+        "Is there a cheaper alternative?",
+        "Оё роҳи дигари арзонтар ҳаст?",
+        "Есть ли более дешёвая альтернатива?"
+      ]
+    ],
+    "42:deposit": [
+      [
+        "We paid a deposit before moving into the flat.",
+        "Мо пеш аз ба манзил кӯчидан гаравпулӣ додем.",
+        "Мы внесли залог перед заселением в квартиру."
+      ],
+      [
+        "The landlord returned our deposit when we moved out.",
+        "Соҳиби хона ҳангоми кӯчидани мо гаравпулиро баргардонд.",
+        "Арендодатель вернул нам залог при выезде."
+      ]
+    ],
+    "42:afford": [
+      [
+        "They can't afford to rent a larger flat.",
+        "Онҳо имкони иҷора гирифтани манзили калонтарро надоранд.",
+        "Они не могут позволить себе арендовать квартиру побольше."
+      ],
+      [
+        "Can you afford the monthly rent?",
+        "Оё имкони пардохти иҷораи моҳонаро доред?",
+        "Вы можете позволить себе ежемесячную арендную плату?"
+      ]
+    ],
+    "43:custom": [
+      [
+        "It is a local custom to welcome guests with tea.",
+        "Бо чой пешвоз гирифтани меҳмонон расми маҳаллӣ аст.",
+        "Встречать гостей чаем — местный обычай."
+      ],
+      [
+        "The family explained the custom to their visitors.",
+        "Оила ин расму одатро ба меҳмононаш шарҳ дод.",
+        "Семья объяснила этот обычай своим гостям."
+      ]
+    ],
+    "43:preserve": [
+      [
+        "The museum helps preserve traditional crafts.",
+        "Осорхона ба ҳифзи ҳунарҳои анъанавӣ ёрӣ мерасонад.",
+        "Музей помогает сохранять традиционные ремёсла."
+      ],
+      [
+        "They record old songs to preserve their heritage.",
+        "Онҳо сурудҳои қадимиро барои ҳифзи мероси худ сабт мекунанд.",
+        "Они записывают старые песни, чтобы сохранить своё наследие."
+      ]
+    ],
+    "44:hypothesis": [
+      [
+        "The students tested their hypothesis in the lab.",
+        "Донишҷӯён фарзияи худро дар озмоишгоҳ санҷиданд.",
+        "Студенты проверили свою гипотезу в лаборатории."
+      ],
+      [
+        "The results did not support the hypothesis.",
+        "Натиҷаҳо фарзияро тасдиқ накарданд.",
+        "Результаты не подтвердили гипотезу."
+      ]
+    ],
+    "44:equipment": [
+      [
+        "The laboratory has modern equipment.",
+        "Озмоишгоҳ таҷҳизоти муосир дорад.",
+        "В лаборатории современное оборудование."
+      ],
+      [
+        "The scientists checked the equipment before the experiment.",
+        "Олимон пеш аз озмоиш таҷҳизотро санҷиданд.",
+        "Учёные проверили оборудование перед экспериментом."
+      ]
+    ],
+    "45:account": [
+      [
+        "She created a new email account.",
+        "Ӯ ҳисоби нави почтаи электронӣ кушод.",
+        "Она создала новый аккаунт электронной почты."
+      ],
+      [
+        "He checked the security settings of his account.",
+        "Ӯ танзимоти амнияти ҳисоби худро санҷид.",
+        "Он проверил настройки безопасности своего аккаунта."
+      ]
+    ],
+    "45:backup": [
+      [
+        "I keep a backup of important school files.",
+        "Ман нусхаи эҳтиётии файлҳои муҳими мактабиро нигоҳ медорам.",
+        "Я храню резервную копию важных школьных файлов."
+      ],
+      [
+        "She restored her photos from a backup.",
+        "Ӯ аксҳояшро аз нусхаи эҳтиётӣ барқарор кард.",
+        "Она восстановила фотографии из резервной копии."
+      ]
+    ],
+    "46:appointment": [
+      [
+        "I booked an appointment at the public service office.",
+        "Ман барои қабул дар идораи хизматрасонии ҷамъиятӣ вақт гирифтам.",
+        "Я записался на приём в центр государственных услуг."
+      ],
+      [
+        "Please bring your documents to the appointment.",
+        "Лутфан, ба вақти қабул ҳуҷҷатҳоятонро биёред.",
+        "Пожалуйста, принесите документы на приём."
+      ]
+    ],
+    "46:permit": [
+      [
+        "He applied for a residence permit.",
+        "Ӯ барои гирифтани иҷозати иқомат ариза дод.",
+        "Он подал заявление на вид на жительство."
+      ],
+      [
+        "The office issued a new permit.",
+        "Идора иҷозатномаи нав дод.",
+        "Учреждение выдало новое разрешение."
+      ]
+    ],
+    "47:manage": [
+      [
+        "They managed to solve the problem before lunch.",
+        "Онҳо тавонистанд мушкилро пеш аз хӯроки нисфирӯзӣ ҳал кунанд.",
+        "Они сумели решить проблему до обеда."
+      ],
+      [
+        "She can manage several tasks at once.",
+        "Ӯ аз уҳдаи чанд вазифа якбора мебарояд.",
+        "Она умеет справляться с несколькими задачами одновременно."
+      ]
+    ],
+    "47:workaround": [
+      [
+        "The team found a temporary workaround.",
+        "Даста роҳи муваққатии ҳалли мушкилро ёфт.",
+        "Команда нашла временное обходное решение."
+      ],
+      [
+        "The workaround helped us finish the task on time.",
+        "Роҳи муваққатии ҳал ба мо барои сари вақт анҷом додани вазифа ёрӣ дод.",
+        "Обходное решение помогло нам закончить задачу вовремя."
+      ]
+    ],
+    "48:plot": [
+      [
+        "The plot of the film was easy to follow.",
+        "Рафти воқеаҳои филмро фаҳмидан осон буд.",
+        "За сюжетом фильма было легко следить."
+      ],
+      [
+        "The novel has an unusual plot.",
+        "Роман рафти воқеаҳои ғайриоддӣ дорад.",
+        "У романа необычный сюжет."
+      ]
+    ],
+    "48:character": [
+      [
+        "My favorite character is the young detective.",
+        "Қаҳрамони дӯстдоштаи ман муфаттиши ҷавон аст.",
+        "Мой любимый персонаж — молодой детектив."
+      ],
+      [
+        "The main character changes during the story.",
+        "Қаҳрамони асосӣ дар рафти ҳикоя тағйир меёбад.",
+        "Главный персонаж меняется по ходу истории."
+      ]
+    ],
+    "49:habitat": [
+      [
+        "The forest is a natural habitat for many birds.",
+        "Ҷангал муҳити зисти табиии бисёр парандагон аст.",
+        "Лес — естественная среда обитания многих птиц."
+      ],
+      [
+        "The project protects the turtles' habitat.",
+        "Лоиҳа муҳити зисти сангпуштҳоро ҳифз мекунад.",
+        "Проект защищает среду обитания черепах."
+      ]
+    ],
+    "49:recycle": [
+      [
+        "Our school recycles paper and plastic.",
+        "Мактаби мо коғазу пластикро барои коркарди дубора месупорад.",
+        "Наша школа сдаёт бумагу и пластик на переработку."
+      ],
+      [
+        "We can recycle these bottles.",
+        "Мо метавонем ин шишаҳоро аз нав коркард кунем.",
+        "Эти бутылки можно переработать."
+      ]
+    ],
+    "50:clarify": [
+      [
+        "Could you clarify your last point?",
+        "Метавонед фикри охирини худро равшан кунед?",
+        "Не могли бы вы уточнить последнюю мысль?"
+      ],
+      [
+        "She clarified the instructions before the meeting.",
+        "Ӯ пеш аз ҷаласа дастурҳоро аниқ кард.",
+        "Она уточнила инструкции перед встречей."
+      ]
+    ],
+    "50:feedback": [
+      [
+        "I asked my colleagues for feedback on my presentation.",
+        "Ман аз ҳамкоронам дар бораи муаррифиям фикру мулоҳиза пурсидам.",
+        "Я попросил коллег дать отзыв о моей презентации."
+      ],
+      [
+        "The team discussed the customer's feedback.",
+        "Даста фикру мулоҳизаи муштариро муҳокима кард.",
+        "Команда обсудила отзыв клиента."
+      ]
+    ],
+    "51:determined": [
+      [
+        "She was determined to pass the final exam.",
+        "Ӯ азми қатъӣ дошт, ки имтиҳони ниҳоиро супорад.",
+        "Она была полна решимости сдать выпускной экзамен."
+      ],
+      [
+        "He remained determined despite several setbacks.",
+        "Бо вуҷуди чанд нокомӣ ӯ аз азми худ нагашт.",
+        "Несмотря на несколько неудач, он сохранил решимость."
+      ]
+    ],
+    "51:achievement": [
+      [
+        "Completing the course was a major achievement.",
+        "Анҷом додани курс дастоварди бузург буд.",
+        "Завершение курса стало большим достижением."
+      ],
+      [
+        "She is proud of her recent achievement.",
+        "Ӯ аз дастоварди охирини худ ифтихор мекунад.",
+        "Она гордится своим недавним достижением."
+      ]
+    ]
+  },
+  "grammar": [
+    [
+      "Present Perfect with for/since — an activity or state continuing until now. Affirmative: I have worked here for three years / since May. Negative: I haven't worked here for long. Question: How long have you worked here? For three years. Use for + duration and since + starting point, with have/has + past participle.",
+      "Present Perfect бо for/since — амал ё ҳолате, ки то ҳозир идома дорад. Хабарӣ: I have worked here for three years / since May. Инкорӣ: I haven't worked here for long. Саволӣ: How long have you worked here? For three years. For + давомнокӣ, since + нуқтаи оғоз. Have/has + шакли сеюми феъл.",
+      "Present Perfect с for/since — действие или состояние, продолжающееся до настоящего. Утверждение: I have worked here for three years / since May. Отрицание: I haven't worked here for long. Вопрос: How long have you worked here? For three years. For + период, since + момент начала. Have/has + третья форма глагола."
+    ],
+    [
+      "First Conditional — a real future possibility. If + present simple, will + base verb: If we miss the train, we will take a bus. Negative: If it doesn't rain, we'll walk. Question: What will you do if the flight is cancelled? Usually do not use will in the if-clause. If the condition comes first, use a comma.",
+      "First Conditional — ҷумлаи шартии навъи якум, эҳтимоли воқеӣ дар оянда. If + Present Simple, will + феъли асосӣ: If we miss the train, we will take a bus. Инкорӣ: If it doesn't rain, we'll walk. Саволӣ: What will you do if the flight is cancelled? Дар қисми if одатан will намеояд. Агар қисми шарт аввал ояд, вергул гузоред.",
+      "First Conditional — условное предложение первого типа, реальная возможность в будущем. If + Present Simple, will + глагол: If we miss the train, we will take a bus. Отрицание: If it doesn't rain, we'll walk. Вопрос: What will you do if the flight is cancelled? Обычно will не используется после if. Если условие стоит первым, нужна запятая."
+    ],
+    [
+      "Should / must / have to — advice, obligation and necessity. You should rest (advice). You must follow the rules (strong obligation). You shouldn't ignore the instructions. You mustn't enter (prohibition). You don't have to come (not necessary). Question: Should I go? Yes, you should.",
+      "Should / must / have to — маслиҳат, уҳдадорӣ ва зарурат. You should rest (маслиҳат). You must follow the rules (уҳдадорӣ). You shouldn't ignore the instructions. You mustn't enter (манъ аст). You don't have to come (зарур нест). Саволӣ: Should I go? Yes, you should.",
+      "Should / must / have to — совет, обязанность и необходимость. You should rest (совет). You must follow the rules (обязанность). You shouldn't ignore the instructions. You mustn't enter (запрет). You don't have to come (не обязательно). Вопрос: Should I go? Yes, you should."
+    ],
+    [
+      "Present and Past Simple Passive — focus on the action or its receiver. Present: The news is published daily. Past: The article was published yesterday. Negative: It wasn't published. Question: Was it published? Yes, it was. Be + past participle; add by + agent only when useful.",
+      "Present ва Past Simple Passive — мафъул ё амал дар маркази диққат аст (тарзи маҷҳул). Ҳозира: The news is published daily. Гузашта: The article was published yesterday. Инкорӣ: It wasn't published. Саволӣ: Was it published? Yes, it was. Be + шакли сеюми феъл; иҷрокунандаро бо by дар ҳолати зарурат зикр кунед.",
+      "Present и Past Simple Passive — страдательный залог, внимание на действии или его объекте. Настоящее: The news is published daily. Прошедшее: The article was published yesterday. Отрицание: It wasn't published. Вопрос: Was it published? Yes, it was. Be + третья форма глагола; исполнитель через by при необходимости."
+    ],
+    [
+      "Second Conditional — imagined or unlikely present/future situations. If + past simple, would + base verb: If I had more money, I would travel. Negative: If I didn't work, I wouldn't earn money. Question: What would you do if you had more time? If I were you is conventional advice.",
+      "Second Conditional — ҷумлаи шартии навъи дуюм, вазъияти хаёлӣ ё камэҳтимол дар ҳозира ё оянда. If + Past Simple, would + феъли асосӣ: If I had more money, I would travel. Инкорӣ: If I didn't work, I wouldn't earn money. Саволӣ: What would you do if you had more time? If I were you барои маслиҳат истифода мешавад.",
+      "Second Conditional — условное предложение второго типа, воображаемая или маловероятная ситуация. If + Past Simple, would + глагол: If I had more money, I would travel. Отрицание: If I didn't work, I wouldn't earn money. Вопрос: What would you do if you had more time? If I were you — обычная форма совета."
+    ],
+    [
+      "Present Perfect with state verbs — ongoing relationships. We have known each other for ten years. She has known him since school. Negative: I haven't known her for long. Question: How long have you known him? State verbs like know normally use the simple form, not have been knowing.",
+      "Present Perfect бо феълҳои ҳолат — муносибатҳои давомдор. We have known each other for ten years. She has known him since school. Инкорӣ: I haven't known her for long. Саволӣ: How long have you known him? Феълҳои ҳолат, ба мисли know, одатан дар шакли сода меоянд, на have been knowing.",
+      "Present Perfect с глаголами состояния — продолжающиеся отношения. We have known each other for ten years. She has known him since school. Отрицание: I haven't known her for long. Вопрос: How long have you known him? Глаголы состояния вроде know обычно употребляются в простой форме, а не have been knowing."
+    ],
+    [
+      "Indirect Questions — polite questions with statement word order. Direct: Where is the shop? Indirect: Could you tell me where the shop is? Direct: Does it work? Indirect: Could you tell me if it works? Use if/whether for yes/no questions. Do not invert subject and verb in the embedded part.",
+      "Indirect Questions — саволҳои ғайримустақими боадабона. Мустақим: Where is the shop? Ғайримустақим: Could you tell me where the shop is? Direct: Does it work? Indirect: Could you tell me if it works? Барои саволи ҳа/не if/whether истифода баред. Дар қисми дохилии савол тартиби хабарӣ нигоҳ дошта мешавад.",
+      "Indirect Questions — косвенные вежливые вопросы. Прямой: Where is the shop? Косвенный: Could you tell me where the shop is? Direct: Does it work? Indirect: Could you tell me if it works? Для вопросов да/нет используйте if/whether. Внутри косвенного вопроса прямой порядок слов."
+    ],
+    [
+      "Gerund and Infinitive — verb patterns. Enjoy/avoid/suggest + verb-ing: I enjoy learning. Need/want/decide + to + verb: I need to practise. Negative: I don't enjoy memorising lists. Question: Do you want to study? Yes, I do. Learn the pattern with each verb.",
+      "Gerund and Infinitive — масдар ва шакли -ing. Enjoy/avoid/suggest + феъл бо -ing: I enjoy learning. Need/want/decide + to + феъли асосӣ: I need to practise. Инкорӣ: I don't enjoy memorising lists. Саволӣ: Do you want to study? Yes, I do. Сохти ҳар феълро якҷоя бо он омӯзед.",
+      "Gerund and Infinitive — герундий и инфинитив. Enjoy/avoid/suggest + глагол с -ing: I enjoy learning. Need/want/decide + to + глагол: I need to practise. Отрицание: I don't enjoy memorising lists. Вопрос: Do you want to study? Yes, I do. Запоминайте модель вместе с глаголом."
+    ],
+    [
+      "Past Simple Passive — past action received by a person or thing. Active: Volunteers cleaned the park. Passive: The park was cleaned by volunteers. Plural: The books were donated. Negative: They weren't sold. Question: Were they donated? Yes, they were. Was/were + past participle.",
+      "Past Simple Passive — тарзи маҷҳули замони гузаштаи сода. Маълум: Volunteers cleaned the park. Маҷҳул: The park was cleaned by volunteers. Ҷамъ: The books were donated. Инкорӣ: They weren't sold. Саволӣ: Were they donated? Yes, they were. Was/were + шакли сеюми феъл.",
+      "Past Simple Passive — страдательный залог простого прошедшего. Действительный: Volunteers cleaned the park. Страдательный: The park was cleaned by volunteers. Множественное: The books were donated. Отрицание: They weren't sold. Вопрос: Were they donated? Yes, they were. Was/were + третья форма."
+    ],
+    [
+      "If I were you — advice using the second conditional. If I were you, I would compare the options. Negative advice: If I were you, I wouldn't rush. Question: What would you do if you were me? Use would + base verb; could suggests a possible choice.",
+      "If I were you — маслиҳат бо ҷумлаи шартии навъи дуюм. If I were you, I would compare the options. Инкорӣ: If I were you, I wouldn't rush. Саволӣ: What would you do if you were me? Would + феъли асосӣ; could имкони интихобро пешниҳод мекунад.",
+      "If I were you — совет с условным предложением второго типа. If I were you, I would compare the options. Отрицательный совет: If I were you, I wouldn't rush. Вопрос: What would you do if you were me? Would + глагол; could предлагает возможный вариант."
+    ],
+    [
+      "Too and enough — excess or sufficiency. Too + adjective + to-infinitive: The flat is too expensive to rent. Adjective + enough + to-infinitive: It is large enough to share. Enough + noun: We have enough space. Negative: It isn't warm enough. Question: Is it big enough? Yes, it is.",
+      "Too ва enough — аз ҳад зиёд ё кофӣ. Too + сифат + to + феъл: The flat is too expensive to rent. Сифат + enough + to + феъл: It is large enough to share. Enough + исм: We have enough space. Инкорӣ: It isn't warm enough. Саволӣ: Is it big enough? Yes, it is.",
+      "Too и enough — избыточность или достаточность. Too + прилагательное + to-инфинитив: The flat is too expensive to rent. Прилагательное + enough + to-инфинитив: It is large enough to share. Enough + существительное: We have enough space. Отрицание: It isn't warm enough. Вопрос: Is it big enough? Yes, it is."
+    ],
+    [
+      "Used to — a past habit or state that is no longer true. Affirmative: We used to celebrate at home. Negative: We didn't use to travel. Question: Did you use to wear traditional clothes? Yes, I did. No, I didn't. Do not confuse used to + verb with be used to + noun/-ing (be accustomed to).",
+      "Used to — одат ё ҳолати гузашта, ки дигар идома надорад. Хабарӣ: We used to celebrate at home. Инкорӣ: We didn't use to travel. Саволӣ: Did you use to wear traditional clothes? Yes, I did. No, I didn't. Used to + феълро бо be used to + исм ё -ing (одат доштан ба чизе) омехта накунед.",
+      "Used to — привычка или состояние в прошлом, которых больше нет. Утверждение: We used to celebrate at home. Отрицание: We didn't use to travel. Вопрос: Did you use to wear traditional clothes? Yes, I did. No, I didn't. Не путайте used to + глагол с be used to + существительное/-ing (быть привыкшим)."
+    ],
+    [
+      "Defining Relative Clauses — identify a person or thing. The scientist who led the experiment explained the results. The device which measures temperature is new. That can replace who/which in these clauses. Object relative pronouns may be omitted: the book (that) I read. No commas for defining clauses.",
+      "Defining Relative Clauses — ҷумлаи пайрави муайянкунанда. The scientist who led the experiment explained the results. The device which measures temperature is new. Who барои шахс, which барои чиз, that барои ҳар ду. Агар ҷонишин пуркунанда бошад, онро партофтан мумкин аст: the book (that) I read. Дар ин навъи ҷумла вергул намегузорем.",
+      "Defining Relative Clauses — определительные придаточные, уточняющие лицо или предмет. The scientist who led the experiment explained the results. The device which measures temperature is new. Who для людей, which для вещей, that для обоих. Относительное местоимение-дополнение можно опустить: the book (that) I read. Запятые не нужны."
+    ],
+    [
+      "Mustn't vs don't have to — prohibition vs absence of necessity. You mustn't share your password (prohibited). You don't have to reply (not required). Affirmative: You must keep it private. Question: Must I change this setting? Yes, you must. No, you don't have to.",
+      "Mustn't ва don't have to — манъ ва набудани зарурат. You mustn't share your password (манъ). You don't have to reply (зарур нест). Хабарӣ: You must keep it private. Саволӣ: Must I change this setting? Yes, you must. No, you don't have to.",
+      "Mustn't и don't have to — запрет и отсутствие необходимости. You mustn't share your password (запрещено). You don't have to reply (не обязательно). Утверждение: You must keep it private. Вопрос: Must I change this setting? Yes, you must. No, you don't have to."
+    ],
+    [
+      "Past Perfect — an earlier past action before another past event. Affirmative: I had filled in the form before I arrived. Negative: I hadn't signed it. Question: Had you signed it before you left? Yes, I had. No, I hadn't. Had + past participle for all subjects.",
+      "Past Perfect — замони гузаштаи анҷомёфта, амал пеш аз амали дигари гузашта. Хабарӣ: I had filled in the form before I arrived. Инкорӣ: I hadn't signed it. Саволӣ: Had you signed it before you left? Yes, I had. No, I hadn't. Had + шакли сеюми феъл барои ҳамаи шахсҳо.",
+      "Past Perfect — предпрошедшее время, действие до другого события в прошлом. Утверждение: I had filled in the form before I arrived. Отрицание: I hadn't signed it. Вопрос: Had you signed it before you left? Yes, I had. No, I hadn't. Had + третья форма глагола для всех лиц."
+    ],
+    [
+      "Second Conditional with could — hypothetical ability or possibility. If we had more time, we could try another solution. Would describes a likely result; could describes a possibility. Negative: If we didn't have the tools, we couldn't fix it. Question: What could we do if the plan failed?",
+      "Second Conditional бо could — қобилият ё имкони тахайюлӣ. If we had more time, we could try another solution. Would натиҷаи эҳтимолиро, could имконро ифода мекунад. Инкорӣ: If we didn't have the tools, we couldn't fix it. Саволӣ: What could we do if the plan failed?",
+      "Second Conditional с could — воображаемая возможность или способность. If we had more time, we could try another solution. Would описывает вероятный результат, could — возможность. Отрицание: If we didn't have the tools, we couldn't fix it. Вопрос: What could we do if the plan failed?"
+    ],
+    [
+      "Reported Speech — report what someone said. Direct: She said, “The film is excellent.” Reported: She said (that) the film was excellent. Present often becomes past after said; pronouns and time words may change. Tell takes a person: She told me the film was excellent. Backshift is not always required if the statement is still true.",
+      "Reported Speech — нутқи ғайримустақим. Мустақим: She said, “The film is excellent.” Ғайримустақим: She said (that) the film was excellent. Пас аз said замони ҳозира аксаран ба гузашта мегузарад; ҷонишинҳо ва калимаҳои вақт метавонанд тағйир ёбанд. Tell шахсро талаб мекунад: She told me the film was excellent. Агар гуфта ҳанӯз дуруст бошад, тағйири замон ҳамеша ҳатмӣ нест.",
+      "Reported Speech — косвенная речь. Прямая: She said, “The film is excellent.” Косвенная: She said (that) the film was excellent. После said настоящее часто переходит в прошедшее; местоимения и слова времени могут измениться. Tell требует указания лица: She told me the film was excellent. Сдвиг времени не обязателен, если утверждение всё ещё верно."
+    ],
+    [
+      "Modal Passive — focus on what should, must or can be done. Modal + be + past participle: More trees should be planted. Negative: Waste mustn't be dumped here. Question: Can this material be recycled? Yes, it can. No, it can't. The modal does not take -s.",
+      "Modal Passive — тарзи маҷҳул бо феъли модалӣ. Modal + be + шакли сеюми феъл: More trees should be planted. Инкорӣ: Waste mustn't be dumped here. Саволӣ: Can this material be recycled? Yes, it can. No, it can't. Ба феъли модалӣ -s илова намешавад.",
+      "Modal Passive — страдательный залог с модальным глаголом. Modal + be + третья форма: More trees should be planted. Отрицание: Waste mustn't be dumped here. Вопрос: Can this material be recycled? Yes, it can. No, it can't. Модальный глагол не принимает -s."
+    ],
+    [
+      "Embedded Questions — statement word order inside a question or statement. Direct: What do you mean? Embedded: Could you explain what you mean? Direct: Where did he go? Embedded: I don't know where he went. Use if/whether for yes/no questions: Do you know if he is coming?",
+      "Embedded Questions — саволи дохилӣ бо тартиби хабарӣ. Мустақим: What do you mean? Дохилӣ: Could you explain what you mean? Мустақим: Where did he go? Дохилӣ: I don't know where he went. Барои саволҳои ҳа/не if/whether: Do you know if he is coming?",
+      "Embedded Questions — встроенные вопросы с прямым порядком слов. Прямой: What do you mean? Встроенный: Could you explain what you mean? Прямой: Where did he go? Встроенный: I don't know where he went. Для вопросов да/нет if/whether: Do you know if he is coming?"
+    ],
+    [
+      "Present Perfect Continuous — activity continuing until now or recently stopped. Affirmative: I have been practising English for six months. Negative: She hasn't been studying lately. Question: How long have you been practising? Since June. Have/has + been + verb-ing. Compare: I have completed three lessons (result) vs I have been studying (activity).",
+      "Present Perfect Continuous — амали давомдор аз гузашта то ҳозир ё ба наздикӣ қатъшуда. Хабарӣ: I have been practising English for six months. Инкорӣ: She hasn't been studying lately. Саволӣ: How long have you been practising? Since June. Have/has + been + феъл бо -ing. Муқоиса: I have completed three lessons (натиҷа); I have been studying (раванди амал).",
+      "Present Perfect Continuous — продолжающееся до настоящего или недавно завершившееся действие. Утверждение: I have been practising English for six months. Отрицание: She hasn't been studying lately. Вопрос: How long have you been practising? Since June. Have/has + been + -ing. Сравните I have completed three lessons (результат) и I have been studying (процесс)."
+    ]
+  ],
+  "quiz": [
+    [
+      "I have worked here ___ May.",
+      "since",
+      "for",
+      "during"
+    ],
+    [
+      "She has known her colleague ___ five years.",
+      "for",
+      "since",
+      "from"
+    ],
+    [
+      "If we miss the flight, we ___ another ticket.",
+      "will book",
+      "booked",
+      "would booked"
+    ],
+    [
+      "What will you do if the train ___ late?",
+      "is",
+      "will be",
+      "was"
+    ],
+    [
+      "You ___ take regular breaks when studying.",
+      "should",
+      "should to",
+      "are should"
+    ],
+    [
+      "You ___ enter this room without permission.",
+      "mustn't",
+      "don't have to",
+      "needn't"
+    ],
+    [
+      "The article ___ yesterday.",
+      "was published",
+      "published",
+      "was publish"
+    ],
+    [
+      "These reports ___ every Monday.",
+      "are prepared",
+      "is prepared",
+      "preparing"
+    ],
+    [
+      "If I had more free time, I ___ another language.",
+      "would learn",
+      "will learn",
+      "would learned"
+    ],
+    [
+      "What would you do if you ___ a year off?",
+      "had",
+      "have",
+      "will have"
+    ],
+    [
+      "We have ___ each other since school.",
+      "known",
+      "know",
+      "knowing"
+    ],
+    [
+      "How long ___ you known Mina?",
+      "have",
+      "did",
+      "are"
+    ],
+    [
+      "Could you tell me where the shop ___?",
+      "is",
+      "is it",
+      "are"
+    ],
+    [
+      "Do you know if the store ___ refunds?",
+      "offers",
+      "does offer",
+      "does it offer"
+    ],
+    [
+      "I enjoy ___ new words.",
+      "learning",
+      "to learn",
+      "learn"
+    ],
+    [
+      "We decided ___ a study group.",
+      "to join",
+      "joining",
+      "join"
+    ],
+    [
+      "The books ___ to the library yesterday.",
+      "were donated",
+      "was donated",
+      "donated"
+    ],
+    [
+      "The park ___ by volunteers last week.",
+      "was cleaned",
+      "was clean",
+      "cleaning"
+    ],
+    [
+      "If I were you, I ___ both offers.",
+      "would consider",
+      "will considered",
+      "consider"
+    ],
+    [
+      "If she were here, she ___ help us.",
+      "could",
+      "can",
+      "will"
+    ],
+    [
+      "The apartment is too expensive ___ rent.",
+      "to",
+      "for",
+      "so"
+    ],
+    [
+      "The room is large ___ for two people.",
+      "enough",
+      "too",
+      "very much"
+    ],
+    [
+      "We ___ visit our grandparents every Sunday when we were children.",
+      "used to",
+      "use to",
+      "are used to"
+    ],
+    [
+      "Did you ___ wear traditional clothes?",
+      "use to",
+      "used to",
+      "are used to"
+    ],
+    [
+      "The scientist ___ discovered it won an award.",
+      "who",
+      "which",
+      "where"
+    ],
+    [
+      "This is the microscope ___ we used in the experiment.",
+      "that",
+      "who",
+      "where"
+    ],
+    [
+      "You ___ share your password with strangers.",
+      "mustn't",
+      "don't have to",
+      "needn't"
+    ],
+    [
+      "You ___ print the document; an electronic copy is fine.",
+      "don't have to",
+      "mustn't",
+      "shouldn't ever"
+    ],
+    [
+      "By the time I arrived, she ___ the form.",
+      "had completed",
+      "has complete",
+      "completing"
+    ],
+    [
+      "Had you ___ your documents before you left?",
+      "checked",
+      "check",
+      "checking"
+    ],
+    [
+      "If we had a map, we ___ find a better route.",
+      "could",
+      "can",
+      "will"
+    ],
+    [
+      "If I ___ the answer, I would tell you.",
+      "knew",
+      "know",
+      "will know"
+    ],
+    [
+      "She said that the film ___ excellent.",
+      "was",
+      "were",
+      "be"
+    ],
+    [
+      "He ___ me that the concert was cancelled.",
+      "told",
+      "said",
+      "spoke"
+    ],
+    [
+      "More trees should ___ in the city.",
+      "be planted",
+      "plant",
+      "planted"
+    ],
+    [
+      "Can this bottle ___?",
+      "be recycled",
+      "recycle",
+      "recycled"
+    ],
+    [
+      "Could you explain what you ___?",
+      "mean",
+      "do you mean",
+      "are mean"
+    ],
+    [
+      "I don't know where he ___ yesterday.",
+      "went",
+      "did he go",
+      "goes"
+    ],
+    [
+      "I have been ___ English for six months.",
+      "practising",
+      "practise",
+      "practised"
+    ],
+    [
+      "How long ___ she been working here?",
+      "has",
+      "have",
+      "is"
+    ]
+  ]
+}
