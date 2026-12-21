@@ -1,0 +1,2702 @@
+{
+  "32": {
+    "passage": "Sara has worked at a hotel for three years. She enjoys helping guests, but she wants more responsibility. Last week she applied for a new position as a team leader. Her interview is on Friday. To prepare, she asked her manager for advice and wrote down examples of problems she had solved. One guest had lost a bag, and Sara helped him find it. She has also trained two new employees. The new position would involve organizing shifts and supporting other receptionists. Sara knows that a higher salary is not the only benefit. She would learn skills that could help her in the future. Even if she does not get the job, she intends to ask for feedback and try again.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "Where has Sara worked for three years?",
+        "answer": "At a hotel",
+        "options": [
+          "At a hotel",
+          "At a school",
+          "At a bank"
+        ],
+        "why": "The opening sentence names her workplace."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What position has she applied for?",
+        "answer": "Team leader",
+        "options": [
+          "Team leader",
+          "Hotel guest",
+          "Travel agent"
+        ],
+        "why": "She wants to lead a team."
+      },
+      {
+        "kind": "detail",
+        "prompt": "When is her interview?",
+        "answer": "Friday",
+        "options": [
+          "Friday",
+          "Monday",
+          "Thursday"
+        ],
+        "why": "Her interview is scheduled for Friday."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How did she prepare?",
+        "answer": "She listed problems she had solved.",
+        "options": [
+          "She listed problems she had solved.",
+          "She booked a holiday.",
+          "She copied another application."
+        ],
+        "why": "She wrote examples and asked for advice."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What happened to a guest's bag?",
+        "answer": "He lost it.",
+        "options": [
+          "He lost it.",
+          "He sold it.",
+          "He gave it away."
+        ],
+        "why": "Sara helped him find his lost bag."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What would her new duties include?",
+        "answer": "Organizing shifts",
+        "options": [
+          "Organizing shifts",
+          "Buying hotel rooms",
+          "Driving guests overseas"
+        ],
+        "why": "The role involves shifts and supporting receptionists."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why does she value the role beyond the salary?",
+        "answer": "She can develop useful skills.",
+        "options": [
+          "She can develop useful skills.",
+          "She will never work again.",
+          "She can avoid all guests."
+        ],
+        "why": "She sees the role as a learning opportunity."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What does her final plan suggest?",
+        "answer": "She is willing to learn from rejection.",
+        "options": [
+          "She is willing to learn from rejection.",
+          "She dislikes receiving advice.",
+          "She intends to leave immediately."
+        ],
+        "why": "She plans to request feedback and try again."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Sara has trained two new employees.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "The passage says that she has trained two."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Sara has already received the new position.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "She has applied and still has an interview."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"position\" mean here?",
+        "answer": "Job",
+        "options": [
+          "Job",
+          "Building",
+          "Direction"
+        ],
+        "why": "It refers to the team leader role."
+      },
+      {
+        "kind": "word",
+        "prompt": "What is \"feedback\"?",
+        "answer": "Comments that help someone improve",
+        "options": [
+          "Comments that help someone improve",
+          "A payment for a room",
+          "A list of holidays"
+        ],
+        "why": "She would ask for comments about her application."
+      }
+    ]
+  },
+  "33": {
+    "passage": "Omar arrived at the airport early, but his flight was canceled because of a storm. The airline offered him a seat on the next morning's flight. He decided to stay in a nearby hotel. Before leaving the airport, he checked whether his luggage would remain there overnight. He also asked for written confirmation of the new flight. Omar called his cousin, who had planned to collect him at his destination. They arranged to meet a day later. The hotel was more expensive than Omar had expected, but it included breakfast and a shuttle service. He set two alarms because the new flight left at seven. Although the delay was frustrating, Omar felt calmer once he had made a clear plan.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "Why was the flight canceled?",
+        "answer": "A storm",
+        "options": [
+          "A storm",
+          "A strike",
+          "A broken bus"
+        ],
+        "why": "A storm prevented the flight."
+      },
+      {
+        "kind": "detail",
+        "prompt": "When was the replacement flight?",
+        "answer": "The next morning",
+        "options": [
+          "The next morning",
+          "Two weeks later",
+          "That evening"
+        ],
+        "why": "The airline offered a seat the following morning."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Where did Omar stay?",
+        "answer": "A nearby hotel",
+        "options": [
+          "A nearby hotel",
+          "At his cousin's house",
+          "On the airplane"
+        ],
+        "why": "He chose a hotel near the airport."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What document did he request?",
+        "answer": "Written confirmation of the new flight",
+        "options": [
+          "Written confirmation of the new flight",
+          "A new passport",
+          "A restaurant menu"
+        ],
+        "why": "He asked for confirmation in writing."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why did he call his cousin?",
+        "answer": "To rearrange his pickup",
+        "options": [
+          "To rearrange his pickup",
+          "To ask about the weather",
+          "To sell his luggage"
+        ],
+        "why": "His cousin was going to collect him."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did the hotel include?",
+        "answer": "Breakfast and a shuttle",
+        "options": [
+          "Breakfast and a shuttle",
+          "A free flight and a passport",
+          "A rental car and dinner"
+        ],
+        "why": "Those two services were included."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why did he set two alarms?",
+        "answer": "To avoid missing an early flight",
+        "options": [
+          "To avoid missing an early flight",
+          "To contact the airline twice",
+          "To wake up his cousin"
+        ],
+        "why": "The replacement flight left at seven."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What helped Omar feel calmer?",
+        "answer": "Making a clear plan",
+        "options": [
+          "Making a clear plan",
+          "Ignoring the delay",
+          "Canceling the entire trip"
+        ],
+        "why": "The final sentence connects his relief to planning."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Omar arrived at the airport early.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "He arrived early before learning about the cancellation."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The hotel was cheaper than he expected.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "It was more expensive than expected."
+      },
+      {
+        "kind": "word",
+        "prompt": "What is a \"shuttle\" in this passage?",
+        "answer": "Transport over a short regular route",
+        "options": [
+          "Transport over a short regular route",
+          "A type of luggage",
+          "A boarding pass"
+        ],
+        "why": "It is a hotel transport service."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"frustrating\" mean?",
+        "answer": "Annoying because something goes wrong",
+        "options": [
+          "Annoying because something goes wrong",
+          "Easy to complete",
+          "Surprisingly funny"
+        ],
+        "why": "The flight delay caused annoyance."
+      }
+    ]
+  },
+  "34": {
+    "passage": "Lena used to stay awake until midnight. She felt tired at work, so she changed her routine. Now she walks after dinner and goes to bed earlier. She feels more energetic. At first, she found it difficult to finish her evening tasks without checking her phone. She began putting it away before bedtime and preparing her lunch for the following day. Her colleague invited her to walk during their lunch break as well. They chose a short route around the office building. On busy days, Lena still misses the walk, but she does not consider this a failure. Instead, she returns to her usual routine the next day. She has learned that small changes can be easier to maintain than sudden changes.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "Why did Lena change her routine?",
+        "answer": "She felt tired at work.",
+        "options": [
+          "She felt tired at work.",
+          "She wanted to sell her phone.",
+          "She moved to another city."
+        ],
+        "why": "Tiredness motivated her."
+      },
+      {
+        "kind": "detail",
+        "prompt": "When does she walk after work?",
+        "answer": "After dinner",
+        "options": [
+          "After dinner",
+          "Before breakfast",
+          "At midnight"
+        ],
+        "why": "She walks after dinner."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What does she put away before bedtime?",
+        "answer": "Her phone",
+        "options": [
+          "Her phone",
+          "Her lunch",
+          "Her shoes"
+        ],
+        "why": "She reduces distractions by putting her phone away."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What does Lena prepare in advance?",
+        "answer": "Lunch for the next day",
+        "options": [
+          "Lunch for the next day",
+          "A new office",
+          "A weekly report"
+        ],
+        "why": "She prepares lunch before bedtime."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Who invited her to walk at lunchtime?",
+        "answer": "A colleague",
+        "options": [
+          "A colleague",
+          "Her doctor",
+          "A stranger"
+        ],
+        "why": "Her colleague suggested the walk."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Where is their lunchtime route?",
+        "answer": "Around the office building",
+        "options": [
+          "Around the office building",
+          "Across the whole city",
+          "Inside a shopping center"
+        ],
+        "why": "They walk around the building."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How does Lena respond when she misses a walk?",
+        "answer": "She returns to her routine the next day.",
+        "options": [
+          "She returns to her routine the next day.",
+          "She abandons the routine.",
+          "She stops going to work."
+        ],
+        "why": "She treats a missed day as temporary."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What is the main lesson of the passage?",
+        "answer": "Small manageable changes can last.",
+        "options": [
+          "Small manageable changes can last.",
+          "Every day must be perfect.",
+          "All changes must happen at once."
+        ],
+        "why": "She finds small changes easier to keep up."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Lena feels more energetic now.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "Her new routine is followed by greater energy."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Lena never misses a lunchtime walk.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "She sometimes misses it on busy days."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"routine\" mean?",
+        "answer": "A regular pattern of activities",
+        "options": [
+          "A regular pattern of activities",
+          "A single surprising event",
+          "A type of building"
+        ],
+        "why": "It describes her daily habits."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"maintain\" mean here?",
+        "answer": "Continue over time",
+        "options": [
+          "Continue over time",
+          "Destroy completely",
+          "Begin by accident"
+        ],
+        "why": "It means keeping changes as habits."
+      }
+    ]
+  },
+  "35": {
+    "passage": "A story appeared online about a new school. Amir checked the local newspaper and the school's website before sharing it. He discovered that the story was two years old. The photo was genuine, but it had been posted when the school first opened. Someone had added a new headline without mentioning the original date. Amir was surprised because several friends had already shared the story. He sent them a link to the original article and explained what he had found. One friend thanked him and removed the latest post. Another argued that the date did not matter. Amir disagreed because readers might believe a second school had opened. He now checks the date, author, and original source whenever a surprising story appears in his feed.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "What was the online story about?",
+        "answer": "A new school",
+        "options": [
+          "A new school",
+          "A sports competition",
+          "A hospital"
+        ],
+        "why": "It described a school opening."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Which sources did Amir check?",
+        "answer": "The newspaper and school website",
+        "options": [
+          "The newspaper and school website",
+          "A travel agency and a map",
+          "A shop and a radio station"
+        ],
+        "why": "He checked those two sources before sharing."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How old was the original story?",
+        "answer": "Two years",
+        "options": [
+          "Two years",
+          "Two days",
+          "Ten years"
+        ],
+        "why": "He discovered it was two years old."
+      },
+      {
+        "kind": "detail",
+        "prompt": "When was the photo originally posted?",
+        "answer": "When the school first opened",
+        "options": [
+          "When the school first opened",
+          "When the school closed",
+          "When Amir graduated"
+        ],
+        "why": "It came from the original opening."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What had someone changed?",
+        "answer": "The headline",
+        "options": [
+          "The headline",
+          "The entire photograph",
+          "The school building"
+        ],
+        "why": "A new headline omitted the original date."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did one friend do after Amir's message?",
+        "answer": "Removed the latest post",
+        "options": [
+          "Removed the latest post",
+          "Opened another school",
+          "Blocked the newspaper"
+        ],
+        "why": "The friend thanked him and removed the post."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why did Amir think the date mattered?",
+        "answer": "Readers might think another school had opened.",
+        "options": [
+          "Readers might think another school had opened.",
+          "Readers might forget his name.",
+          "Readers might dislike the photograph."
+        ],
+        "why": "An old story could create a false impression."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What is the main message?",
+        "answer": "Check the context before sharing news.",
+        "options": [
+          "Check the context before sharing news.",
+          "Share every surprising headline.",
+          "Trust any story with a photo."
+        ],
+        "why": "Amir checks sources and dates even when a photo is real."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The photograph was genuine.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "The passage explicitly says it was genuine."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "All of Amir's friends agreed with him.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "One friend argued that the date did not matter."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"genuine\" mean?",
+        "answer": "Real",
+        "options": [
+          "Real",
+          "Expensive",
+          "Recent"
+        ],
+        "why": "The photo was real even though the headline was misleading."
+      },
+      {
+        "kind": "word",
+        "prompt": "What is an \"original source\"?",
+        "answer": "The place where information first appeared",
+        "options": [
+          "The place where information first appeared",
+          "The last person who shared it",
+          "A comment under a photo"
+        ],
+        "why": "Amir looks for where the story first appeared."
+      }
+    ]
+  },
+  "36": {
+    "passage": "Nadia wants to become an engineer. She studies every evening and attends a weekend course. Although the work is difficult, she believes her efforts will help her achieve her goal. Her interest began when her uncle showed her how a small water pump worked. She started drawing simple machines and asking questions about their design. At school, her teacher encouraged her to enter a competition. Nadia and a classmate built a model bridge from paper and glue. Their bridge did not win, but it supported more weight than their first attempt. Nadia realized that testing and improving an idea can be as important as inventing it. Next year she hopes to apply to university. Until then, she plans to improve her math skills.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "What does Nadia want to become?",
+        "answer": "An engineer",
+        "options": [
+          "An engineer",
+          "A doctor",
+          "A journalist"
+        ],
+        "why": "Her ambition is engineering."
+      },
+      {
+        "kind": "detail",
+        "prompt": "When does she attend an extra course?",
+        "answer": "On weekends",
+        "options": [
+          "On weekends",
+          "Every morning",
+          "Once a year"
+        ],
+        "why": "She attends a weekend course."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What started her interest?",
+        "answer": "Seeing how a water pump worked",
+        "options": [
+          "Seeing how a water pump worked",
+          "Reading a fashion magazine",
+          "Winning a race"
+        ],
+        "why": "Her uncle demonstrated a pump."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Who encouraged her to enter a competition?",
+        "answer": "Her teacher",
+        "options": [
+          "Her teacher",
+          "Her neighbor",
+          "Her doctor"
+        ],
+        "why": "A teacher encouraged her."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did she build with a classmate?",
+        "answer": "A model bridge",
+        "options": [
+          "A model bridge",
+          "A water pump",
+          "A school desk"
+        ],
+        "why": "They built a bridge from paper and glue."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How was the final bridge better?",
+        "answer": "It supported more weight.",
+        "options": [
+          "It supported more weight.",
+          "It was made of metal.",
+          "It was much cheaper."
+        ],
+        "why": "It supported more weight than their first attempt."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did she learn from the project?",
+        "answer": "Testing and improvement matter.",
+        "options": [
+          "Testing and improvement matter.",
+          "Only winning matters.",
+          "All designs succeed immediately."
+        ],
+        "why": "She valued the process despite losing."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What is her immediate study priority?",
+        "answer": "Improving her math skills",
+        "options": [
+          "Improving her math skills",
+          "Learning to drive",
+          "Learning to cook"
+        ],
+        "why": "She plans to improve math before applying."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Nadia hopes to apply to university next year.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "Her future plan includes a university application."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Her bridge won the competition.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "The passage says it did not win."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"attempt\" mean?",
+        "answer": "An effort to do something",
+        "options": [
+          "An effort to do something",
+          "A finished prize",
+          "A school subject"
+        ],
+        "why": "It refers to an earlier effort to build the bridge."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"achieve\" mean?",
+        "answer": "Succeed in reaching",
+        "options": [
+          "Succeed in reaching",
+          "Forget about",
+          "Prevent someone from reaching"
+        ],
+        "why": "She hopes to reach her goal."
+      }
+    ]
+  },
+  "37": {
+    "passage": "Sara and Mina disagreed about their holiday plans. Mina wanted to visit a busy city, while Sara preferred a quiet village. Their conversation became tense when Mina interrupted Sara several times. Mina listened carefully and apologized for interrupting. They agreed to choose a destination together. Sara explained that she needed a peaceful break after a difficult month at work. Mina admitted that she was worried about getting bored in a remote area. They looked for a small town near both a lake and a city. It offered relaxing walks and a short train journey to museums. They agreed to spend two days sightseeing and two days resting. Both felt satisfied because they had expressed their needs without treating the other person's opinion as wrong.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "What caused their disagreement?",
+        "answer": "Holiday plans",
+        "options": [
+          "Holiday plans",
+          "School grades",
+          "House repairs"
+        ],
+        "why": "They preferred different holiday destinations."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What kind of place did Mina want to visit?",
+        "answer": "A busy city",
+        "options": [
+          "A busy city",
+          "A quiet village",
+          "A remote farm"
+        ],
+        "why": "Mina originally wanted a city."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did Mina apologize for?",
+        "answer": "Interrupting",
+        "options": [
+          "Interrupting",
+          "Arriving late",
+          "Losing money"
+        ],
+        "why": "She interrupted Sara several times."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why did Sara want a quiet place?",
+        "answer": "She had a difficult month at work.",
+        "options": [
+          "She had a difficult month at work.",
+          "She disliked all trains.",
+          "She wanted to buy a farm."
+        ],
+        "why": "She needed a peaceful break."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What worried Mina about a remote area?",
+        "answer": "Getting bored",
+        "options": [
+          "Getting bored",
+          "Missing her passport",
+          "Paying for museums"
+        ],
+        "why": "She worried there would be too little to do."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What place did they finally choose?",
+        "answer": "A town near a lake and city",
+        "options": [
+          "A town near a lake and city",
+          "A desert far from transport",
+          "A crowded city center"
+        ],
+        "why": "The town combined quiet surroundings with city access."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How did they divide the holiday?",
+        "answer": "Two days sightseeing and two resting",
+        "options": [
+          "Two days sightseeing and two resting",
+          "One day sightseeing and five resting",
+          "All four days in museums"
+        ],
+        "why": "Their plan balanced both preferences."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why were both friends satisfied?",
+        "answer": "Both needs were considered.",
+        "options": [
+          "Both needs were considered.",
+          "Mina made every decision.",
+          "They canceled the trip."
+        ],
+        "why": "They listened and created a shared plan."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Sara originally preferred a quiet village.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "Her initial preference was a village."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "They chose a destination without discussing their concerns.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "They explained their concerns before choosing."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"tense\" describe?",
+        "answer": "Uncomfortable because of disagreement",
+        "options": [
+          "Uncomfortable because of disagreement",
+          "Very amusing",
+          "Completely silent"
+        ],
+        "why": "The conversation became uncomfortable."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"remote\" mean here?",
+        "answer": "Far away from busy places",
+        "options": [
+          "Far away from busy places",
+          "Very noisy",
+          "Full of museums"
+        ],
+        "why": "Mina worried about being far from attractions."
+      }
+    ]
+  },
+  "38": {
+    "passage": "Omar bought headphones that stopped working after two days. He took them back with his receipt. The shop offered a replacement, which he accepted. At first, the assistant suggested that Omar had damaged the cable. Omar calmly explained that the sound had disappeared even though the cable looked fine. He asked the assistant to test the headphones on another device. The same problem occurred, confirming that the device was not responsible. The manager checked the purchase date and apologized for the inconvenience. Before leaving, Omar tested the new pair inside the shop. Both sides produced clear sound. He thanked the staff for resolving the issue and kept the receipt. He now checks that expensive electronic items work properly before taking them home.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "When did the headphones stop working?",
+        "answer": "After two days",
+        "options": [
+          "After two days",
+          "After two years",
+          "Before purchase"
+        ],
+        "why": "The fault appeared after two days."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did Omar bring back to the shop?",
+        "answer": "The headphones and receipt",
+        "options": [
+          "The headphones and receipt",
+          "A phone and its charger",
+          "A pair of shoes"
+        ],
+        "why": "He took the headphones and proof of purchase."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did the assistant initially suspect?",
+        "answer": "A damaged cable",
+        "options": [
+          "A damaged cable",
+          "A missing receipt",
+          "A stolen phone"
+        ],
+        "why": "The assistant suspected cable damage."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How did they check the problem?",
+        "answer": "Tested on another device",
+        "options": [
+          "Tested on another device",
+          "Opened a new shop",
+          "Changed the price"
+        ],
+        "why": "The same fault occurred on another device."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did the manager check?",
+        "answer": "The purchase date",
+        "options": [
+          "The purchase date",
+          "Omar's address",
+          "The weather"
+        ],
+        "why": "The manager checked when he bought them."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did Omar accept?",
+        "answer": "A replacement",
+        "options": [
+          "A replacement",
+          "A discount",
+          "A repair bill"
+        ],
+        "why": "The shop gave him another pair."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why did Omar test the new pair immediately?",
+        "answer": "To make sure it worked before leaving",
+        "options": [
+          "To make sure it worked before leaving",
+          "To prove the shop was closed",
+          "To increase the volume permanently"
+        ],
+        "why": "He wanted to avoid another faulty purchase."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What helped resolve the disagreement?",
+        "answer": "Calm explanation and a practical test",
+        "options": [
+          "Calm explanation and a practical test",
+          "Shouting at the assistant",
+          "Throwing away the receipt"
+        ],
+        "why": "Omar explained the fault and requested a test."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Omar kept his receipt after the replacement.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "He kept the receipt when leaving."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The second device fixed the original headphones.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "The same problem occurred on it."
+      },
+      {
+        "kind": "word",
+        "prompt": "What is a \"replacement\"?",
+        "answer": "Another item given instead of a faulty one",
+        "options": [
+          "Another item given instead of a faulty one",
+          "Extra money for delivery",
+          "A written complaint"
+        ],
+        "why": "He received another pair."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"inconvenience\" mean?",
+        "answer": "Trouble or difficulty caused to someone",
+        "options": [
+          "Trouble or difficulty caused to someone",
+          "A special discount",
+          "A good surprise"
+        ],
+        "why": "The manager apologized for the trouble."
+      }
+    ]
+  },
+  "39": {
+    "passage": "Lola used to study only before exams. Now she reviews a few words every day and records herself speaking. Her confidence has improved. She discovered that she could recognize many English words but struggled to use them in conversations. Instead of copying long lists, she began writing short sentences about her own life. She uses flashcards to recall words without looking at their meanings first. At the end of each week, she listens to an old recording and compares it with a new one. Her pronunciation is not perfect, but she notices fewer long pauses. When she forgets a word, she tries to explain the idea using simpler language. This approach helps her continue speaking instead of giving up whenever she makes a mistake.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "When did Lola previously study?",
+        "answer": "Only before exams",
+        "options": [
+          "Only before exams",
+          "Every morning",
+          "Only on holidays"
+        ],
+        "why": "She used to study before exams."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What does she review every day?",
+        "answer": "A few words",
+        "options": [
+          "A few words",
+          "A new novel",
+          "An entire dictionary"
+        ],
+        "why": "She reviews a manageable number of words."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What was her original difficulty?",
+        "answer": "Using known words in conversation",
+        "options": [
+          "Using known words in conversation",
+          "Recognizing any letters",
+          "Buying study materials"
+        ],
+        "why": "She knew words but struggled to use them."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What does she write instead of long lists?",
+        "answer": "Sentences about her life",
+        "options": [
+          "Sentences about her life",
+          "Shopping receipts",
+          "Exam instructions"
+        ],
+        "why": "She uses personal sentences."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How does she use flashcards?",
+        "answer": "Recalls words before checking meanings",
+        "options": [
+          "Recalls words before checking meanings",
+          "Reads only the answers",
+          "Collects pictures without studying"
+        ],
+        "why": "She tests her memory first."
+      },
+      {
+        "kind": "detail",
+        "prompt": "When does she compare recordings?",
+        "answer": "At the end of each week",
+        "options": [
+          "At the end of each week",
+          "Every five years",
+          "Before every meal"
+        ],
+        "why": "She makes a weekly comparison."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What does she notice about her speaking?",
+        "answer": "Fewer long pauses",
+        "options": [
+          "Fewer long pauses",
+          "No remaining errors",
+          "More frequent silence"
+        ],
+        "why": "Her speech has fewer pauses, not perfect pronunciation."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What is the main advantage of her approach?",
+        "answer": "She keeps communicating despite mistakes.",
+        "options": [
+          "She keeps communicating despite mistakes.",
+          "She never needs to learn new words.",
+          "She avoids all conversations."
+        ],
+        "why": "She uses simpler language instead of giving up."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Lola records herself speaking.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "Recording is part of her practice."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Lola believes her pronunciation is already perfect.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "The passage explicitly says it is not perfect."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"recall\" mean?",
+        "answer": "Remember",
+        "options": [
+          "Remember",
+          "Translate incorrectly",
+          "Replace"
+        ],
+        "why": "It means bringing words back to memory."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"approach\" mean here?",
+        "answer": "A method of doing something",
+        "options": [
+          "A method of doing something",
+          "A nearby road",
+          "A classroom wall"
+        ],
+        "why": "It refers to her learning method."
+      }
+    ]
+  },
+  "40": {
+    "passage": "A group of neighbors organized a book collection. They received hundreds of books and donated them to a small library. The library opened a new reading room. Before the collection started, volunteers asked the librarian which books were most useful. She requested children's stories, dictionaries, and books in good condition. The volunteers placed boxes in three local shops and advertised the project at a school. Every Saturday they sorted the donations and removed damaged books. A carpenter offered to build shelves from spare wood. After the room opened, the librarian invited families to a weekly reading session. The organizers were pleased that their project brought people together. They decided to continue supporting the library rather than treat the collection as a one-time event.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "What did the neighbors collect?",
+        "answer": "Books",
+        "options": [
+          "Books",
+          "Clothes",
+          "Food"
+        ],
+        "why": "They organized a book collection."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Where did the donations go?",
+        "answer": "A small library",
+        "options": [
+          "A small library",
+          "A hotel",
+          "A hospital"
+        ],
+        "why": "The library received the books."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Who explained which books were needed?",
+        "answer": "The librarian",
+        "options": [
+          "The librarian",
+          "A bus driver",
+          "A student from another city"
+        ],
+        "why": "The librarian made the request."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Where did they place collection boxes?",
+        "answer": "In three local shops",
+        "options": [
+          "In three local shops",
+          "In three museums",
+          "In a train station"
+        ],
+        "why": "Three shops hosted boxes."
+      },
+      {
+        "kind": "detail",
+        "prompt": "When did volunteers sort donations?",
+        "answer": "Every Saturday",
+        "options": [
+          "Every Saturday",
+          "Every Monday",
+          "Once a year"
+        ],
+        "why": "They sorted the books on Saturdays."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did the carpenter offer?",
+        "answer": "To build shelves",
+        "options": [
+          "To build shelves",
+          "To teach swimming",
+          "To buy computers"
+        ],
+        "why": "He offered to use spare wood for shelves."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why did they remove damaged books?",
+        "answer": "To provide usable books",
+        "options": [
+          "To provide usable books",
+          "To make boxes heavier",
+          "To discourage donations"
+        ],
+        "why": "The librarian requested books in good condition."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What shows the project had a lasting goal?",
+        "answer": "They planned continued support.",
+        "options": [
+          "They planned continued support.",
+          "They closed the room immediately.",
+          "They stopped accepting all visitors."
+        ],
+        "why": "They did not want a one-time event."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The library opened a new reading room.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "The donations helped create a reading room."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The librarian requested only adult novels.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "She requested children's stories and dictionaries among other books."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"donated\" mean?",
+        "answer": "Gave freely",
+        "options": [
+          "Gave freely",
+          "Sold at a high price",
+          "Borrowed secretly"
+        ],
+        "why": "The neighbors gave books to the library."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"spare\" wood mean?",
+        "answer": "Extra wood available to use",
+        "options": [
+          "Extra wood available to use",
+          "Wood that cannot be touched",
+          "Wood already made into a bookcase"
+        ],
+        "why": "The carpenter had extra material."
+      }
+    ]
+  },
+  "41": {
+    "passage": "Farid received two job offers. One paid more, but the other was closer to home. He considered travel costs and chose the nearby job to spend more time with his family. Before deciding, he calculated the amount he would spend on transport each month. The higher salary would become less attractive after these costs. He also discovered that the distant job required a ninety-minute journey each way. Farid asked both employers about training opportunities and working hours. The nearby company offered a course for new employees and allowed flexible starting times. His brother suggested that he should focus only on the salary. Farid understood this argument, but he decided that time and future development mattered as well. He accepted the nearby offer on Monday.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "How many job offers did Farid receive?",
+        "answer": "Two",
+        "options": [
+          "Two",
+          "Three",
+          "Five"
+        ],
+        "why": "The opening sentence states two."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What advantage did the distant job have?",
+        "answer": "A higher salary",
+        "options": [
+          "A higher salary",
+          "A shorter journey",
+          "Flexible starting times"
+        ],
+        "why": "It paid more than the nearby job."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What monthly expense did Farid calculate?",
+        "answer": "Transport",
+        "options": [
+          "Transport",
+          "Holiday gifts",
+          "School uniforms"
+        ],
+        "why": "He compared transport costs."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How long was the distant journey each way?",
+        "answer": "Ninety minutes",
+        "options": [
+          "Ninety minutes",
+          "Fifteen minutes",
+          "Thirty minutes"
+        ],
+        "why": "Each journey would take ninety minutes."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did he ask both employers about?",
+        "answer": "Training and working hours",
+        "options": [
+          "Training and working hours",
+          "Their favorite movies",
+          "Their family holidays"
+        ],
+        "why": "These factors helped him compare offers."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did his brother recommend focusing on?",
+        "answer": "Salary",
+        "options": [
+          "Salary",
+          "Training only",
+          "Distance only"
+        ],
+        "why": "He suggested focusing solely on pay."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why did Farid choose the nearby job?",
+        "answer": "To spend more time with his family",
+        "options": [
+          "To spend more time with his family",
+          "To travel abroad",
+          "To earn the highest salary"
+        ],
+        "why": "He valued family time."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What principle guided Farid's choice?",
+        "answer": "Consider several important factors.",
+        "options": [
+          "Consider several important factors.",
+          "Always accept the first offer.",
+          "Ignore future development."
+        ],
+        "why": "He considered money, time, training, and flexibility."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The nearby company offered a course for new employees.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "Training was part of its offer."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Farid accepted the distant job on Monday.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "He accepted the nearby offer."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"attractive\" mean here?",
+        "answer": "Appealing as a choice",
+        "options": [
+          "Appealing as a choice",
+          "Beautiful to look at",
+          "Easy to carry"
+        ],
+        "why": "The higher salary became less appealing."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"flexible\" mean here?",
+        "answer": "Able to be adjusted",
+        "options": [
+          "Able to be adjusted",
+          "Always exactly the same",
+          "Physically heavy"
+        ],
+        "why": "Starting times could be adjusted."
+      }
+    ]
+  },
+  "42": {
+    "passage": "Nina compared three apartments before signing a contract. The cheapest one needed repairs, so she chose a furnished apartment near her office. She read the contract carefully before paying the deposit. The third apartment had a beautiful balcony, but it was too far from public transport. Nina made a list of the monthly expenses for each place. She included electricity, heating, internet, and travel costs. The furnished apartment had enough space for her books and a small desk. Its owner agreed to replace a broken kitchen light before she moved in. Nina took photographs of the furniture and kept a copy of the signed contract. She wanted a record of the apartment's condition so that there would be fewer disagreements when she moved out.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "How many apartments did Nina compare?",
+        "answer": "Three",
+        "options": [
+          "Three",
+          "Two",
+          "Six"
+        ],
+        "why": "She compared three places."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What was wrong with the cheapest apartment?",
+        "answer": "It needed repairs.",
+        "options": [
+          "It needed repairs.",
+          "It had no balcony.",
+          "It was already furnished."
+        ],
+        "why": "The cheapest one required repair work."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What was the main advantage of the furnished apartment?",
+        "answer": "It was near her office.",
+        "options": [
+          "It was near her office.",
+          "It had no contract.",
+          "It was the cheapest."
+        ],
+        "why": "It was convenient for her workplace."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why was the third apartment unsuitable?",
+        "answer": "It was far from public transport.",
+        "options": [
+          "It was far from public transport.",
+          "It had no kitchen.",
+          "It had no balcony."
+        ],
+        "why": "Its location was inconvenient."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did Nina include in her expense list?",
+        "answer": "Electricity, heating, internet, and travel",
+        "options": [
+          "Electricity, heating, internet, and travel",
+          "Furniture sales and holiday tickets",
+          "Only the rent"
+        ],
+        "why": "She compared several ongoing costs."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did the owner agree to replace?",
+        "answer": "A broken kitchen light",
+        "options": [
+          "A broken kitchen light",
+          "A balcony",
+          "A desk"
+        ],
+        "why": "The owner agreed to fix the lighting problem."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why did Nina photograph the furniture?",
+        "answer": "To record its condition",
+        "options": [
+          "To record its condition",
+          "To advertise the apartment for sale",
+          "To design a new office"
+        ],
+        "why": "She wanted evidence for the future."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What does Nina's decision show?",
+        "answer": "She considered costs and practical needs.",
+        "options": [
+          "She considered costs and practical needs.",
+          "She chose only by appearance.",
+          "She ignored the written contract."
+        ],
+        "why": "Her choice involved location, expenses, space, and documentation."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The chosen apartment had room for a small desk.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "There was enough space for her desk and books."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Nina paid the deposit before reading the contract.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "She read the contract first."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"furnished\" mean?",
+        "answer": "Equipped with furniture",
+        "options": [
+          "Equipped with furniture",
+          "Without windows",
+          "Recently painted"
+        ],
+        "why": "She could move into an apartment that already had furniture."
+      },
+      {
+        "kind": "word",
+        "prompt": "What is a \"deposit\" in this context?",
+        "answer": "Money paid in advance as security",
+        "options": [
+          "Money paid in advance as security",
+          "A monthly electricity bill",
+          "A list of repairs"
+        ],
+        "why": "It is an advance payment connected with renting."
+      }
+    ]
+  },
+  "43": {
+    "passage": "Every spring, the village holds a festival. Older residents teach children traditional songs and explain their meaning. The event helps younger generations understand their heritage. This year a group of teenagers decided to interview their grandparents about earlier celebrations. They learned that families used to prepare decorations together instead of buying them. Some songs described the arrival of spring, while others expressed gratitude for friendship. The teenagers recorded the interviews with permission and played short sections at the festival. They also invited newcomers to learn a traditional dance. Several visitors were nervous at first, but the children showed them the steps. The organizers hoped that the festival would preserve important customs while making everyone feel welcome. They planned to repeat the interviews the following year.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "When is the festival held?",
+        "answer": "Every spring",
+        "options": [
+          "Every spring",
+          "Every winter",
+          "Every autumn"
+        ],
+        "why": "The village holds it in spring."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Who teaches the children traditional songs?",
+        "answer": "Older residents",
+        "options": [
+          "Older residents",
+          "Tourists",
+          "Shopkeepers"
+        ],
+        "why": "Elderly residents share traditional songs."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Whom did the teenagers interview?",
+        "answer": "Their grandparents",
+        "options": [
+          "Their grandparents",
+          "Their teachers",
+          "Visiting musicians"
+        ],
+        "why": "They asked their grandparents about earlier celebrations."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How did families once get decorations?",
+        "answer": "They made them together.",
+        "options": [
+          "They made them together.",
+          "They bought them online.",
+          "They borrowed them from museums."
+        ],
+        "why": "The grandparents remembered making decorations."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did some songs express?",
+        "answer": "Gratitude for friendship",
+        "options": [
+          "Gratitude for friendship",
+          "Complaints about traffic",
+          "Rules for exams"
+        ],
+        "why": "Some songs describe spring and others value friendship."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How did the children help nervous visitors?",
+        "answer": "Showed them dance steps",
+        "options": [
+          "Showed them dance steps",
+          "Sold them tickets",
+          "Asked them to leave"
+        ],
+        "why": "The children helped newcomers participate."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why did the teenagers record interviews?",
+        "answer": "To share memories of earlier traditions",
+        "options": [
+          "To share memories of earlier traditions",
+          "To replace every traditional song",
+          "To sell phones"
+        ],
+        "why": "They played extracts at the festival."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What is the festival's broader purpose?",
+        "answer": "Preserve customs and welcome people",
+        "options": [
+          "Preserve customs and welcome people",
+          "Keep newcomers away",
+          "Make every celebration identical"
+        ],
+        "why": "It preserves heritage while including new participants."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The teenagers recorded the interviews with permission.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "They obtained permission."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The organizers planned to stop interviewing people.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "They planned to repeat the interviews."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"heritage\" mean?",
+        "answer": "Cultural traditions passed down through generations",
+        "options": [
+          "Cultural traditions passed down through generations",
+          "A new shopping center",
+          "A personal travel ticket"
+        ],
+        "why": "The festival helps children understand inherited traditions."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"preserve\" mean here?",
+        "answer": "Protect and keep",
+        "options": [
+          "Protect and keep",
+          "Throw away",
+          "Change completely"
+        ],
+        "why": "The organizers want customs to continue."
+      }
+    ]
+  },
+  "44": {
+    "passage": "Students tested how light affected plant growth. They placed similar plants in different locations and measured them weekly. Their results suggested that plants need sufficient light to grow well. First, they chose six plants of the same type and roughly equal height. Half were placed near a bright window and half on a shaded shelf. The students gave each plant the same quantity of water and recorded the temperature. After four weeks, the plants near the window had grown taller and looked healthier. One student suggested repeating the experiment with more plants. Their teacher agreed because a small experiment might produce unusual results by chance. The class displayed a chart of its findings and explained why a careful comparison was necessary.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "What factor did the students investigate?",
+        "answer": "Light",
+        "options": [
+          "Light",
+          "Noise",
+          "Wind"
+        ],
+        "why": "They tested the effect of light."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did they measure weekly?",
+        "answer": "The plants' growth",
+        "options": [
+          "The plants' growth",
+          "The price of soil",
+          "The width of the windows"
+        ],
+        "why": "They measured the plants over time."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How many plants did they choose?",
+        "answer": "Six",
+        "options": [
+          "Six",
+          "Three",
+          "Twelve"
+        ],
+        "why": "They began with six similar plants."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Where did half the plants grow?",
+        "answer": "Near a bright window",
+        "options": [
+          "Near a bright window",
+          "Outside in a storm",
+          "In a closed cupboard"
+        ],
+        "why": "Three plants were near the window."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did the students keep equal?",
+        "answer": "The amount of water",
+        "options": [
+          "The amount of water",
+          "The amount of light",
+          "The final plant height"
+        ],
+        "why": "Each plant received the same quantity of water."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What happened after four weeks?",
+        "answer": "Window plants were taller and healthier.",
+        "options": [
+          "Window plants were taller and healthier.",
+          "All plants lost their leaves.",
+          "Shaded plants grew tallest."
+        ],
+        "why": "The brighter location produced better growth."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why repeat the experiment with more plants?",
+        "answer": "To reduce the effect of chance",
+        "options": [
+          "To reduce the effect of chance",
+          "To avoid recording anything",
+          "To compare different subjects"
+        ],
+        "why": "Their teacher noted that a small sample can give unusual results."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why did they choose plants of similar size?",
+        "answer": "To make the comparison fairer",
+        "options": [
+          "To make the comparison fairer",
+          "To prevent all growth",
+          "To make the shelf brighter"
+        ],
+        "why": "Similar starting conditions help isolate the effect of light."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The students displayed a chart of their findings.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "The class presented results in a chart."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The experiment proved that every plant needs exactly the same amount of light.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "They tested only similar plants under two conditions."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"sufficient\" mean?",
+        "answer": "Enough",
+        "options": [
+          "Enough",
+          "Excessive",
+          "Unnecessary"
+        ],
+        "why": "The plants needed enough light."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"findings\" mean here?",
+        "answer": "Results of an investigation",
+        "options": [
+          "Results of an investigation",
+          "Tools that were lost",
+          "Unanswered phone calls"
+        ],
+        "why": "The chart showed what the class discovered."
+      }
+    ]
+  },
+  "45": {
+    "passage": "A message asked Ali to enter his password on an unfamiliar website. He checked the sender and contacted the company directly. He discovered that the message was fake and deleted it. The message had claimed that his account would close unless he acted immediately. Ali noticed a spelling mistake in the sender's address and an unexpected link. Instead of following the link, he opened the company's official app. There was no warning about his account. The support team confirmed that it had not sent the message. Later, Ali explained the incident to his younger brother. They discussed why messages that create fear can make people act without thinking. Ali decided to use different passwords for important accounts and to enable extra login protection where available.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "What did the message request?",
+        "answer": "Ali's password",
+        "options": [
+          "Ali's password",
+          "His favorite color",
+          "A photo of his garden"
+        ],
+        "why": "It asked him to enter a password."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What threat did the message make?",
+        "answer": "His account would close.",
+        "options": [
+          "His account would close.",
+          "His phone would become heavier.",
+          "His delivery would arrive early."
+        ],
+        "why": "It claimed he needed to act immediately."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What warning sign did Ali notice?",
+        "answer": "A spelling mistake in the sender's address",
+        "options": [
+          "A spelling mistake in the sender's address",
+          "A familiar official notification",
+          "A correct delivery address"
+        ],
+        "why": "The sender's address contained a mistake."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did Ali open instead of the link?",
+        "answer": "The company's official app",
+        "options": [
+          "The company's official app",
+          "A game",
+          "A random website"
+        ],
+        "why": "He used the official app directly."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Who confirmed the message was fake?",
+        "answer": "The company's support team",
+        "options": [
+          "The company's support team",
+          "His younger brother",
+          "A shop assistant"
+        ],
+        "why": "Support confirmed that it had not sent it."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Who did Ali later tell about the incident?",
+        "answer": "His younger brother",
+        "options": [
+          "His younger brother",
+          "His math teacher",
+          "A bus driver"
+        ],
+        "why": "He explained it to his brother."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why did the message demand immediate action?",
+        "answer": "To pressure Ali into acting quickly",
+        "options": [
+          "To pressure Ali into acting quickly",
+          "To give Ali time to check",
+          "To teach him spelling"
+        ],
+        "why": "It tried to make him act without thinking."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What is the main lesson?",
+        "answer": "Verify suspicious requests independently.",
+        "options": [
+          "Verify suspicious requests independently.",
+          "Always trust urgent messages.",
+          "Use one password for every account."
+        ],
+        "why": "Ali verified using official channels before responding."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Ali deleted the fake message.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "He deleted it after verification."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Ali entered his password on the unfamiliar website.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "He opened the official app instead."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"unfamiliar\" mean?",
+        "answer": "Not known to someone",
+        "options": [
+          "Not known to someone",
+          "Very popular",
+          "Always safe"
+        ],
+        "why": "Ali did not recognize the website."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"enable\" mean here?",
+        "answer": "Turn on",
+        "options": [
+          "Turn on",
+          "Remove",
+          "Forget"
+        ],
+        "why": "He plans to activate extra protection."
+      }
+    ]
+  },
+  "46": {
+    "passage": "Mariam booked an appointment online. Before leaving home, she checked the required documents and completed the application. At the office, she only needed to show her identification. The previous month, her neighbor had waited for hours because he had arrived without an appointment. Mariam wanted to avoid the same difficulty. She found the service's website, chose a convenient time, and saved the confirmation. She printed the application because the office requested a paper copy. When she arrived, an employee checked her booking number and directed her to the correct desk. The process took less than twenty minutes. On her way home, Mariam helped her neighbor understand how to book online. She explained that preparing the correct documents in advance had made her visit much easier.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "How did Mariam book her appointment?",
+        "answer": "Online",
+        "options": [
+          "Online",
+          "By visiting twice",
+          "Through a newspaper"
+        ],
+        "why": "She booked using the website."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did she complete at home?",
+        "answer": "The application",
+        "options": [
+          "The application",
+          "A driving test",
+          "A payment at the office"
+        ],
+        "why": "She filled in her application before leaving."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What problem had her neighbor faced?",
+        "answer": "A long wait without an appointment",
+        "options": [
+          "A long wait without an appointment",
+          "A broken printer at work",
+          "A canceled holiday"
+        ],
+        "why": "He had arrived without booking."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did Mariam save after choosing a time?",
+        "answer": "The confirmation",
+        "options": [
+          "The confirmation",
+          "A newspaper article",
+          "A shopping list"
+        ],
+        "why": "She saved the booking confirmation."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why did she print the application?",
+        "answer": "The office required a paper copy.",
+        "options": [
+          "The office required a paper copy.",
+          "She disliked the website.",
+          "She wanted to decorate her home."
+        ],
+        "why": "The office requested a printed application."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did the employee check on arrival?",
+        "answer": "Her booking number",
+        "options": [
+          "Her booking number",
+          "Her shopping bag",
+          "Her exam results"
+        ],
+        "why": "The employee used her booking number."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How long did her visit take?",
+        "answer": "Less than twenty minutes",
+        "options": [
+          "Less than twenty minutes",
+          "More than three hours",
+          "Two full days"
+        ],
+        "why": "It took under twenty minutes."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What made her visit easier?",
+        "answer": "Preparing and booking in advance",
+        "options": [
+          "Preparing and booking in advance",
+          "Arriving without documents",
+          "Choosing the busiest hour"
+        ],
+        "why": "She arranged the visit and documents beforehand."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Mariam showed identification at the office.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "Identification was required at the office."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Mariam refused to help her neighbor.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "She explained how to book online."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"required\" mean?",
+        "answer": "Necessary",
+        "options": [
+          "Necessary",
+          "Optional",
+          "Already lost"
+        ],
+        "why": "These documents had to be provided."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"directed\" mean here?",
+        "answer": "Showed someone where to go",
+        "options": [
+          "Showed someone where to go",
+          "Delayed someone",
+          "Paid someone"
+        ],
+        "why": "The employee showed her the correct desk."
+      }
+    ]
+  },
+  "47": {
+    "passage": "A team noticed that deliveries often arrived late. Instead of blaming drivers, they studied the routes and found a scheduling problem. Changing the schedule reduced delays. The team discovered that several drivers were collecting goods from the same warehouse at eight in the morning. This created a long queue before they could begin their journeys. They asked the warehouse workers which collection times were usually quieter. For one week, they tested a timetable that separated the collection times by fifteen minutes. They recorded arrival times and compared them with the previous week. Most customers received their orders earlier, and the drivers reported less waiting. The team decided to keep the new timetable but review it every month. They learned that finding the cause was more useful than criticizing individuals.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "What problem did the team notice?",
+        "answer": "Late deliveries",
+        "options": [
+          "Late deliveries",
+          "Missing offices",
+          "High exam scores"
+        ],
+        "why": "Deliveries often arrived late."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Where did drivers gather at eight?",
+        "answer": "At the same warehouse",
+        "options": [
+          "At the same warehouse",
+          "At the airport",
+          "At different schools"
+        ],
+        "why": "They collected goods from one warehouse."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What caused the queue?",
+        "answer": "Drivers arriving at the same time",
+        "options": [
+          "Drivers arriving at the same time",
+          "Customers closing their doors",
+          "Drivers taking different routes"
+        ],
+        "why": "Simultaneous collections caused congestion."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Whom did the team ask about quieter times?",
+        "answer": "Warehouse workers",
+        "options": [
+          "Warehouse workers",
+          "Restaurant customers",
+          "School teachers"
+        ],
+        "why": "The workers knew the warehouse schedule."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How long did the timetable trial last?",
+        "answer": "One week",
+        "options": [
+          "One week",
+          "One year",
+          "One hour"
+        ],
+        "why": "They tested it for one week."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How far apart were the collection times?",
+        "answer": "Fifteen minutes",
+        "options": [
+          "Fifteen minutes",
+          "Five hours",
+          "Two days"
+        ],
+        "why": "They separated times by fifteen minutes."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What reduced delays?",
+        "answer": "Changing the schedule",
+        "options": [
+          "Changing the schedule",
+          "Hiring a chef",
+          "Closing the office"
+        ],
+        "why": "The new timetable reduced waiting."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What is the main lesson?",
+        "answer": "Investigate the cause before blaming people.",
+        "options": [
+          "Investigate the cause before blaming people.",
+          "Replace everyone when problems occur.",
+          "Measure nothing after making changes."
+        ],
+        "why": "They analyzed the problem and tested a solution."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The team compared the new arrival times with the previous week's times.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "They recorded and compared results."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The team decided never to review the timetable again.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "They planned a monthly review."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"queue\" mean?",
+        "answer": "A line of people or vehicles waiting",
+        "options": [
+          "A line of people or vehicles waiting",
+          "A delivery document",
+          "A type of road"
+        ],
+        "why": "Drivers had to wait in line."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"reduced\" mean?",
+        "answer": "Made smaller",
+        "options": [
+          "Made smaller",
+          "Increased",
+          "Ignored"
+        ],
+        "why": "The number of delays decreased."
+      }
+    ]
+  },
+  "48": {
+    "passage": "The local theater performed a comedy about family life. Although the stage was small, the actors made the audience laugh. A reviewer praised their creative performance. The director had decided to use only a table and three chairs as scenery. This allowed the actors to change the setting quickly between scenes. The main character was a father who kept misunderstanding his children's plans. The actors used everyday language and familiar situations, which made the story easy to follow. During the final scene, the father discovered that his family was preparing a surprise party for him. The audience applauded for several minutes. Afterward, the actors answered questions about rehearsals. The reviewer explained that the production succeeded because of imagination and teamwork rather than expensive equipment.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "What kind of play was performed?",
+        "answer": "A comedy",
+        "options": [
+          "A comedy",
+          "A tragedy",
+          "A documentary"
+        ],
+        "why": "It was a comedy."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What was the play about?",
+        "answer": "Family life",
+        "options": [
+          "Family life",
+          "Space travel",
+          "Ancient battles"
+        ],
+        "why": "The story focused on family life."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What scenery did the director use?",
+        "answer": "A table and three chairs",
+        "options": [
+          "A table and three chairs",
+          "A large train",
+          "A realistic forest"
+        ],
+        "why": "Only simple furniture was used."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Who was the main character?",
+        "answer": "A father",
+        "options": [
+          "A father",
+          "A school principal",
+          "A police officer"
+        ],
+        "why": "The father misunderstands his children."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What made the story easy to follow?",
+        "answer": "Everyday language and familiar situations",
+        "options": [
+          "Everyday language and familiar situations",
+          "Complicated technical words",
+          "A long written explanation"
+        ],
+        "why": "The actors used familiar language and events."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What were the children preparing?",
+        "answer": "A surprise party",
+        "options": [
+          "A surprise party",
+          "A school exam",
+          "A journey abroad"
+        ],
+        "why": "The final scene revealed a surprise party."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did the actors do afterward?",
+        "answer": "Answered questions about rehearsals",
+        "options": [
+          "Answered questions about rehearsals",
+          "Sold the theater",
+          "Performed a second play immediately"
+        ],
+        "why": "They discussed rehearsals with the audience."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did the reviewer attribute success to?",
+        "answer": "Imagination and teamwork",
+        "options": [
+          "Imagination and teamwork",
+          "Expensive equipment",
+          "A huge stage"
+        ],
+        "why": "The reviewer praised their creativity and collaboration."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The audience applauded for several minutes.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "The passage describes prolonged applause."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The director used expensive scenery to change settings.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "Only a table and three chairs were used."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"scenery\" mean here?",
+        "answer": "Objects and backgrounds on a stage",
+        "options": [
+          "Objects and backgrounds on a stage",
+          "A list of actors",
+          "The audience's seats"
+        ],
+        "why": "It refers to the stage environment."
+      },
+      {
+        "kind": "word",
+        "prompt": "What are \"rehearsals\"?",
+        "answer": "Practice sessions before a performance",
+        "options": [
+          "Practice sessions before a performance",
+          "Ticket sales",
+          "Reviews after a show"
+        ],
+        "why": "The actors practiced before performing."
+      }
+    ]
+  },
+  "49": {
+    "passage": "A school started a recycling project to reduce waste. Students collected paper and plastic separately and planted trees in the yard. Other schools soon copied their project. At first, many students placed rubbish in the wrong containers. A group designed signs with pictures to make the instructions clearer. Their teacher also arranged a visit to a recycling center. There, the students saw how collected materials were sorted and prepared for reuse. Back at school, they counted the bags of mixed rubbish produced each week. After a month, there were fewer bags than before. They also organized a rota to water the young trees. The project showed them that environmental action requires regular effort. At a local meeting, they shared their results with students from neighboring schools.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "What was the main goal of the project?",
+        "answer": "Reduce waste",
+        "options": [
+          "Reduce waste",
+          "Increase homework",
+          "Sell school furniture"
+        ],
+        "why": "The recycling project aimed to reduce waste."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What materials were collected separately?",
+        "answer": "Paper and plastic",
+        "options": [
+          "Paper and plastic",
+          "Water and soil",
+          "Books and pencils"
+        ],
+        "why": "Students separated paper and plastic."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did they plant?",
+        "answer": "Trees",
+        "options": [
+          "Trees",
+          "Flowers in a shop",
+          "Vegetables in a market"
+        ],
+        "why": "They planted trees in the schoolyard."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why did students design signs with pictures?",
+        "answer": "To clarify sorting instructions",
+        "options": [
+          "To clarify sorting instructions",
+          "To advertise a concert",
+          "To cover windows"
+        ],
+        "why": "Some rubbish was placed in incorrect containers."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Where did the teacher arrange a visit?",
+        "answer": "A recycling center",
+        "options": [
+          "A recycling center",
+          "A train station",
+          "A museum"
+        ],
+        "why": "The students visited a recycling center."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What happened to mixed rubbish after a month?",
+        "answer": "There were fewer bags.",
+        "options": [
+          "There were fewer bags.",
+          "There were twice as many bags.",
+          "There was no change."
+        ],
+        "why": "They counted fewer bags."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why did they organize a watering rota?",
+        "answer": "To care for the trees regularly",
+        "options": [
+          "To care for the trees regularly",
+          "To stop collecting paper",
+          "To sell the trees"
+        ],
+        "why": "A schedule ensured continued tree care."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What does the project demonstrate?",
+        "answer": "Environmental improvements need ongoing effort.",
+        "options": [
+          "Environmental improvements need ongoing effort.",
+          "One announcement solves every problem.",
+          "Sorting rubbish has no purpose."
+        ],
+        "why": "The students maintained the project and measured results."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Other schools copied the project.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "The project inspired other schools."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Students sorted everything correctly from the beginning.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "Many initially used the wrong containers."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"reuse\" mean?",
+        "answer": "Use again",
+        "options": [
+          "Use again",
+          "Throw away immediately",
+          "Buy something new"
+        ],
+        "why": "Materials were prepared to be used again."
+      },
+      {
+        "kind": "word",
+        "prompt": "What is a \"rota\"?",
+        "answer": "A schedule that shares duties",
+        "options": [
+          "A schedule that shares duties",
+          "A type of tree",
+          "A waste container"
+        ],
+        "why": "It organized who would water the trees."
+      }
+    ]
+  },
+  "50": {
+    "passage": "During a meeting, two colleagues misunderstood each other. One asked a polite question instead of interrupting. They clarified their ideas and finally agreed on a plan. Anna had suggested finishing a report by Thursday, but Ben thought she meant Thursday of the following week. He began discussing other work that he needed to complete first. Anna noticed that his timetable did not match hers. She asked him to explain the order of his tasks. Ben repeated what he had understood, and they discovered the mistake. Together they wrote the exact deadline on their shared calendar. They also divided the remaining tasks and agreed to check progress on Tuesday. Both appreciated that the misunderstanding was resolved without anger. Their manager later recommended confirming important dates in writing.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "Where did the misunderstanding occur?",
+        "answer": "During a meeting",
+        "options": [
+          "During a meeting",
+          "At a football match",
+          "On a holiday"
+        ],
+        "why": "They were discussing work in a meeting."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What was Anna discussing?",
+        "answer": "A report",
+        "options": [
+          "A report",
+          "A travel ticket",
+          "A birthday gift"
+        ],
+        "why": "She suggested a deadline for the report."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did Ben misunderstand?",
+        "answer": "Which Thursday Anna meant",
+        "options": [
+          "Which Thursday Anna meant",
+          "Which office Anna worked in",
+          "What the report was called"
+        ],
+        "why": "He thought she meant the following Thursday."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did Anna notice?",
+        "answer": "His timetable did not match hers.",
+        "options": [
+          "His timetable did not match hers.",
+          "His phone was missing.",
+          "His work was already finished."
+        ],
+        "why": "Their schedules were different."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How did Ben help reveal the mistake?",
+        "answer": "Repeated what he had understood",
+        "options": [
+          "Repeated what he had understood",
+          "Left the meeting",
+          "Deleted the report"
+        ],
+        "why": "He restated his understanding."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Where did they write the deadline?",
+        "answer": "On their shared calendar",
+        "options": [
+          "On their shared calendar",
+          "On a shop receipt",
+          "In a newspaper"
+        ],
+        "why": "They recorded the exact date on the calendar."
+      },
+      {
+        "kind": "detail",
+        "prompt": "When would they check progress?",
+        "answer": "Tuesday",
+        "options": [
+          "Tuesday",
+          "Saturday",
+          "Sunday"
+        ],
+        "why": "They planned a Tuesday progress check."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What is a useful lesson from their experience?",
+        "answer": "Confirm shared understanding of important details.",
+        "options": [
+          "Confirm shared understanding of important details.",
+          "Assume everyone has understood you.",
+          "Avoid questions during meetings."
+        ],
+        "why": "They clarified the date and recorded it."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The manager recommended confirming important dates in writing.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "The manager recommended written confirmation."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Anna and Ben ended the meeting without agreeing on a plan.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "They agreed on a deadline and divided tasks."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"clarified\" mean?",
+        "answer": "Made clearer",
+        "options": [
+          "Made clearer",
+          "Made more confusing",
+          "Removed from the calendar"
+        ],
+        "why": "They explained their ideas until both understood."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"deadline\" mean?",
+        "answer": "The latest time something must be finished",
+        "options": [
+          "The latest time something must be finished",
+          "The first day of a holiday",
+          "A list of team members"
+        ],
+        "why": "It is the date the report must be completed."
+      }
+    ]
+  },
+  "51": {
+    "passage": "Rustam wanted to speak English confidently. He practiced daily for six months, recorded his progress, and joined a conversation club. Although he still made mistakes, he could communicate much more easily. At first, he was afraid to have a conversation without preparing every sentence. His teacher suggested choosing a simple topic and speaking for one minute without stopping. Rustam recorded his first attempt but did not enjoy listening to it. Instead of deleting it, he saved the recording and made a new one each month. At the club, he learned to ask for clarification whenever he did not understand a question. Recently, he helped an English-speaking visitor find a bus station. He felt proud because his practice had become useful in a real situation.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "What was Rustam's goal?",
+        "answer": "Speak English confidently",
+        "options": [
+          "Speak English confidently",
+          "Learn to drive",
+          "Win a running race"
+        ],
+        "why": "He wanted confidence in spoken English."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How long did he practice daily?",
+        "answer": "Six months",
+        "options": [
+          "Six months",
+          "Two days",
+          "Ten years"
+        ],
+        "why": "He practiced for half a year."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What made him nervous at first?",
+        "answer": "Speaking without preparing every sentence",
+        "options": [
+          "Speaking without preparing every sentence",
+          "Writing down vocabulary",
+          "Traveling by bus"
+        ],
+        "why": "He was afraid of unprepared conversation."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What exercise did his teacher suggest?",
+        "answer": "Speak for one minute without stopping",
+        "options": [
+          "Speak for one minute without stopping",
+          "Read a book in a day",
+          "Translate a hundred pages"
+        ],
+        "why": "The teacher suggested uninterrupted speaking on a simple topic."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did he do with his first recording?",
+        "answer": "Saved it",
+        "options": [
+          "Saved it",
+          "Deleted it",
+          "Sold it"
+        ],
+        "why": "He kept it to monitor progress."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did he learn at the conversation club?",
+        "answer": "Ask for clarification",
+        "options": [
+          "Ask for clarification",
+          "Stop speaking after any mistake",
+          "Avoid unfamiliar questions"
+        ],
+        "why": "He learned to request clearer explanations."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How did he use English recently?",
+        "answer": "Helped a visitor find a bus station",
+        "options": [
+          "Helped a visitor find a bus station",
+          "Gave a speech at university",
+          "Ordered a new phone"
+        ],
+        "why": "He assisted a visitor with directions."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why did he feel proud?",
+        "answer": "His learning helped in a real situation.",
+        "options": [
+          "His learning helped in a real situation.",
+          "He no longer made any mistakes.",
+          "He won money at the club."
+        ],
+        "why": "He successfully used English outside class."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Rustam made a new recording each month.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "He saved monthly recordings."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Rustam can now speak without making any mistakes.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "He still makes mistakes despite improvement."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"clarification\" mean?",
+        "answer": "An explanation that makes something clearer",
+        "options": [
+          "An explanation that makes something clearer",
+          "A new topic",
+          "A final grade"
+        ],
+        "why": "He asks for clarification when he does not understand."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"progress\" mean here?",
+        "answer": "Improvement over time",
+        "options": [
+          "Improvement over time",
+          "A mistake that cannot be corrected",
+          "A journey to another country"
+        ],
+        "why": "He recorded how his ability developed."
+      }
+    ]
+  }
+}
