@@ -1,0 +1,3142 @@
+{
+  "52": {
+    "passage": "A furniture retailer was negotiating a contract with a supplier for its autumn collection. The supplier refused the retailer's initial offer because producing a small order involved relatively high costs. Rather than insisting on the original price, the retailer asked which expenses could be reduced. The supplier explained that a larger production run would make better use of its machinery. They calculated a price for twice the number of chairs. The retailer would receive a lower unit price, while the supplier would earn more overall. However, ordering extra stock presented a risk if demand fell. The retailer therefore suggested receiving the chairs in two separate deliveries. The supplier agreed, provided that both deliveries were confirmed in writing. They also discussed payment deadlines and responsibility for damaged goods. By the end of the meeting, neither side had obtained everything it originally wanted. Both had secured an agreement that addressed their priorities. Their willingness to explore alternatives had turned a disagreement into a practical compromise.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "What was the retailer buying?",
+        "answer": "Chairs",
+        "options": [
+          "Chairs",
+          "Computers",
+          "Clothing"
+        ],
+        "why": "The proposed larger order consisted of chairs."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why was the initial offer rejected?",
+        "answer": "Small orders involved relatively high production costs.",
+        "options": [
+          "Small orders involved relatively high production costs.",
+          "The supplier had sold its machinery.",
+          "The retailer refused to buy any goods."
+        ],
+        "why": "The supplier explained the cost of a small production run."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How much did the proposed quantity increase?",
+        "answer": "It doubled.",
+        "options": [
+          "It doubled.",
+          "It tripled.",
+          "It stayed the same."
+        ],
+        "why": "They calculated a price for twice as many chairs."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why could the unit price fall?",
+        "answer": "A larger run used machinery more efficiently.",
+        "options": [
+          "A larger run used machinery more efficiently.",
+          "The chairs would be damaged.",
+          "The retailer would manufacture them."
+        ],
+        "why": "The supplier identified a production efficiency."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What financial advantage did the supplier gain?",
+        "answer": "Higher total earnings",
+        "options": [
+          "Higher total earnings",
+          "No remaining expenses",
+          "Immediate payment in full"
+        ],
+        "why": "The larger order increased total earnings."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What risk did the retailer identify?",
+        "answer": "Demand might fall.",
+        "options": [
+          "Demand might fall.",
+          "The machinery might become more efficient.",
+          "The supplier might improve quality."
+        ],
+        "why": "Unsold extra stock could become a problem."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did the retailer propose to manage stock?",
+        "answer": "Two separate deliveries",
+        "options": [
+          "Two separate deliveries",
+          "Collecting everything immediately",
+          "Canceling the order"
+        ],
+        "why": "Separate deliveries were proposed after considering stock risk."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What condition did the supplier attach?",
+        "answer": "Written confirmation of both deliveries",
+        "options": [
+          "Written confirmation of both deliveries",
+          "A new furniture design",
+          "Cash payment before discussions"
+        ],
+        "why": "Both deliveries had to be confirmed in writing."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Which negotiating approach worked best?",
+        "answer": "Examining the interests behind each offer",
+        "options": [
+          "Examining the interests behind each offer",
+          "Refusing to discuss costs",
+          "Accepting every initial demand"
+        ],
+        "why": "Identifying production costs and stock risks enabled a solution."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What can be inferred about a successful compromise?",
+        "answer": "It can benefit both sides without satisfying every initial demand.",
+        "options": [
+          "It can benefit both sides without satisfying every initial demand.",
+          "It requires one side to lose.",
+          "It removes every commercial risk."
+        ],
+        "why": "Both parties accepted an agreement despite giving up initial demands."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The retailer agreed to buy more chairs.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "The agreed quantity was doubled."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The meeting focused exclusively on unit price.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "They also discussed delivery, payment, and damaged goods."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"unit price\" mean?",
+        "answer": "Price of one item",
+        "options": [
+          "Price of one item",
+          "Total cost of the contract",
+          "Profit for an entire season"
+        ],
+        "why": "The price per chair was reduced."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"provided that\" mean?",
+        "answer": "On condition that",
+        "options": [
+          "On condition that",
+          "In spite of",
+          "As a result of"
+        ],
+        "why": "The supplier agreed on a stated condition."
+      }
+    ]
+  },
+  "53": {
+    "passage": "When fuel and transport costs increased, several small businesses in a town faced a difficult decision. Passing every additional expense on to customers might protect their margins in the short term. However, customers with limited budgets could respond by purchasing fewer goods. A family grocery shop started reviewing its monthly expenditure. Its owner discovered that frequent small deliveries cost more than fewer, larger orders. She arranged a new delivery schedule with nearby businesses and negotiated a shared transport fee. She also reduced waste by examining which products often remained unsold. These measures helped the shop delay some price increases. Nevertheless, the owner could not absorb every additional cost forever. She raised the prices of several imported products and explained the reasons to customers. Sales fell slightly at first, but regular customers continued to visit. The experience showed that price decisions depend on costs, demand, and competition. A solution that works for one business may not suit another. Business owners therefore need to monitor results and adjust their strategies.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "What caused the increase in business costs?",
+        "answer": "Higher fuel and transport costs",
+        "options": [
+          "Higher fuel and transport costs",
+          "Lower customer demand alone",
+          "A new school opening"
+        ],
+        "why": "Fuel and transport expenses rose."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What could happen if all costs were passed on?",
+        "answer": "Customers might buy fewer goods.",
+        "options": [
+          "Customers might buy fewer goods.",
+          "Transport would become free.",
+          "Every customer's income would rise."
+        ],
+        "why": "Higher prices can reduce demand."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did the grocery owner review?",
+        "answer": "Monthly expenditure",
+        "options": [
+          "Monthly expenditure",
+          "A list of school subjects",
+          "The weather forecast"
+        ],
+        "why": "She examined her expenses."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Which delivery pattern was more costly?",
+        "answer": "Frequent small deliveries",
+        "options": [
+          "Frequent small deliveries",
+          "Fewer larger orders",
+          "Shared transport"
+        ],
+        "why": "Small frequent deliveries cost more."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How did nearby businesses cooperate?",
+        "answer": "Shared a transport fee",
+        "options": [
+          "Shared a transport fee",
+          "Hired each other's customers",
+          "Combined all their shops"
+        ],
+        "why": "They negotiated shared delivery costs."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How did the owner reduce waste?",
+        "answer": "Identified products often left unsold",
+        "options": [
+          "Identified products often left unsold",
+          "Bought more of every product",
+          "Stopped recording stock"
+        ],
+        "why": "She examined which products remained unsold."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Which products became more expensive?",
+        "answer": "Several imported products",
+        "options": [
+          "Several imported products",
+          "Every local product",
+          "Only free samples"
+        ],
+        "why": "She raised some imported product prices."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What happened to sales initially?",
+        "answer": "They fell slightly.",
+        "options": [
+          "They fell slightly.",
+          "They doubled immediately.",
+          "They remained exactly equal."
+        ],
+        "why": "Sales declined slightly after the increases."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why did the owner explain the price changes?",
+        "answer": "To help customers understand the reasons",
+        "options": [
+          "To help customers understand the reasons",
+          "To claim transport was cheaper",
+          "To avoid making any decisions"
+        ],
+        "why": "Explaining the reasons supported customer understanding."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Which conclusion is best supported?",
+        "answer": "Businesses must assess their particular circumstances.",
+        "options": [
+          "Businesses must assess their particular circumstances.",
+          "Every business should make identical price changes.",
+          "Costs are the only relevant factor."
+        ],
+        "why": "The passage emphasizes costs, demand, competition, and different situations."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The owner reduced unnecessary expenditure before raising some prices.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "She first changed deliveries and reduced waste."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The shop absorbed every additional expense permanently.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "She eventually raised some prices."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"margins\" refer to?",
+        "answer": "The difference between sales revenue and related costs",
+        "options": [
+          "The difference between sales revenue and related costs",
+          "The size of a shop's shelves",
+          "The number of suppliers"
+        ],
+        "why": "It concerns earnings relative to costs."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"absorb\" mean here?",
+        "answer": "Cover a cost without passing it on",
+        "options": [
+          "Cover a cost without passing it on",
+          "Soak up water",
+          "Remove an expense from records"
+        ],
+        "why": "The shop initially paid certain extra costs itself."
+      }
+    ]
+  },
+  "54": {
+    "passage": "A team of researchers investigated whether short classroom discussions could improve students' understanding of difficult texts. For six weeks, one teacher introduced discussion activities before reading exercises. Students first shared predictions, then explained their answers to classmates. Their final test scores were higher than their scores at the beginning of the study. The researchers welcomed the improvement but avoided claiming that their method would work in every school. The study involved only one small class, and there was no comparison group using the usual approach. Students might also have improved simply because they had received more practice. The teacher's enthusiasm could have influenced the results as well. To investigate these possibilities, the team planned a second trial in several schools. In each school, comparable groups would follow different approaches while studying the same material. The researchers also intended to collect students' comments about the lessons. They hoped these additional data would help explain the results. Their report distinguished between an encouraging observation and a conclusion supported by stronger evidence.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "What did the researchers investigate?",
+        "answer": "Pre-reading classroom discussions",
+        "options": [
+          "Pre-reading classroom discussions",
+          "Length of school holidays",
+          "Use of school uniforms"
+        ],
+        "why": "The method used discussion before reading."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How long did the first trial last?",
+        "answer": "Six weeks",
+        "options": [
+          "Six weeks",
+          "Six months",
+          "Six years"
+        ],
+        "why": "The teacher used activities for six weeks."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did students do before reading?",
+        "answer": "Shared predictions",
+        "options": [
+          "Shared predictions",
+          "Memorized final test answers",
+          "Changed their teachers"
+        ],
+        "why": "Students predicted and discussed answers."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What happened to final scores?",
+        "answer": "They improved.",
+        "options": [
+          "They improved.",
+          "They all fell.",
+          "They were never recorded."
+        ],
+        "why": "The final scores were higher than initial ones."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What major limitation affected the study?",
+        "answer": "Only one small class was involved.",
+        "options": [
+          "Only one small class was involved.",
+          "Every school in the country participated.",
+          "There were too many comparison groups."
+        ],
+        "why": "The sample was limited."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What was absent from the study?",
+        "answer": "A comparison group",
+        "options": [
+          "A comparison group",
+          "Reading exercises",
+          "A teacher"
+        ],
+        "why": "The report notes no usual-method comparison group."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Which alternative explanation did researchers suggest?",
+        "answer": "Additional practice may have helped.",
+        "options": [
+          "Additional practice may have helped.",
+          "Students had stopped attending lessons.",
+          "All texts were removed."
+        ],
+        "why": "More practice could account for improvement."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What will the next trial involve?",
+        "answer": "Comparable groups across several schools",
+        "options": [
+          "Comparable groups across several schools",
+          "Only the original teacher at home",
+          "An exam without instruction"
+        ],
+        "why": "The researchers planned more schools and different approaches."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why collect comments from students?",
+        "answer": "To better understand how the lessons worked",
+        "options": [
+          "To better understand how the lessons worked",
+          "To replace every test score",
+          "To choose a different subject"
+        ],
+        "why": "Comments could help explain results."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Which statement reflects the researchers' caution?",
+        "answer": "Higher scores do not establish that discussion caused the improvement.",
+        "options": [
+          "Higher scores do not establish that discussion caused the improvement.",
+          "Every student learned nothing.",
+          "All methods produce identical results."
+        ],
+        "why": "Other factors were not ruled out."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The first study produced an encouraging result.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "Scores rose."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The researchers claimed their method was proven effective everywhere.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "They explicitly avoided that claim."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"trial\" mean here?",
+        "answer": "A test of a teaching method",
+        "options": [
+          "A test of a teaching method",
+          "A court hearing",
+          "A school vacation"
+        ],
+        "why": "It means an organized investigation."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"comparable\" mean?",
+        "answer": "Similar enough to be meaningfully compared",
+        "options": [
+          "Similar enough to be meaningfully compared",
+          "Exactly identical in every detail",
+          "Unable to be measured"
+        ],
+        "why": "The groups should be similar for evaluation."
+      }
+    ]
+  },
+  "55": {
+    "passage": "A recruitment company introduced an automated tool that recommended job applicants to employers. Initially, the company emphasized how quickly it could process large numbers of applications. However, some users questioned whether the recommendations were fair. Several candidates with relevant experience had received unexpectedly low scores. The company investigated and discovered that the tool placed considerable weight on previous job titles. This disadvantaged applicants whose responsibilities were similar but whose official titles differed. The company published an explanation of its selection criteria and invited independent specialists to review its system. It also introduced a way for applicants to request a human assessment. The new approach required more staff time, yet the company considered this necessary to improve accountability. Its developers adjusted the weighting of certain criteria and planned to monitor the effects. Managers warned that publishing criteria alone would not guarantee fairness. Employers still needed to consider individual circumstances and avoid treating numerical scores as final judgments. The company learned that efficiency and responsible decision-making must be evaluated together.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "What did the automated tool recommend?",
+        "answer": "Job applicants",
+        "options": [
+          "Job applicants",
+          "New offices",
+          "Course textbooks"
+        ],
+        "why": "It recommended applicants to employers."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What advantage did the company initially emphasize?",
+        "answer": "Processing applications quickly",
+        "options": [
+          "Processing applications quickly",
+          "Guaranteed fairness",
+          "Lower salaries"
+        ],
+        "why": "The tool's speed was highlighted."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What concerned users?",
+        "answer": "Fairness of recommendations",
+        "options": [
+          "Fairness of recommendations",
+          "Size of the office",
+          "Length of job advertisements"
+        ],
+        "why": "Users questioned fairness."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Which factor received too much weight?",
+        "answer": "Previous job titles",
+        "options": [
+          "Previous job titles",
+          "Applicants' shoe sizes",
+          "Interview room locations"
+        ],
+        "why": "The tool emphasized official titles."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Who might be disadvantaged?",
+        "answer": "People with similar duties but different titles",
+        "options": [
+          "People with similar duties but different titles",
+          "People with larger offices",
+          "People who owned the company"
+        ],
+        "why": "Different titles could conceal relevant experience."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did the company publish?",
+        "answer": "An explanation of selection criteria",
+        "options": [
+          "An explanation of selection criteria",
+          "A list of applicants' passwords",
+          "A marketing budget"
+        ],
+        "why": "It explained its criteria."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Who was invited to review the system?",
+        "answer": "Independent specialists",
+        "options": [
+          "Independent specialists",
+          "Only unsuccessful applicants",
+          "No outside reviewers"
+        ],
+        "why": "The company sought independent review."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What new option did applicants receive?",
+        "answer": "Request a human assessment",
+        "options": [
+          "Request a human assessment",
+          "Automatically receive a job",
+          "Choose their own scores"
+        ],
+        "why": "Applicants could ask for human evaluation."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why did the company accept extra staff time?",
+        "answer": "To improve accountability",
+        "options": [
+          "To improve accountability",
+          "To eliminate all interviews",
+          "To conceal decision rules"
+        ],
+        "why": "Human assessment increased accountability."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What is the main conclusion?",
+        "answer": "Speed must be balanced with responsible assessment.",
+        "options": [
+          "Speed must be balanced with responsible assessment.",
+          "Automated decisions should never be questioned.",
+          "Publishing rules ensures perfect fairness."
+        ],
+        "why": "The company recognized a need for both efficiency and oversight."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The developers adjusted some criterion weights.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "They revised the weighting."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Managers believed numerical scores should always be final.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "They warned against treating scores as final judgments."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"criteria\" mean?",
+        "answer": "Standards used to make judgments",
+        "options": [
+          "Standards used to make judgments",
+          "People who apply for jobs",
+          "Payments to employees"
+        ],
+        "why": "Selection criteria are decision standards."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"accountability\" mean here?",
+        "answer": "Being answerable for decisions",
+        "options": [
+          "Being answerable for decisions",
+          "Hiding the basis of decisions",
+          "Increasing application speed"
+        ],
+        "why": "The company wanted decisions to be reviewable."
+      }
+    ]
+  },
+  "56": {
+    "passage": "Two neighboring countries depended on the same river for farms, drinking water, and electricity production. During a dry season, each government accused the other of using more water than expected. Officials held several meetings, but their negotiations made little progress because they disagreed about the available data. Both countries eventually invited a neutral mediator to help organize the discussions. The mediator avoided proposing an immediate division of water. Instead, specialists from both sides would measure the river together. They agreed to use common methods and publish monthly measurements. Representatives also established a procedure for reporting unexpected changes in water levels. This arrangement did not resolve every dispute about future access. Nevertheless, it made discussions less dependent on conflicting estimates. Each country could examine the information collected by the joint team. The mediator emphasized that a technical agreement was not a substitute for political negotiations. It was a starting point for building trust. The governments agreed to meet again after reviewing the first six months of measurements.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "What resource was disputed?",
+        "answer": "River water",
+        "options": [
+          "River water",
+          "Airports",
+          "Oil reserves"
+        ],
+        "why": "Both countries relied on the river."
+      },
+      {
+        "kind": "detail",
+        "prompt": "When did the dispute intensify?",
+        "answer": "During a dry season",
+        "options": [
+          "During a dry season",
+          "During a festival",
+          "After a heavy snowfall"
+        ],
+        "why": "Reduced water during a dry period increased tension."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why did early negotiations stall?",
+        "answer": "Officials disagreed about the data.",
+        "options": [
+          "Officials disagreed about the data.",
+          "Neither country used water.",
+          "The river had disappeared permanently."
+        ],
+        "why": "Conflicting data prevented progress."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Who helped organize discussions?",
+        "answer": "A neutral mediator",
+        "options": [
+          "A neutral mediator",
+          "A private shop owner",
+          "A sports referee"
+        ],
+        "why": "A mediator was invited."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did the mediator initially suggest?",
+        "answer": "Joint river measurements",
+        "options": [
+          "Joint river measurements",
+          "Immediate permanent division of all water",
+          "Closing both farms"
+        ],
+        "why": "Joint measurement was proposed first."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How often would measurements be published?",
+        "answer": "Monthly",
+        "options": [
+          "Monthly",
+          "Daily for one week",
+          "Every ten years"
+        ],
+        "why": "They agreed on monthly publication."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What reporting procedure did they establish?",
+        "answer": "Reporting unexpected changes in water levels",
+        "options": [
+          "Reporting unexpected changes in water levels",
+          "Reporting school results",
+          "Reporting tourist arrivals"
+        ],
+        "why": "They agreed to communicate unexpected water changes."
+      },
+      {
+        "kind": "detail",
+        "prompt": "When would governments meet again?",
+        "answer": "After six months of measurements",
+        "options": [
+          "After six months of measurements",
+          "After the first measurement only",
+          "Never again"
+        ],
+        "why": "They planned to review six months of data."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How could the agreement improve negotiations?",
+        "answer": "It supplied shared evidence.",
+        "options": [
+          "It supplied shared evidence.",
+          "It eliminated the need for discussion.",
+          "It proved one country was always right."
+        ],
+        "why": "Common measurements reduced conflicting estimates."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Which principle best reflects the mediator's approach?",
+        "answer": "Build trust through practical cooperation.",
+        "options": [
+          "Build trust through practical cooperation.",
+          "Settle all political disagreements before collecting data.",
+          "Avoid sharing evidence."
+        ],
+        "why": "The arrangement offered a foundation for future talks."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Both countries agreed to common measurement methods.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "They established joint methods."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The technical agreement resolved every issue about water access.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "Political disagreements remained."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"neutral\" mean here?",
+        "answer": "Not supporting either side",
+        "options": [
+          "Not supporting either side",
+          "Uninterested in all facts",
+          "Controlled by one government"
+        ],
+        "why": "The mediator was independent of the opposing sides."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"substitute\" mean?",
+        "answer": "A replacement",
+        "options": [
+          "A replacement",
+          "An additional dispute",
+          "A measurement tool"
+        ],
+        "why": "The technical agreement could not replace negotiations."
+      }
+    ]
+  },
+  "57": {
+    "passage": "After receiving a disappointing exam result, a university student named Mira concluded that she was simply bad at mathematics. She had spent many hours reading her notes, yet unfamiliar questions made her feel completely unprepared. Her tutor asked her to examine the mistakes rather than immediately judge her ability. Together, they discovered that Mira understood formulas when she recognized the examples. She struggled when the questions appeared in a different form. The tutor suggested practicing unfamiliar problems and explaining each step aloud. Mira began keeping a record of the types of errors she made. This helped her distinguish calculation mistakes from misunderstandings of a concept. During the following month, she noticed gradual improvement, although some problems remained difficult. Her tutor praised the specific strategies that had helped rather than describing her as naturally talented. Mira began to see feedback as useful information instead of a judgment of her worth. Her experience did not suggest that effort guarantees every desired result. It demonstrated how a revised approach can make practice more productive.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "What conclusion did Mira initially draw?",
+        "answer": "She lacked mathematical ability.",
+        "options": [
+          "She lacked mathematical ability.",
+          "Her tutor was absent.",
+          "Every student had failed."
+        ],
+        "why": "She interpreted one result as evidence of low ability."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How had Mira studied before the exam?",
+        "answer": "By reading her notes",
+        "options": [
+          "By reading her notes",
+          "By teaching other classes",
+          "By avoiding all practice"
+        ],
+        "why": "She spent hours reading notes."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What especially caused difficulty?",
+        "answer": "Unfamiliar question forms",
+        "options": [
+          "Unfamiliar question forms",
+          "Recognizing familiar examples",
+          "Writing her name"
+        ],
+        "why": "Questions in different forms were harder."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did the tutor examine with Mira?",
+        "answer": "Her mistakes",
+        "options": [
+          "Her mistakes",
+          "Her financial records",
+          "Her classmates' marks"
+        ],
+        "why": "They analyzed errors."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What new practice did the tutor recommend?",
+        "answer": "Unfamiliar problems with steps explained aloud",
+        "options": [
+          "Unfamiliar problems with steps explained aloud",
+          "Memorizing answers without explanation",
+          "Repeating easy questions only"
+        ],
+        "why": "She encouraged varied practice and explanation."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why did Mira keep an error record?",
+        "answer": "To distinguish different kinds of mistakes",
+        "options": [
+          "To distinguish different kinds of mistakes",
+          "To avoid looking at mistakes",
+          "To list successful classmates"
+        ],
+        "why": "Her records separated calculations from concept errors."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What happened over the next month?",
+        "answer": "Gradual improvement",
+        "options": [
+          "Gradual improvement",
+          "Immediate mastery of every topic",
+          "No further practice"
+        ],
+        "why": "She improved while some difficulties remained."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did the tutor praise?",
+        "answer": "Helpful strategies",
+        "options": [
+          "Helpful strategies",
+          "Natural talent alone",
+          "High marks without effort"
+        ],
+        "why": "The tutor focused on strategies."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How did Mira's understanding of feedback change?",
+        "answer": "She saw it as information for improvement.",
+        "options": [
+          "She saw it as information for improvement.",
+          "She viewed it as proof of personal failure.",
+          "She decided to ignore it."
+        ],
+        "why": "Feedback became useful information."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Which conclusion avoids an unsupported claim?",
+        "answer": "Changing learning strategies may help improve performance.",
+        "options": [
+          "Changing learning strategies may help improve performance.",
+          "Effort always guarantees perfect scores.",
+          "A disappointing score defines someone's ability."
+        ],
+        "why": "The passage emphasizes productive strategies without guarantees."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Mira understood formulas in familiar examples.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "She recognized and understood those examples."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "All mathematical problems became easy within a month.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "Some remained difficult."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"concept\" mean here?",
+        "answer": "An underlying idea or principle",
+        "options": [
+          "An underlying idea or principle",
+          "A numerical mark",
+          "A personal insult"
+        ],
+        "why": "Conceptual mistakes concern understanding an idea."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"gradual\" mean?",
+        "answer": "Happening little by little",
+        "options": [
+          "Happening little by little",
+          "Occurring all at once",
+          "Never occurring"
+        ],
+        "why": "Improvement developed over time."
+      }
+    ]
+  },
+  "58": {
+    "passage": "A university student was writing an essay about whether remote work improves employee productivity. Her first draft argued that employees always achieved more when working from home. She supported this claim with examples of people who avoided long journeys to the office. During a research workshop, her instructor asked her to examine evidence that challenged the argument. The student found studies reporting different outcomes across occupations and working environments. Some workers benefited from fewer interruptions, whereas others struggled to communicate with colleagues. She also discovered that productivity had been measured differently in different studies. One measured completed tasks, while another relied on employees' own reports. The student revised her argument to acknowledge these limitations. Rather than making a universal claim, she explained the conditions under which remote work might be beneficial. She reorganized her paragraphs around evidence instead of personal opinions. Her revised essay included a counterargument and responded to it directly. The instructor noted that a narrower claim could be more convincing than a broad one.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "What was the essay's original subject?",
+        "answer": "Remote work and productivity",
+        "options": [
+          "Remote work and productivity",
+          "School transportation",
+          "Living abroad"
+        ],
+        "why": "The essay considered work from home."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did the first draft claim?",
+        "answer": "People always achieved more at home.",
+        "options": [
+          "People always achieved more at home.",
+          "Remote workers never achieved anything.",
+          "Work location made no difference at all."
+        ],
+        "why": "The first argument was universal."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What evidence did the student initially use?",
+        "answer": "Saved commuting time",
+        "options": [
+          "Saved commuting time",
+          "Changes in school exams",
+          "Lower food prices"
+        ],
+        "why": "She used examples of avoided journeys."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did the instructor ask her to investigate?",
+        "answer": "Evidence challenging her argument",
+        "options": [
+          "Evidence challenging her argument",
+          "Only sources supporting her opinion",
+          "Unrelated historical events"
+        ],
+        "why": "She was asked to consider opposing evidence."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What variation did the studies show?",
+        "answer": "Outcomes differed by occupation and conditions.",
+        "options": [
+          "Outcomes differed by occupation and conditions.",
+          "Every occupation had identical outcomes.",
+          "All employees worked from the same room."
+        ],
+        "why": "Results varied across work situations."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What problem affected comparing studies?",
+        "answer": "Different ways of measuring productivity",
+        "options": [
+          "Different ways of measuring productivity",
+          "Identical sample sizes",
+          "No research on employees"
+        ],
+        "why": "Studies measured productivity differently."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How did one study measure productivity?",
+        "answer": "Completed tasks",
+        "options": [
+          "Completed tasks",
+          "Distance to the university",
+          "Number of holidays"
+        ],
+        "why": "One measured task completion."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did she include in the revision?",
+        "answer": "A counterargument and response",
+        "options": [
+          "A counterargument and response",
+          "Only her original examples",
+          "An unrelated biography"
+        ],
+        "why": "She addressed opposing arguments."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why was the revised claim more convincing?",
+        "answer": "It matched the limits of the evidence.",
+        "options": [
+          "It matched the limits of the evidence.",
+          "It was more extreme.",
+          "It ignored conflicting findings."
+        ],
+        "why": "She made a qualified claim based on available findings."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Which principle of academic writing is illustrated?",
+        "answer": "Qualify claims and consider competing evidence.",
+        "options": [
+          "Qualify claims and consider competing evidence.",
+          "Avoid discussing limitations.",
+          "A broad claim is always stronger."
+        ],
+        "why": "Her reasoning became more credible after revision."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Some workers struggled with communication while working remotely.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "The student found such evidence."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The revised essay maintained that remote work benefits every employee.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "She narrowed her claim to certain conditions."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"universal\" mean here?",
+        "answer": "Claimed to apply in every case",
+        "options": [
+          "Claimed to apply in every case",
+          "Relevant to only one person",
+          "Based on a single measurement"
+        ],
+        "why": "Her original claim applied to all employees."
+      },
+      {
+        "kind": "word",
+        "prompt": "What is a \"counterargument\"?",
+        "answer": "Reasoning against an existing claim",
+        "options": [
+          "Reasoning against an existing claim",
+          "A repeated supporting example",
+          "A numerical result without context"
+        ],
+        "why": "The revised essay considered an opposing case."
+      }
+    ]
+  },
+  "59": {
+    "passage": "A regional newspaper published an article reporting a significant rise in local unemployment. A reader contacted the editor after noticing that the figures came from a neighboring region. The journalist checked the original statistical report and confirmed the error. Although the article accurately quoted the numbers, it attributed them to the wrong area. The editor decided to correct both the headline and the text immediately. The newspaper added a visible note explaining what had changed and when. It also shared the correction through the same social media account that had promoted the original article. Some staff members feared that drawing attention to the mistake would damage the newspaper's reputation. The editor argued that hiding it would create a greater risk to readers' trust. The newsroom introduced a checklist requiring reporters to verify dates, locations, and definitions before publishing statistical claims. A second journalist would check important figures independently. The error reminded the team that accurate numbers alone do not make a report accurate. Context is equally important.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "What did the original article report?",
+        "answer": "A rise in local unemployment",
+        "options": [
+          "A rise in local unemployment",
+          "A fall in food prices",
+          "A new transport system"
+        ],
+        "why": "The headline concerned unemployment."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Who first identified the problem?",
+        "answer": "A reader",
+        "options": [
+          "A reader",
+          "The newspaper owner",
+          "A government minister"
+        ],
+        "why": "A reader contacted the editor."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Where did the figures actually come from?",
+        "answer": "A neighboring region",
+        "options": [
+          "A neighboring region",
+          "The newspaper's office",
+          "A foreign airport"
+        ],
+        "why": "The data described another region."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did the journalist do after the complaint?",
+        "answer": "Checked the original statistical report",
+        "options": [
+          "Checked the original statistical report",
+          "Deleted all source documents",
+          "Ignored the reader"
+        ],
+        "why": "The source confirmed the error."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Which parts of the article were corrected?",
+        "answer": "Both headline and text",
+        "options": [
+          "Both headline and text",
+          "Only the font",
+          "Only the journalist's name"
+        ],
+        "why": "The editor corrected both."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Where else did the newspaper share the correction?",
+        "answer": "Its original promotional social media account",
+        "options": [
+          "Its original promotional social media account",
+          "A private notebook",
+          "A different newspaper"
+        ],
+        "why": "It used the same account."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did some staff fear?",
+        "answer": "Damage to the newspaper's reputation",
+        "options": [
+          "Damage to the newspaper's reputation",
+          "More accurate statistics",
+          "A shortage of readers' comments"
+        ],
+        "why": "They feared public attention to the error."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What new checking procedure was introduced?",
+        "answer": "An independent second review of important figures",
+        "options": [
+          "An independent second review of important figures",
+          "Automatic publication without reviewing",
+          "A ban on statistical reports"
+        ],
+        "why": "Besides the checklist, another journalist would verify figures."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why did the editor insist on an open correction?",
+        "answer": "Concealment could harm trust more.",
+        "options": [
+          "Concealment could harm trust more.",
+          "The original numbers were invented.",
+          "The editor wanted fewer accurate articles."
+        ],
+        "why": "The editor prioritized transparency."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Which lesson follows from the mistake?",
+        "answer": "Accurate figures need accurate context.",
+        "options": [
+          "Accurate figures need accurate context.",
+          "All figures should be removed from journalism.",
+          "Readers should never contact editors."
+        ],
+        "why": "The numbers themselves were correct but misattributed."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The correction included an explanation of what had changed.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "The visible note explained changes and timing."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The newspaper replaced the article without acknowledging the error.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "It published a visible correction."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"attributed\" mean?",
+        "answer": "Assigned to a particular source or place",
+        "options": [
+          "Assigned to a particular source or place",
+          "Deleted from a publication",
+          "Calculated incorrectly"
+        ],
+        "why": "The figures were assigned to the wrong region."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"reputation\" mean?",
+        "answer": "The general opinion others have of an organization",
+        "options": [
+          "The general opinion others have of an organization",
+          "The number of published pages",
+          "The price of a subscription"
+        ],
+        "why": "Staff worried about public perception."
+      }
+    ]
+  },
+  "60": {
+    "passage": "A city council introduced a transport scheme intended to make daily travel cleaner and more convenient. The first stage involved purchasing electric buses and improving several walking routes between residential areas and workplaces. Officials resisted a proposal to replace the entire bus fleet immediately. Instead, they wanted to learn from a smaller group of vehicles operating on busy routes. They collected information about passenger numbers, operating costs, and the reliability of charging equipment. Residents were invited to describe problems with bus stops and pedestrian paths. Their comments revealed that some routes were inconvenient despite having modern vehicles. The council adjusted several timetables and added safer crossings near schools. After six months, passenger numbers had increased on some routes but remained unchanged on others. Officials decided to investigate the difference before committing more funds. They explained that purchasing new technology was only one part of improving public transport. The scheme also depended on reliable services, practical routes, and public participation. Its expansion would be based on the evidence collected.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "What was the scheme's broad purpose?",
+        "answer": "Cleaner and more convenient travel",
+        "options": [
+          "Cleaner and more convenient travel",
+          "Increased parking costs only",
+          "Construction of a new airport"
+        ],
+        "why": "The scheme aimed to improve everyday travel."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What vehicles were purchased?",
+        "answer": "Electric buses",
+        "options": [
+          "Electric buses",
+          "Diesel trucks",
+          "Private taxis"
+        ],
+        "why": "The first stage used electric buses."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Which immediate proposal did officials resist?",
+        "answer": "Replacing the entire bus fleet",
+        "options": [
+          "Replacing the entire bus fleet",
+          "Collecting passenger data",
+          "Improving walking routes"
+        ],
+        "why": "They preferred a smaller initial trial."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What data did officials collect?",
+        "answer": "Passenger numbers and operating costs",
+        "options": [
+          "Passenger numbers and operating costs",
+          "Residents' favorite films",
+          "School exam results"
+        ],
+        "why": "They tracked use, costs, and charging reliability."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did some residents report?",
+        "answer": "Inconvenient routes despite modern vehicles",
+        "options": [
+          "Inconvenient routes despite modern vehicles",
+          "Every bus stop was perfect",
+          "No one ever used the new buses"
+        ],
+        "why": "Feedback revealed route problems."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Which timetable-related change did the council make?",
+        "answer": "Adjusted several timetables",
+        "options": [
+          "Adjusted several timetables",
+          "Stopped all buses",
+          "Removed every stop"
+        ],
+        "why": "The council revised schedules."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What was added near schools?",
+        "answer": "Safer crossings",
+        "options": [
+          "Safer crossings",
+          "New airports",
+          "Vehicle factories"
+        ],
+        "why": "Crossings were improved."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How did passenger numbers change across routes?",
+        "answer": "Increased on some but not others",
+        "options": [
+          "Increased on some but not others",
+          "Increased equally everywhere",
+          "Fell everywhere"
+        ],
+        "why": "Results differed between routes."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why investigate before investing more?",
+        "answer": "To understand the uneven results",
+        "options": [
+          "To understand the uneven results",
+          "To ignore residents' needs",
+          "To avoid ever improving transport"
+        ],
+        "why": "Officials wanted evidence before expansion."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What broader lesson emerges?",
+        "answer": "Technology must work alongside service design and feedback.",
+        "options": [
+          "Technology must work alongside service design and feedback.",
+          "Modern vehicles alone guarantee success.",
+          "Transport demand is irrelevant."
+        ],
+        "why": "The scheme depends on multiple practical factors."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The council monitored charging equipment reliability.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "Reliability was among the data collected."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The council decided to expand immediately regardless of results.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "It planned to use evidence before committing funds."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"fleet\" mean?",
+        "answer": "A group of vehicles operated together",
+        "options": [
+          "A group of vehicles operated together",
+          "A single bus stop",
+          "A walking route"
+        ],
+        "why": "The bus fleet comprises the vehicles."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"committing funds\" mean?",
+        "answer": "Agreeing to spend money",
+        "options": [
+          "Agreeing to spend money",
+          "Collecting passenger feedback",
+          "Repairing a crossing"
+        ],
+        "why": "It means allocating financial resources."
+      }
+    ]
+  },
+  "61": {
+    "passage": "A software company was preparing to launch a new service within a strict deadline. Its manager decided to give employees freedom over how they organized their tasks. However, she established clearly defined outcomes and required teams to report their progress each Friday. At first, several employees were uncertain about who should make particular decisions. The manager organized a short meeting to clarify responsibilities without prescribing every step. When one group discovered a technical problem, its members reported it early rather than trying to conceal it. Another group temporarily provided additional support, allowing the project to remain on schedule. The manager also encouraged employees to suggest improvements to the original plan. One suggestion reduced the time spent repeating routine checks. By the end of the project, employees reported that they felt trusted and understood what was expected. The service launched on time. The manager recognized that giving people independence does not mean abandoning responsibility. Clear goals, communication, and appropriate support made the flexible approach effective.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "What was the company preparing to launch?",
+        "answer": "A new service",
+        "options": [
+          "A new service",
+          "A factory building",
+          "A sports club"
+        ],
+        "why": "A software service was due to launch."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What freedom did employees receive?",
+        "answer": "How they organized tasks",
+        "options": [
+          "How they organized tasks",
+          "Whether the deadline mattered",
+          "Whether they reported problems"
+        ],
+        "why": "They controlled how tasks were organized."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did the manager clearly establish?",
+        "answer": "Expected outcomes and reporting dates",
+        "options": [
+          "Expected outcomes and reporting dates",
+          "Everyone's personal hobbies",
+          "Every individual action"
+        ],
+        "why": "She set outcomes and reporting requirements."
+      },
+      {
+        "kind": "detail",
+        "prompt": "When did teams report progress?",
+        "answer": "Each Friday",
+        "options": [
+          "Each Friday",
+          "Every month",
+          "Only after launch"
+        ],
+        "why": "Friday was the regular check-in."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What initially caused uncertainty?",
+        "answer": "Who should make certain decisions",
+        "options": [
+          "Who should make certain decisions",
+          "Whether the company existed",
+          "Where to buy food"
+        ],
+        "why": "Responsibilities were initially unclear."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How did the manager address uncertainty?",
+        "answer": "Clarified responsibilities",
+        "options": [
+          "Clarified responsibilities",
+          "Cancelled the project",
+          "Directed every minor action"
+        ],
+        "why": "She held a meeting about responsibilities."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did a group do about a technical problem?",
+        "answer": "Reported it early",
+        "options": [
+          "Reported it early",
+          "Concealed it until launch",
+          "Ignored it permanently"
+        ],
+        "why": "Early reporting enabled support."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How did another group help?",
+        "answer": "Provided temporary additional support",
+        "options": [
+          "Provided temporary additional support",
+          "Delayed the entire project",
+          "Refused to communicate"
+        ],
+        "why": "It helped maintain the schedule."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why was independence effective?",
+        "answer": "It was combined with goals and support.",
+        "options": [
+          "It was combined with goals and support.",
+          "Employees had no responsibilities.",
+          "Reporting was forbidden."
+        ],
+        "why": "Autonomy worked alongside clarity and communication."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Which leadership principle fits the story?",
+        "answer": "Trust can coexist with accountability.",
+        "options": [
+          "Trust can coexist with accountability.",
+          "Managers must control every action.",
+          "Deadlines prevent all creativity."
+        ],
+        "why": "The manager gave freedom while monitoring outcomes."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The new service launched on time.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "The team met its deadline."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The manager rejected all employee suggestions.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "She encouraged suggestions, and one saved time."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"prescribing\" mean here?",
+        "answer": "Specifying exactly what must be done",
+        "options": [
+          "Specifying exactly what must be done",
+          "Writing a medical prescription",
+          "Asking employees to leave"
+        ],
+        "why": "She avoided dictating every step."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"routine\" mean in \"routine checks\"?",
+        "answer": "Regular and repeated",
+        "options": [
+          "Regular and repeated",
+          "Unexpected and unique",
+          "Unnecessary in every situation"
+        ],
+        "why": "It describes regularly repeated checks."
+      }
+    ]
+  },
+  "62": {
+    "passage": "A retailer that sold household products was considering entering a foreign market for the first time. Its directors initially expected to use the same products and advertising that had worked at home. Before signing a distribution agreement, however, they hired a local adviser to assess the market. She examined import regulations, estimated transport costs, and interviewed several potential distributors. Her report identified differences in customer preferences and product labeling requirements. Some larger items would be particularly expensive to ship, making their prices uncompetitive. The adviser recommended introducing a limited range of smaller products first. The directors also learned that their proposed distributor had little experience outside the capital city. They revised the agreement to include specific sales targets and regular reporting. Rather than establishing a large warehouse immediately, they arranged a six-month trial through the distributor. The trial would provide information about actual demand and customer feedback. The retailer viewed the strategy as a way to limit uncertainty without abandoning its expansion plans. International growth, the directors concluded, required adaptation as well as ambition.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "What kind of products did the retailer sell?",
+        "answer": "Household products",
+        "options": [
+          "Household products",
+          "Farm machinery",
+          "University textbooks"
+        ],
+        "why": "The retailer specialized in household products."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did the directors initially expect to retain?",
+        "answer": "Their existing products and advertising",
+        "options": [
+          "Their existing products and advertising",
+          "Only their old office building",
+          "A different company's name"
+        ],
+        "why": "They planned to repeat the home-market strategy."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why did they hire a local adviser?",
+        "answer": "To assess regulations, costs, and the market",
+        "options": [
+          "To assess regulations, costs, and the market",
+          "To design new roads",
+          "To replace every employee"
+        ],
+        "why": "She investigated market conditions."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did her report identify?",
+        "answer": "Differences in preferences and labeling requirements",
+        "options": [
+          "Differences in preferences and labeling requirements",
+          "Identical conditions in every country",
+          "No need for transport"
+        ],
+        "why": "Different customer and regulatory needs appeared."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why were larger items a problem?",
+        "answer": "Shipping costs could make prices uncompetitive.",
+        "options": [
+          "Shipping costs could make prices uncompetitive.",
+          "Customers were unable to lift any products.",
+          "Large items were forbidden everywhere."
+        ],
+        "why": "Transport expenses could reduce competitiveness."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What product strategy did she recommend?",
+        "answer": "A limited range of smaller products first",
+        "options": [
+          "A limited range of smaller products first",
+          "Only the largest goods",
+          "All products immediately"
+        ],
+        "why": "She suggested a limited initial range."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What weakness did the proposed distributor have?",
+        "answer": "Limited experience outside the capital",
+        "options": [
+          "Limited experience outside the capital",
+          "Lack of any warehouse in the world",
+          "Excessive knowledge of regional markets"
+        ],
+        "why": "It lacked experience beyond the capital."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did the revised agreement include?",
+        "answer": "Sales targets and regular reporting",
+        "options": [
+          "Sales targets and regular reporting",
+          "No responsibilities for either side",
+          "An immediate permanent warehouse"
+        ],
+        "why": "They added performance expectations and reports."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why choose a six-month trial?",
+        "answer": "To learn about demand while limiting risk",
+        "options": [
+          "To learn about demand while limiting risk",
+          "To avoid collecting customer feedback",
+          "To prove that adaptation was unnecessary"
+        ],
+        "why": "A trial allowed learning before greater commitment."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What is the main message about expansion?",
+        "answer": "Adapt the strategy to local evidence.",
+        "options": [
+          "Adapt the strategy to local evidence.",
+          "Success at home guarantees foreign success.",
+          "Ambition eliminates commercial uncertainty."
+        ],
+        "why": "The directors recognized adaptation as essential."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The company postponed establishing a large warehouse.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "It chose a limited distributor trial first."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The adviser recommended immediately introducing every product.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "She advised introducing a limited range."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"uncompetitive\" mean here?",
+        "answer": "Unable to compete effectively with alternatives",
+        "options": [
+          "Unable to compete effectively with alternatives",
+          "Better priced than all competitors",
+          "Unavailable to every customer"
+        ],
+        "why": "High shipping costs could make prices too high to compete."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"adaptation\" mean?",
+        "answer": "Changing to suit new conditions",
+        "options": [
+          "Changing to suit new conditions",
+          "Repeating every existing method",
+          "Abandoning all goals"
+        ],
+        "why": "The retailer modified its strategy for a new market."
+      }
+    ]
+  },
+  "63": {
+    "passage": "A court was hearing a fictional dispute between a building contractor and a property owner. The owner claimed that work had been completed after the agreed deadline and that certain materials were unsuitable. The contractor argued that the owner had requested changes during construction. Both parties presented witnesses who remembered the events differently. The judge noticed that several statements contained dates that did not match other evidence. Instead of assuming that one witness was deliberately misleading the court, the judge requested additional documents. These included dated messages, delivery receipts, and signed records of changes to the project. The documents showed that some requests had indeed been made after the original agreement. However, they also indicated that one delivery had been unnecessarily delayed by the contractor. The judge evaluated these findings alongside the contract and testimony. The parties were given an opportunity to respond before a decision was made. The case illustrated why disagreements require examination of relevant evidence rather than reliance on the confidence of a speaker.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "What was the fictional dispute about?",
+        "answer": "Construction work",
+        "options": [
+          "Construction work",
+          "A stolen bicycle",
+          "A school admission"
+        ],
+        "why": "It involved a contractor and property owner."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did the owner complain about?",
+        "answer": "Late work and unsuitable materials",
+        "options": [
+          "Late work and unsuitable materials",
+          "Incorrect exam grades",
+          "Lost medical records"
+        ],
+        "why": "The owner raised timing and material concerns."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What was the contractor's explanation?",
+        "answer": "The owner had requested changes.",
+        "options": [
+          "The owner had requested changes.",
+          "No construction was planned.",
+          "The owner had sold the property."
+        ],
+        "why": "Additional requests could explain some delay."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What problem did the judge notice?",
+        "answer": "Some dates conflicted with other evidence.",
+        "options": [
+          "Some dates conflicted with other evidence.",
+          "All witnesses had identical memories.",
+          "No one presented a contract."
+        ],
+        "why": "Statements contained inconsistent dates."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did the judge request?",
+        "answer": "Additional documents",
+        "options": [
+          "Additional documents",
+          "A replacement building",
+          "A new contractor immediately"
+        ],
+        "why": "The judge requested documentary evidence."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Which documents were requested?",
+        "answer": "Dated messages and delivery receipts",
+        "options": [
+          "Dated messages and delivery receipts",
+          "Restaurant menus and film tickets",
+          "Unrelated school reports"
+        ],
+        "why": "The documents related to the project."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did the documents confirm about the owner?",
+        "answer": "Some requests came after the original agreement.",
+        "options": [
+          "Some requests came after the original agreement.",
+          "The owner never requested any changes.",
+          "The owner caused every delay."
+        ],
+        "why": "Additional requests were documented."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did the documents reveal about the contractor?",
+        "answer": "One delivery was unnecessarily delayed.",
+        "options": [
+          "One delivery was unnecessarily delayed.",
+          "Every delivery was early.",
+          "The contractor made no mistakes."
+        ],
+        "why": "One delay was attributed to the contractor."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why was no immediate assumption made about witnesses?",
+        "answer": "Different recollections required investigation.",
+        "options": [
+          "Different recollections required investigation.",
+          "Confident testimony always proves truth.",
+          "Written evidence was never useful."
+        ],
+        "why": "The judge sought corroborating evidence before deciding."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What principle does the case illustrate?",
+        "answer": "Assess claims using relevant evidence and responses.",
+        "options": [
+          "Assess claims using relevant evidence and responses.",
+          "Accept the most confident speaker's version.",
+          "Assume one side caused every problem."
+        ],
+        "why": "The decision involved examining evidence and hearing both sides."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The parties could respond to the findings before a decision.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "They were given an opportunity to respond."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The documents established that only the owner caused delays.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "They also indicated a contractor-caused delay."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"testimony\" mean?",
+        "answer": "Evidence given by a witness",
+        "options": [
+          "Evidence given by a witness",
+          "A building material",
+          "A payment receipt"
+        ],
+        "why": "Testimony refers to witness statements."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"unsuitable\" mean?",
+        "answer": "Not appropriate for the purpose",
+        "options": [
+          "Not appropriate for the purpose",
+          "Unusually expensive but always appropriate",
+          "Recently delivered"
+        ],
+        "why": "The owner alleged inappropriate materials."
+      }
+    ]
+  },
+  "64": {
+    "passage": "A small manufacturer began supplying metal components to an international company. Joining the global supply chain brought larger orders and allowed the factory to purchase modern equipment. Workers received additional training, and the business recruited several new employees. For the first year, the arrangement appeared highly successful. However, the factory depended heavily on a specialized material imported from one overseas producer. When transport disruptions delayed the material, local production slowed even though customer demand remained strong. The manager realized that high sales did not necessarily mean the business was secure. She researched alternative suppliers in two countries and evaluated their materials for quality and cost. She also discussed more flexible delivery arrangements with the international customer. The factory decided to keep a modest reserve of essential materials, despite the additional storage expense. These measures could not eliminate every risk, but they reduced dependence on one source. The experience showed that participating in global markets can create opportunities while exposing local businesses to distant events. Building resilience therefore became part of the factory's growth strategy.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "What did the factory supply?",
+        "answer": "Metal components",
+        "options": [
+          "Metal components",
+          "Fruit juice",
+          "School uniforms"
+        ],
+        "why": "It manufactured metal components."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did the international arrangement initially bring?",
+        "answer": "Larger orders",
+        "options": [
+          "Larger orders",
+          "Fewer customers",
+          "An immediate permanent shutdown"
+        ],
+        "why": "Orders increased."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How did workers benefit initially?",
+        "answer": "Received additional training",
+        "options": [
+          "Received additional training",
+          "Lost all responsibilities",
+          "Stopped manufacturing goods"
+        ],
+        "why": "The factory invested in training."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What material-related dependency existed?",
+        "answer": "One overseas producer supplied a specialized material.",
+        "options": [
+          "One overseas producer supplied a specialized material.",
+          "All materials came from many local suppliers.",
+          "The factory used no imported inputs."
+        ],
+        "why": "It relied heavily on one producer abroad."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What disrupted local production?",
+        "answer": "Delayed imported material",
+        "options": [
+          "Delayed imported material",
+          "A fall in local rain",
+          "Reduced demand for every product"
+        ],
+        "why": "Transport disruptions delayed an input."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did the manager research?",
+        "answer": "Alternative suppliers in two countries",
+        "options": [
+          "Alternative suppliers in two countries",
+          "New entertainment programs",
+          "Only one more customer"
+        ],
+        "why": "She looked for other supply sources."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did she evaluate about alternatives?",
+        "answer": "Quality and cost",
+        "options": [
+          "Quality and cost",
+          "The suppliers' favorite sports",
+          "Only their names"
+        ],
+        "why": "She evaluated their material quality and price."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What reserve did the factory plan?",
+        "answer": "Essential materials",
+        "options": [
+          "Essential materials",
+          "Unused office furniture",
+          "Finished products of every kind"
+        ],
+        "why": "A modest input reserve reduced vulnerability."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why accept some storage costs?",
+        "answer": "To reduce exposure to future supply delays",
+        "options": [
+          "To reduce exposure to future supply delays",
+          "To eliminate international sales",
+          "To increase dependence on one source"
+        ],
+        "why": "Keeping material in reserve supported continuity."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What is the main message?",
+        "answer": "Global opportunities also require managing global risks.",
+        "options": [
+          "Global opportunities also require managing global risks.",
+          "Global trade removes uncertainty.",
+          "Businesses should never expand beyond one customer."
+        ],
+        "why": "Expansion increased opportunity and vulnerability."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Customer demand remained strong during the disruption.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "Supply difficulties occurred despite strong demand."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The manager believed high sales guaranteed business security.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "She realized this was not guaranteed."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"resilience\" mean here?",
+        "answer": "Ability to withstand and recover from difficulties",
+        "options": [
+          "Ability to withstand and recover from difficulties",
+          "Dependence on one supplier",
+          "A rapid increase in storage costs"
+        ],
+        "why": "The factory wanted to handle disruptions better."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"modest\" mean in \"a modest reserve\"?",
+        "answer": "Limited rather than very large",
+        "options": [
+          "Limited rather than very large",
+          "Completely empty",
+          "Extremely expensive"
+        ],
+        "why": "The reserve would be moderate in size."
+      }
+    ]
+  },
+  "65": {
+    "passage": "A secondary school introduced an artificial intelligence writing assistant during a four-week classroom trial. The teachers wanted to discover whether it could help students organize ideas and improve their drafts. Students were allowed to request suggestions after preparing their own outlines. At first, many appreciated receiving immediate feedback on paragraph structure and vocabulary. However, one student noticed that the assistant had invented a quotation and attributed it to a well-known author. Another received a confident explanation of a historical event that contradicted the textbook. The teachers used these examples to discuss the difference between fluent language and reliable information. They required students to verify factual claims against trustworthy sources before including them in their work. Students also recorded which suggestions they accepted, rejected, or modified. At the end of the trial, the teachers compared original drafts with revised versions. They found useful improvements but recognized that students still needed independent judgment. The school decided to continue the trial with clearer guidance. It treated the assistant as a supporting tool rather than a replacement for thinking.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "How long was the classroom trial?",
+        "answer": "Four weeks",
+        "options": [
+          "Four weeks",
+          "Four years",
+          "Four days"
+        ],
+        "why": "The school planned a four-week trial."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did teachers hope the tool could improve?",
+        "answer": "Organization and revision of writing",
+        "options": [
+          "Organization and revision of writing",
+          "Every student's attendance",
+          "Physical classroom equipment"
+        ],
+        "why": "Their aim concerned drafts and ideas."
+      },
+      {
+        "kind": "detail",
+        "prompt": "When could students request suggestions?",
+        "answer": "After preparing their own outlines",
+        "options": [
+          "After preparing their own outlines",
+          "Before considering the topic",
+          "Only after graduation"
+        ],
+        "why": "Students created outlines first."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did one student discover?",
+        "answer": "An invented quotation attributed to an author",
+        "options": [
+          "An invented quotation attributed to an author",
+          "A lost textbook",
+          "A correct historical date only"
+        ],
+        "why": "The assistant fabricated a quotation."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What issue did another student encounter?",
+        "answer": "A historical explanation contradicted the textbook.",
+        "options": [
+          "A historical explanation contradicted the textbook.",
+          "The tool refused every writing task.",
+          "Every suggestion was a direct quotation."
+        ],
+        "why": "Another confident claim was inconsistent with the textbook."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did teachers require before using factual claims?",
+        "answer": "Verification against trustworthy sources",
+        "options": [
+          "Verification against trustworthy sources",
+          "Immediate submission",
+          "Changing every fact to an opinion"
+        ],
+        "why": "Students had to check claims."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did students record about suggestions?",
+        "answer": "Which they accepted, rejected, or modified",
+        "options": [
+          "Which they accepted, rejected, or modified",
+          "Only the assistant's name",
+          "Their passwords"
+        ],
+        "why": "They documented their choices."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did teachers compare at the end?",
+        "answer": "Original and revised drafts",
+        "options": [
+          "Original and revised drafts",
+          "School uniforms",
+          "Number of chairs"
+        ],
+        "why": "Teachers examined writing before and after revisions."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why distinguish fluent language from reliable information?",
+        "answer": "Persuasive wording can contain factual errors.",
+        "options": [
+          "Persuasive wording can contain factual errors.",
+          "Fluent writing is always wrong.",
+          "Reliable information must be poorly written."
+        ],
+        "why": "The false claims appeared confidently expressed."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Which use of the tool did the school favor?",
+        "answer": "Support independent writing and judgment.",
+        "options": [
+          "Support independent writing and judgment.",
+          "Replace the student's own thinking.",
+          "Accept every factual claim unchecked."
+        ],
+        "why": "The school treated it as support rather than a substitute."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The teachers found some useful improvements.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "They found benefits alongside limitations."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The school ended all AI use permanently after the trial.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "It continued with clearer guidance."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"contradicted\" mean?",
+        "answer": "Was inconsistent with",
+        "options": [
+          "Was inconsistent with",
+          "Confirmed exactly",
+          "Summarized briefly"
+        ],
+        "why": "The explanation conflicted with the textbook."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"independent judgment\" mean?",
+        "answer": "Evaluating something using one's own reasoning",
+        "options": [
+          "Evaluating something using one's own reasoning",
+          "Accepting any confident statement",
+          "Following every suggestion blindly"
+        ],
+        "why": "Students still needed to assess suggestions themselves."
+      }
+    ]
+  },
+  "66": {
+    "passage": "Two students were discussing whether a good intention was enough to justify a decision. One student argued that someone who aims to help others deserves considerable credit. The other suggested that intentions cannot excuse every harmful consequence. To explore the disagreement, they considered a fictional student who secretly completed part of a friend's assignment. The student intended to reduce the friend's stress, but the friend lost an opportunity to learn independently. The class discussed whether the action respected fairness and the friend's ability to make choices. Some students argued that offering guidance would have achieved the helpful intention without completing the work dishonestly. Others noted that consequences are not always predictable in advance. The teacher encouraged them to distinguish between what a person could reasonably foresee and what only became apparent afterward. By the end of the discussion, the original pair agreed that both principles and likely outcomes deserved consideration. They did not reach an identical conclusion about every possible situation. Instead, they developed a more careful way of asking ethical questions.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "What were the students debating?",
+        "answer": "Whether good intentions justify decisions",
+        "options": [
+          "Whether good intentions justify decisions",
+          "Whether exams should be longer",
+          "Which language is easiest"
+        ],
+        "why": "They considered the relationship between intention and justification."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did one student emphasize?",
+        "answer": "The desire to help others",
+        "options": [
+          "The desire to help others",
+          "The importance of winning arguments",
+          "Rejecting every moral principle"
+        ],
+        "why": "They gave credit to helpful intentions."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did the other student emphasize?",
+        "answer": "Potentially harmful consequences",
+        "options": [
+          "Potentially harmful consequences",
+          "Only the speaker's confidence",
+          "That outcomes never matter"
+        ],
+        "why": "The other argued about consequences."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did the fictional student do?",
+        "answer": "Completed part of a friend's assignment secretly",
+        "options": [
+          "Completed part of a friend's assignment secretly",
+          "Asked the friend to explain a concept",
+          "Returned a borrowed textbook"
+        ],
+        "why": "The example involved doing another person's work."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What opportunity did the friend lose?",
+        "answer": "Learning independently",
+        "options": [
+          "Learning independently",
+          "Attending a concert",
+          "Choosing a different school"
+        ],
+        "why": "The student missed a chance to learn."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Which alternative did some classmates suggest?",
+        "answer": "Offering guidance",
+        "options": [
+          "Offering guidance",
+          "Completing the entire assignment",
+          "Hiding the work forever"
+        ],
+        "why": "Guidance could help without dishonesty."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What difficulty about consequences did classmates identify?",
+        "answer": "They are not always predictable.",
+        "options": [
+          "They are not always predictable.",
+          "They are always immediately visible.",
+          "They never affect others."
+        ],
+        "why": "Some outcomes cannot be anticipated."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What distinction did the teacher encourage?",
+        "answer": "Foreseeable and later-discovered effects",
+        "options": [
+          "Foreseeable and later-discovered effects",
+          "Expensive and cheap assignments",
+          "Written and spoken words"
+        ],
+        "why": "They considered what could reasonably be foreseen."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did the pair ultimately agree on?",
+        "answer": "Both principles and likely outcomes matter.",
+        "options": [
+          "Both principles and likely outcomes matter.",
+          "Intentions alone settle every case.",
+          "Outcomes alone always determine morality."
+        ],
+        "why": "Their agreement included both considerations."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What does the discussion illustrate?",
+        "answer": "Ethical reasoning can improve without complete agreement.",
+        "options": [
+          "Ethical reasoning can improve without complete agreement.",
+          "Disagreement prevents learning.",
+          "Every question has one immediate obvious answer."
+        ],
+        "why": "They developed a more thoughtful method while retaining differences."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The example included concerns about fairness.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "The class considered fairness and choice."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The students ended with identical conclusions for every situation.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "They did not agree on every possible case."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"justify\" mean?",
+        "answer": "Give reasons that show something is acceptable",
+        "options": [
+          "Give reasons that show something is acceptable",
+          "Complete a task secretly",
+          "Predict a result exactly"
+        ],
+        "why": "The debate asked when a decision can be defended."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"foresee\" mean?",
+        "answer": "Anticipate before something happens",
+        "options": [
+          "Anticipate before something happens",
+          "Discover only after an event",
+          "Ignore intentionally"
+        ],
+        "why": "The teacher discussed reasonably predictable outcomes."
+      }
+    ]
+  },
+  "67": {
+    "passage": "A shop appeared profitable because its records showed that sales income exceeded the cost of goods and operating expenses. Nevertheless, the owner regularly struggled to pay suppliers on time. Several business customers were allowed to buy goods on credit and settle their accounts after receiving an invoice. When these customers paid late, money was not available even though sales had already been recorded. The owner began preparing a weekly cash flow forecast alongside the usual profit calculation. The forecast included expected payment dates, wages, rent, and scheduled supplier payments. It revealed several weeks when likely outgoing payments would exceed incoming cash. Instead of assuming that more sales would automatically solve the problem, the owner reviewed customer payment terms. She politely reminded customers of upcoming deadlines and agreed on clearer payment arrangements for future orders. She also planned stock purchases around the forecast. Over time, she had a clearer picture of when money would be available. The experience illustrated the difference between earning a profit and having sufficient cash to meet immediate commitments.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "Why did the shop appear profitable?",
+        "answer": "Sales income exceeded recorded expenses.",
+        "options": [
+          "Sales income exceeded recorded expenses.",
+          "Every customer paid immediately.",
+          "It had no suppliers."
+        ],
+        "why": "Its profit records showed revenue above expenses."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What problem did the owner experience?",
+        "answer": "Difficulty paying suppliers on time",
+        "options": [
+          "Difficulty paying suppliers on time",
+          "Excess cash at every moment",
+          "Lack of any sales"
+        ],
+        "why": "The shop struggled to meet payments."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How did several business customers buy goods?",
+        "answer": "On credit",
+        "options": [
+          "On credit",
+          "With immediate payment only",
+          "By exchanging furniture"
+        ],
+        "why": "They paid after receiving invoices."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why did late payment create difficulty?",
+        "answer": "Recorded sales had not yet produced available cash.",
+        "options": [
+          "Recorded sales had not yet produced available cash.",
+          "All expenses disappeared.",
+          "Customers stopped receiving invoices forever."
+        ],
+        "why": "Sales records do not guarantee immediate cash."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did the owner begin preparing?",
+        "answer": "A weekly cash flow forecast",
+        "options": [
+          "A weekly cash flow forecast",
+          "A daily weather map",
+          "A new product advertisement"
+        ],
+        "why": "She forecast actual cash movements."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Which outgoing payment was included?",
+        "answer": "Rent",
+        "options": [
+          "Rent",
+          "Future customer payments received",
+          "Unrecorded sales revenue"
+        ],
+        "why": "Rent was among her expected outflows."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did the forecast reveal?",
+        "answer": "Some weeks could have cash shortages.",
+        "options": [
+          "Some weeks could have cash shortages.",
+          "Every week had unlimited cash.",
+          "No payment dates mattered."
+        ],
+        "why": "Expected outflows exceeded incoming cash in certain weeks."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did the owner review?",
+        "answer": "Customer payment terms",
+        "options": [
+          "Customer payment terms",
+          "The shop's paint color",
+          "Her favorite products"
+        ],
+        "why": "She reviewed when customers were expected to pay."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why might increasing credit sales fail to solve the problem?",
+        "answer": "More recorded sales may still bring delayed payments.",
+        "options": [
+          "More recorded sales may still bring delayed payments.",
+          "Every new sale must create a loss.",
+          "Higher sales eliminate all expenses."
+        ],
+        "why": "Credit sales do not necessarily improve immediate cash availability."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What distinction is most important?",
+        "answer": "Profit and available cash are different measures.",
+        "options": [
+          "Profit and available cash are different measures.",
+          "Stock and rent are identical.",
+          "Customers and suppliers have identical obligations."
+        ],
+        "why": "The shop was profitable but short of available cash."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The owner planned purchases around expected cash flow.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "She used her forecast."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The owner assumed that increasing sales would automatically resolve cash shortages.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "She deliberately avoided that assumption."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"settle their accounts\" mean?",
+        "answer": "Pay the amounts owed",
+        "options": [
+          "Pay the amounts owed",
+          "Close their businesses",
+          "Change their addresses"
+        ],
+        "why": "The customers were expected to pay invoices."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"forecast\" mean here?",
+        "answer": "An estimate of future cash movements",
+        "options": [
+          "An estimate of future cash movements",
+          "A record of only past events",
+          "A guarantee that payments arrive"
+        ],
+        "why": "A forecast estimates expected future amounts and timing."
+      }
+    ]
+  },
+  "68": {
+    "passage": "An environmental researcher was invited to give a presentation to an audience unfamiliar with her field. Her initial slides contained dense paragraphs, technical terms, and several complicated charts. During a rehearsal, a colleague asked her to explain the single message that listeners should remember. The researcher realized that she had included too much information for the fifteen-minute session. She removed unnecessary slides and replaced one complex chart with a simpler comparison. She also prepared a brief example of how her findings related to everyday life. Rather than memorizing every sentence, she practiced the order of the main ideas and timed each section. During the actual talk, she paused after important points to give listeners time to reflect. When asked a difficult question, she acknowledged the limits of her research instead of pretending to know the answer. Afterward, several participants accurately summarized her main argument. The experience taught her that effective public speaking requires attention to the audience rather than simply displaying knowledge. Careful selection of information can make a message more memorable.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "Who was the speaker?",
+        "answer": "An environmental researcher",
+        "options": [
+          "An environmental researcher",
+          "A sports coach",
+          "A hotel manager"
+        ],
+        "why": "She worked in environmental research."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What was difficult about her first slides?",
+        "answer": "They were dense and technical.",
+        "options": [
+          "They were dense and technical.",
+          "They contained no information.",
+          "They were written for children only."
+        ],
+        "why": "Slides included dense text and complicated charts."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did her colleague ask about?",
+        "answer": "The single message listeners should remember",
+        "options": [
+          "The single message listeners should remember",
+          "The cost of the room",
+          "Her choice of clothes"
+        ],
+        "why": "The colleague focused on the main idea."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How long was the presentation?",
+        "answer": "Fifteen minutes",
+        "options": [
+          "Fifteen minutes",
+          "Fifty minutes",
+          "Two hours"
+        ],
+        "why": "The session was limited to fifteen minutes."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How did she change a complicated chart?",
+        "answer": "Replaced it with a simpler comparison",
+        "options": [
+          "Replaced it with a simpler comparison",
+          "Added several more complicated charts",
+          "Deleted every piece of evidence"
+        ],
+        "why": "She simplified one visual."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How did she prepare instead of memorizing every sentence?",
+        "answer": "Practiced and timed the main ideas",
+        "options": [
+          "Practiced and timed the main ideas",
+          "Stopped rehearsal entirely",
+          "Asked someone else to speak"
+        ],
+        "why": "She practiced a structured sequence."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why did she pause after key points?",
+        "answer": "To give listeners time to reflect",
+        "options": [
+          "To give listeners time to reflect",
+          "To end the presentation early",
+          "To hide her main message"
+        ],
+        "why": "Pauses supported reflection."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How did she respond to a difficult question?",
+        "answer": "Acknowledged the limits of her research",
+        "options": [
+          "Acknowledged the limits of her research",
+          "Invented an answer",
+          "Refused to speak to anyone"
+        ],
+        "why": "She recognized what she could not establish."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What evidence suggests her message was understood?",
+        "answer": "Several attendees summarized the argument accurately.",
+        "options": [
+          "Several attendees summarized the argument accurately.",
+          "Every slide contained more words than before.",
+          "The meeting lasted three hours."
+        ],
+        "why": "Audience members could restate the main point."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Which principle best summarizes the passage?",
+        "answer": "Adapt content and delivery to the audience.",
+        "options": [
+          "Adapt content and delivery to the audience.",
+          "Include all technical details regardless of time.",
+          "Memorize every sentence and avoid pauses."
+        ],
+        "why": "She selected information and presented it accessibly."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "She prepared an everyday example of her findings.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "The example helped the audience relate to the research."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "She claimed to know the answer to every question.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "She acknowledged limitations."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"dense\" mean here?",
+        "answer": "Packed with information",
+        "options": [
+          "Packed with information",
+          "Completely empty",
+          "Light in weight"
+        ],
+        "why": "The initial slides contained too much information."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"acknowledged\" mean?",
+        "answer": "Admitted or recognized",
+        "options": [
+          "Admitted or recognized",
+          "Covered up",
+          "Proved false"
+        ],
+        "why": "She openly recognized the limits of her research."
+      }
+    ]
+  },
+  "69": {
+    "passage": "A community center introduced free evening courses in computer skills and basic English. The organizers expected high attendance because many residents had expressed interest during an earlier survey. However, several classes had unexpectedly low enrollment. The center contacted people who had shown interest but had not registered. It discovered that residents in a nearby neighborhood could not reliably travel home after classes. The last public bus left before the lessons ended, and private transport was too expensive for some families. Rather than concluding that residents lacked motivation, the organizers investigated ways to remove the barrier. They arranged shared transport with a local organization and moved one class to an earlier time. They also advertised these changes through neighborhood groups rather than relying only on online announcements. Enrollment increased over the following month, particularly among residents from the affected area. The center continued collecting feedback because transport was not the only obstacle. Some participants also needed flexibility around work or family commitments. The organizers learned that offering a service does not automatically make it accessible.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "What courses were offered?",
+        "answer": "Computer skills and basic English",
+        "options": [
+          "Computer skills and basic English",
+          "Advanced surgery and engineering",
+          "Cooking and swimming"
+        ],
+        "why": "The center offered two kinds of evening course."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why did organizers expect high attendance?",
+        "answer": "Residents had expressed interest in a survey.",
+        "options": [
+          "Residents had expressed interest in a survey.",
+          "Every resident had already enrolled.",
+          "No other activities existed."
+        ],
+        "why": "The earlier survey suggested demand."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What unexpected problem appeared?",
+        "answer": "Low enrollment in several classes",
+        "options": [
+          "Low enrollment in several classes",
+          "All classes were overfilled",
+          "The center had no teachers"
+        ],
+        "why": "The number registering was lower than expected."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How did organizers investigate?",
+        "answer": "Contacted interested people who had not registered",
+        "options": [
+          "Contacted interested people who had not registered",
+          "Stopped all classes immediately",
+          "Counted only existing students' grades"
+        ],
+        "why": "They asked nonparticipants about difficulties."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What transport problem existed?",
+        "answer": "The last bus left before class ended.",
+        "options": [
+          "The last bus left before class ended.",
+          "Buses arrived too early in the morning.",
+          "All buses were free but unpopular."
+        ],
+        "why": "Residents could not reliably travel home."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What solution did the center arrange?",
+        "answer": "Shared transport",
+        "options": [
+          "Shared transport",
+          "More expensive private taxis",
+          "A new compulsory class"
+        ],
+        "why": "Shared transport addressed the barrier."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What scheduling change did they make?",
+        "answer": "Moved one class earlier",
+        "options": [
+          "Moved one class earlier",
+          "Moved all classes to midnight",
+          "Canceled daytime activities"
+        ],
+        "why": "One course was rescheduled."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How did organizers communicate the changes?",
+        "answer": "Through neighborhood groups",
+        "options": [
+          "Through neighborhood groups",
+          "Only a distant newspaper",
+          "Only private conversations with teachers"
+        ],
+        "why": "They went beyond online announcements."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why continue collecting feedback?",
+        "answer": "Other barriers could still prevent participation.",
+        "options": [
+          "Other barriers could still prevent participation.",
+          "Every problem had been solved.",
+          "They wanted to discourage new applicants."
+        ],
+        "why": "Work and family commitments still affected access."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What principle does the experience demonstrate?",
+        "answer": "Availability and accessibility are not the same.",
+        "options": [
+          "Availability and accessibility are not the same.",
+          "Low attendance always means low interest.",
+          "Offering a free service removes every barrier."
+        ],
+        "why": "Transport and scheduling prevented interested people from attending."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Enrollment grew in the following month.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "More residents registered after changes."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The organizers assumed that lack of motivation explained low participation.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "They investigated barriers instead."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"enrollment\" mean?",
+        "answer": "Registration to take part",
+        "options": [
+          "Registration to take part",
+          "Completion of every course",
+          "The number of teachers absent"
+        ],
+        "why": "It refers to signing up."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"barrier\" mean here?",
+        "answer": "Something that prevents participation",
+        "options": [
+          "Something that prevents participation",
+          "A new learning opportunity",
+          "A classroom table"
+        ],
+        "why": "Transport and scheduling were obstacles."
+      }
+    ]
+  },
+  "70": {
+    "passage": "A translator named Leila had worked for several years with international visitors and business clients. She enjoyed communicating across cultures but wanted to move into project coordination. Initially, she believed that starting a different career meant leaving all her previous experience behind. A career adviser helped her examine the responsibilities she had already handled. Leila realized that she regularly organized meetings, resolved misunderstandings, managed deadlines, and explained complex information clearly. These were skills that could be transferred to a coordination role. She compared several job descriptions and identified gaps in her experience, particularly in project planning software. She completed a short practical course and volunteered to coordinate a small community event. The experience allowed her to prepare concrete examples of scheduling, teamwork, and problem-solving for interviews. When describing her achievements, she explained what she had done and what results had followed. Although she did not receive an offer from her first interview, she requested feedback and revised her application. Her approach made the career change feel like a manageable process rather than a complete restart.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "What was Leila's existing profession?",
+        "answer": "Translator",
+        "options": [
+          "Translator",
+          "Engineer",
+          "Doctor"
+        ],
+        "why": "She had experience translating."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What new role did she want?",
+        "answer": "Project coordination",
+        "options": [
+          "Project coordination",
+          "Professional sport",
+          "Restaurant cooking"
+        ],
+        "why": "She wanted to coordinate projects."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did she initially believe about career change?",
+        "answer": "She would leave all previous experience behind.",
+        "options": [
+          "She would leave all previous experience behind.",
+          "It required no preparation.",
+          "Every employer would offer her a job immediately."
+        ],
+        "why": "She thought a different career meant starting completely over."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How did the adviser help?",
+        "answer": "Reviewed responsibilities she had already handled",
+        "options": [
+          "Reviewed responsibilities she had already handled",
+          "Recommended hiding her experience",
+          "Selected unrelated courses"
+        ],
+        "why": "The adviser identified existing abilities."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Which existing skill was relevant?",
+        "answer": "Managing deadlines",
+        "options": [
+          "Managing deadlines",
+          "Repairing aircraft",
+          "Playing professional football"
+        ],
+        "why": "She already managed deadlines."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What gap did she identify?",
+        "answer": "Experience with project planning software",
+        "options": [
+          "Experience with project planning software",
+          "Ability to read any language",
+          "Ability to meet people"
+        ],
+        "why": "Planning software was a gap."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What practical experience did she gain?",
+        "answer": "Coordinated a small community event",
+        "options": [
+          "Coordinated a small community event",
+          "Became a professional athlete",
+          "Opened three factories"
+        ],
+        "why": "She volunteered on a relevant project."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did she prepare for interviews?",
+        "answer": "Concrete examples of her achievements",
+        "options": [
+          "Concrete examples of her achievements",
+          "Only general claims without examples",
+          "Unrelated travel photographs"
+        ],
+        "why": "She prepared examples of skills and results."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How did she respond to the unsuccessful interview?",
+        "answer": "Requested feedback and revised her application",
+        "options": [
+          "Requested feedback and revised her application",
+          "Gave up immediately",
+          "Ignored every possible improvement"
+        ],
+        "why": "She learned from the interview."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What lesson is supported?",
+        "answer": "A career transition can build on existing skills while addressing gaps.",
+        "options": [
+          "A career transition can build on existing skills while addressing gaps.",
+          "Previous experience is never relevant.",
+          "A single rejection proves career change impossible."
+        ],
+        "why": "She combined transferable skills and new experience."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Leila completed a practical course.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "She completed a short course."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "She received an offer from her first interview.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "The passage says she did not."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"transferable\" mean?",
+        "answer": "Useful in different roles or situations",
+        "options": [
+          "Useful in different roles or situations",
+          "Relevant only to one employer",
+          "Impossible to demonstrate"
+        ],
+        "why": "Her previous skills were relevant to coordination."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"concrete examples\" mean?",
+        "answer": "Specific real instances",
+        "options": [
+          "Specific real instances",
+          "General unsupported opinions",
+          "Unrelated technical terms"
+        ],
+        "why": "She demonstrated her skills through particular achievements."
+      }
+    ]
+  },
+  "71": {
+    "passage": "A fictional newspaper reported that ice cream sales and swimming accidents had increased during the same months. Its headline suggested that buying ice cream caused more swimming accidents. A reader named Daniel questioned this interpretation after examining the chart included in the article. He noticed that both figures were highest during the hottest months of summer. Hot weather encouraged people to buy more ice cream and also increased the number of people visiting swimming areas. Daniel explained that a shared factor could account for the connection between the two trends. He also observed that the report showed total accidents rather than accidents per swimmer. Without knowing how many people had gone swimming, it was difficult to compare individual risk across different months. He contacted the newspaper and suggested presenting the association without claiming a cause. The editor agreed that the original headline was misleading and revised it. The example showed that data patterns can raise useful questions without demonstrating that one event causes another.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "Which two trends did the report compare?",
+        "answer": "Ice cream sales and swimming accidents",
+        "options": [
+          "Ice cream sales and swimming accidents",
+          "Book sales and examination results",
+          "Train delays and fuel prices"
+        ],
+        "why": "The report compared these two summer trends."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did the original headline suggest?",
+        "answer": "Ice cream purchases caused more accidents.",
+        "options": [
+          "Ice cream purchases caused more accidents.",
+          "The two trends were unrelated in every respect.",
+          "All swimming areas should close."
+        ],
+        "why": "The headline claimed a causal relationship."
+      },
+      {
+        "kind": "detail",
+        "prompt": "When were both figures highest?",
+        "answer": "During the hottest summer months",
+        "options": [
+          "During the hottest summer months",
+          "In the middle of winter",
+          "Throughout every month equally"
+        ],
+        "why": "Both peaked in hot summer."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What shared factor did Daniel identify?",
+        "answer": "Hot weather",
+        "options": [
+          "Hot weather",
+          "A change in school uniforms",
+          "Lower newspaper prices"
+        ],
+        "why": "Heat could influence both trends."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How could heat influence swimming accidents?",
+        "answer": "By increasing visits to swimming areas",
+        "options": [
+          "By increasing visits to swimming areas",
+          "By preventing everyone from swimming",
+          "By reducing every swimmer's individual risk"
+        ],
+        "why": "More visitors create more opportunities for accidents."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did the accident figures measure?",
+        "answer": "Total accidents",
+        "options": [
+          "Total accidents",
+          "Accidents per swimmer",
+          "Accidents per ice cream purchase"
+        ],
+        "why": "The figures were total counts."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What missing information would help compare individual risk?",
+        "answer": "Number of people swimming",
+        "options": [
+          "Number of people swimming",
+          "Number of newspaper pages",
+          "Price of ice cream"
+        ],
+        "why": "Individual risk requires knowing how many swam."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did Daniel suggest to the newspaper?",
+        "answer": "Describe the association without asserting causation",
+        "options": [
+          "Describe the association without asserting causation",
+          "Remove all charts from future articles",
+          "Invent additional figures"
+        ],
+        "why": "He recommended a more cautious description."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why was the initial causal interpretation weak?",
+        "answer": "A shared factor could explain both trends.",
+        "options": [
+          "A shared factor could explain both trends.",
+          "Two trends can never be related.",
+          "Weather never affects people's behavior."
+        ],
+        "why": "Heat provided a plausible alternative explanation."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What is the main critical thinking lesson?",
+        "answer": "An association alone does not establish causation.",
+        "options": [
+          "An association alone does not establish causation.",
+          "Every chart proves a cause.",
+          "Numerical information should always be ignored."
+        ],
+        "why": "Observed patterns need further evidence before causal conclusions."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The editor revised the misleading headline.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "The editor agreed and corrected it."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The report included the number of accidents per swimmer.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "It reported totals, not per-swimmer figures."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"association\" mean here?",
+        "answer": "A relationship between observed trends",
+        "options": [
+          "A relationship between observed trends",
+          "A proven direct cause",
+          "A membership organization in this context"
+        ],
+        "why": "It describes two trends occurring together."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"interpretation\" mean?",
+        "answer": "An explanation of what information means",
+        "options": [
+          "An explanation of what information means",
+          "A raw list of figures",
+          "A new type of chart"
+        ],
+        "why": "Daniel questioned the explanation based on the data."
+      }
+    ]
+  }
+}
