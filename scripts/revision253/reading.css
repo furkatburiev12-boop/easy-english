@@ -1,0 +1,14 @@
+#reading253 h2{margin:0 0 .7rem}
+#reading253 .readingText253{white-space:pre-line;line-height:1.65;overflow-wrap:anywhere;margin:12px 0 18px}
+#reading253 .readingHint253{color:var(--muted);font-size:.92em;margin:10px 0}
+#reading253 .readingAudio253{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 12px}
+#reading253 .readingAudio253 button{flex:1 1 125px;min-width:0;margin:0;font-size:.9em}
+#reading253 .readingPrimary253{background:#6a36cc;color:white;border-color:#a98bed;font-weight:750}
+#reading253 details.readingReview253{margin:12px 0 16px;border:1px solid var(--line);border-radius:12px;padding:12px}
+#reading253 details summary{font-weight:650;cursor:pointer;color:var(--ink)}
+#reading253 #readQuestion253{margin:8px 0 14px}
+#reading253 #readOptions253 button{margin:8px 0;min-height:46px}
+#reading253 .readingCorrect253:disabled{border:2px solid #309a65;opacity:1}
+#reading253 .readingWrong253:disabled{border:2px solid #da556b;opacity:.7}
+#reading253 #readFeedback253{line-height:1.45;margin:10px 0;min-height:0}
+#reading253 #readFeedback253:empty{display:none}
