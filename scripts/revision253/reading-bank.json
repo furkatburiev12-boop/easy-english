@@ -1,0 +1,1094 @@
+{
+  "0": {
+    "passage": "My name is Ali. I am twelve years old. I live in Hissor with my family. My best friend is David. He is thirteen years old. We study at the same school, but we are in different classes. David likes football, but I like basketball. Every Saturday, we play sports together in the park. After the game, we drink water and talk. We usually go home at five o'clock.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "How old is Ali?",
+        "answer": "Twelve",
+        "options": [
+          "Twelve",
+          "Eleven",
+          "Thirteen"
+        ],
+        "why": "Ali says that he is twelve years old."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Where does Ali live?",
+        "answer": "Hissor",
+        "options": [
+          "Hissor",
+          "London",
+          "Dushanbe"
+        ],
+        "why": "Ali lives in Hissor with his family."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Who is Ali's best friend?",
+        "answer": "David",
+        "options": [
+          "David",
+          "Tom",
+          "John"
+        ],
+        "why": "David is Ali's best friend."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What sport does David like?",
+        "answer": "Football",
+        "options": [
+          "Football",
+          "Basketball",
+          "Tennis"
+        ],
+        "why": "David likes football."
+      },
+      {
+        "kind": "detail",
+        "prompt": "When do the friends play sports together?",
+        "answer": "On Saturday",
+        "options": [
+          "On Saturday",
+          "On Monday",
+          "On Friday"
+        ],
+        "why": "They play sports together every Saturday."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Ali and David are in the same class.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "They study at the same school, but they are in different classes."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The friends usually go home at five o'clock.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "They usually go home at five o'clock."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does “different” mean in this text?",
+        "answer": "Not the same",
+        "options": [
+          "Not the same",
+          "Very small",
+          "Very old"
+        ],
+        "why": "Their classes are not the same."
+      }
+    ]
+  },
+  "1": {
+    "passage": "I live with my parents, my brother and two sisters. My father is a driver and my mother is a teacher. My brother is ten. My sisters are six and eight. My brother helps my younger sister with her homework. We eat dinner together every evening. On Sundays, we visit our grandmother. She lives near our house and makes delicious bread for us. We always help her in the kitchen.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "How many sisters does the writer have?",
+        "answer": "Two",
+        "options": [
+          "Two",
+          "One",
+          "Three"
+        ],
+        "why": "The writer has two sisters."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What is the father's job?",
+        "answer": "Driver",
+        "options": [
+          "Driver",
+          "Teacher",
+          "Doctor"
+        ],
+        "why": "The father is a driver."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How old is the brother?",
+        "answer": "Ten",
+        "options": [
+          "Ten",
+          "Six",
+          "Eight"
+        ],
+        "why": "The brother is ten."
+      },
+      {
+        "kind": "detail",
+        "prompt": "When does the family visit their grandmother?",
+        "answer": "On Sundays",
+        "options": [
+          "On Sundays",
+          "On Mondays",
+          "On Fridays"
+        ],
+        "why": "They visit their grandmother on Sundays."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What does the grandmother make?",
+        "answer": "Bread",
+        "options": [
+          "Bread",
+          "Soup",
+          "Rice"
+        ],
+        "why": "She makes bread for the family."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The mother works as a driver.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "The mother is a teacher."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The family helps the grandmother in the kitchen.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "They always help her in the kitchen."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does “delicious” mean in this text?",
+        "answer": "Very good to eat",
+        "options": [
+          "Very good to eat",
+          "Difficult to make",
+          "Very expensive"
+        ],
+        "why": "Delicious bread tastes very good."
+      }
+    ]
+  },
+  "2": {
+    "passage": "I have five pens and three books in my school bag. Two pens are blue and three are black. My friend has four pencils. Our teacher gives each of us six sheets of paper. We use two sheets in class and take the other sheets home. I write my name on one sheet. After school, I put my books on the desk and count my pens. All five pens are still there.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "How many pens are in the writer's bag?",
+        "answer": "Five",
+        "options": [
+          "Five",
+          "Three",
+          "Four"
+        ],
+        "why": "The writer has five pens."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How many books does the writer have?",
+        "answer": "Three",
+        "options": [
+          "Three",
+          "Two",
+          "Six"
+        ],
+        "why": "The writer has three books."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What color are three of the pens?",
+        "answer": "Black",
+        "options": [
+          "Black",
+          "Blue",
+          "Red"
+        ],
+        "why": "Three pens are black."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How many pencils does the friend have?",
+        "answer": "Four",
+        "options": [
+          "Four",
+          "Five",
+          "Two"
+        ],
+        "why": "The friend has four pencils."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How many sheets of paper does each student take home?",
+        "answer": "Four",
+        "options": [
+          "Four",
+          "Two",
+          "Six"
+        ],
+        "why": "Each student gets six sheets and uses two, so four go home."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "All five pens are blue.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "Two pens are blue and three are black."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The writer puts the books on the desk after school.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "After school, the writer puts the books on the desk."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does “count” mean here?",
+        "answer": "Find how many there are",
+        "options": [
+          "Find how many there are",
+          "Put something in a bag",
+          "Write a long story"
+        ],
+        "why": "The writer checks how many pens are there."
+      }
+    ]
+  },
+  "3": {
+    "passage": "I eat eggs and drink tea for breakfast. At school, I eat an apple at eleven. For lunch, I usually have rice and chicken. My sister likes soup, but I prefer rice. In the evening, we cook together. Today my father buys some tomatoes, cucumbers and bread. We wash the vegetables and make a salad for dinner. My sister drinks water with her meal. We eat at the kitchen table.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "What does the writer drink for breakfast?",
+        "answer": "Tea",
+        "options": [
+          "Tea",
+          "Milk",
+          "Coffee"
+        ],
+        "why": "The writer drinks tea for breakfast."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What fruit does the writer eat at school?",
+        "answer": "An apple",
+        "options": [
+          "An apple",
+          "A banana",
+          "An orange"
+        ],
+        "why": "The writer eats an apple at eleven."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What does the writer's sister like?",
+        "answer": "Soup",
+        "options": [
+          "Soup",
+          "Rice",
+          "Chicken"
+        ],
+        "why": "The sister likes soup."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Who buys the tomatoes?",
+        "answer": "The father",
+        "options": [
+          "The father",
+          "The mother",
+          "The sister"
+        ],
+        "why": "The father buys tomatoes, cucumbers and bread."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What do they make for dinner?",
+        "answer": "A salad",
+        "options": [
+          "A salad",
+          "A cake",
+          "A sandwich"
+        ],
+        "why": "They wash the vegetables and make a salad."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The writer prefers soup to rice.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "The writer prefers rice."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The family eats dinner at the kitchen table.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "They eat at the kitchen table."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does “meal” mean in this text?",
+        "answer": "Food you eat",
+        "options": [
+          "Food you eat",
+          "Water in a bottle",
+          "A place to shop"
+        ],
+        "why": "A meal is food you eat, such as dinner."
+      }
+    ]
+  },
+  "4": {
+    "passage": "My house has three rooms and a garden. My bedroom is small, but it has a big window. There is a desk next to my bed. I keep my school books on the desk. My mother grows flowers in the garden. We have a table in the kitchen and four chairs around it. Every evening, we sit there and talk about our day together. On sunny days, I sit in the garden and read.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "How many rooms does the house have?",
+        "answer": "Three",
+        "options": [
+          "Three",
+          "Two",
+          "Four"
+        ],
+        "why": "The house has three rooms."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What is big in the bedroom?",
+        "answer": "The window",
+        "options": [
+          "The window",
+          "The bed",
+          "The desk"
+        ],
+        "why": "The bedroom has a big window."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Where is the desk?",
+        "answer": "Next to the bed",
+        "options": [
+          "Next to the bed",
+          "In the kitchen",
+          "In the garden"
+        ],
+        "why": "The desk is next to the bed."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Who grows flowers?",
+        "answer": "The mother",
+        "options": [
+          "The mother",
+          "The father",
+          "The brother"
+        ],
+        "why": "The mother grows flowers in the garden."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Where does the family talk in the evening?",
+        "answer": "In the kitchen",
+        "options": [
+          "In the kitchen",
+          "In the garden",
+          "In the bedroom"
+        ],
+        "why": "They sit at the table in the kitchen."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The writer keeps school books on the desk.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "The writer keeps school books on the desk."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The writer's bedroom is very big.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "The bedroom is small."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does “around” mean in “four chairs around it”?",
+        "answer": "On different sides of the table",
+        "options": [
+          "On different sides of the table",
+          "Under the table",
+          "In another room"
+        ],
+        "why": "The chairs are on different sides of the table."
+      }
+    ]
+  },
+  "5": {
+    "passage": "My favorite subject is English. I go to school at eight every morning. My English teacher is kind and helps us learn new words. I sit next to my friend Sara. We have math after English. At lunchtime, we eat in the school garden. I go home at two and do my homework. On Tuesday, I take a new English book to school. Sara and I read it together before class.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "What is the writer's favorite subject?",
+        "answer": "English",
+        "options": [
+          "English",
+          "Math",
+          "History"
+        ],
+        "why": "The writer's favorite subject is English."
+      },
+      {
+        "kind": "detail",
+        "prompt": "When does the writer go to school?",
+        "answer": "At eight",
+        "options": [
+          "At eight",
+          "At nine",
+          "At ten"
+        ],
+        "why": "The writer goes to school at eight."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Who sits next to the writer?",
+        "answer": "Sara",
+        "options": [
+          "Sara",
+          "Ali",
+          "David"
+        ],
+        "why": "The writer sits next to Sara."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What subject comes after English?",
+        "answer": "Math",
+        "options": [
+          "Math",
+          "Music",
+          "Art"
+        ],
+        "why": "They have math after English."
+      },
+      {
+        "kind": "detail",
+        "prompt": "When does the writer go home?",
+        "answer": "At two",
+        "options": [
+          "At two",
+          "At three",
+          "At four"
+        ],
+        "why": "The writer goes home at two."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The students eat lunch in the school garden.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "They eat in the school garden at lunchtime."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Sara and the writer read the new book after class.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "They read it before class."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does “subject” mean in this text?",
+        "answer": "Something you study",
+        "options": [
+          "Something you study",
+          "A school bag",
+          "A kind of food"
+        ],
+        "why": "English and math are school subjects."
+      }
+    ]
+  },
+  "6": {
+    "passage": "I wake up at seven and work at eight. I eat breakfast before I leave home. I walk to work because it is near my house. At twelve, I have lunch with a friend. I finish work at five. After work, I sometimes buy bread for dinner. In the evening, I read a book and go to bed at ten. On Sundays, I do not work. I stay at home and rest.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "When does the writer wake up?",
+        "answer": "At seven",
+        "options": [
+          "At seven",
+          "At eight",
+          "At nine"
+        ],
+        "why": "The writer wakes up at seven."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How does the writer go to work?",
+        "answer": "On foot",
+        "options": [
+          "On foot",
+          "By bus",
+          "By train"
+        ],
+        "why": "The writer walks to work."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Who has lunch with the writer?",
+        "answer": "A friend",
+        "options": [
+          "A friend",
+          "A sister",
+          "A teacher"
+        ],
+        "why": "The writer has lunch with a friend."
+      },
+      {
+        "kind": "detail",
+        "prompt": "When does the writer finish work?",
+        "answer": "At five",
+        "options": [
+          "At five",
+          "At four",
+          "At six"
+        ],
+        "why": "The writer finishes work at five."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What does the writer do in the evening?",
+        "answer": "Reads a book",
+        "options": [
+          "Reads a book",
+          "Swims",
+          "Works"
+        ],
+        "why": "The writer reads a book in the evening."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The writer works on Sundays.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "The writer does not work on Sundays."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The writer has breakfast before leaving home.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "The writer eats breakfast before leaving home."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does “rest” mean in this text?",
+        "answer": "Relax and stop working",
+        "options": [
+          "Relax and stop working",
+          "Start work",
+          "Run to school"
+        ],
+        "why": "On Sundays, the writer stays home and relaxes."
+      }
+    ]
+  },
+  "7": {
+    "passage": "I wear a white shirt and black trousers to school. On cold days, I wear a blue jacket. My sister likes red dresses. On Saturday, we go to a clothes shop with our mother. I buy new shoes because my old shoes are small. My sister buys a yellow hat for summer. My mother buys a green scarf for herself. At home, I put my new shoes next to the door.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "What color is the shirt?",
+        "answer": "White",
+        "options": [
+          "White",
+          "Black",
+          "Blue"
+        ],
+        "why": "The writer wears a white shirt."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What does the writer wear on cold days?",
+        "answer": "A blue jacket",
+        "options": [
+          "A blue jacket",
+          "A red dress",
+          "A yellow hat"
+        ],
+        "why": "The writer wears a blue jacket on cold days."
+      },
+      {
+        "kind": "detail",
+        "prompt": "When do they go to the clothes shop?",
+        "answer": "On Saturday",
+        "options": [
+          "On Saturday",
+          "On Sunday",
+          "On Tuesday"
+        ],
+        "why": "They go shopping on Saturday."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why does the writer buy new shoes?",
+        "answer": "The old ones are small",
+        "options": [
+          "The old ones are small",
+          "The old ones are wet",
+          "The old ones are blue"
+        ],
+        "why": "The old shoes are too small."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What does the sister buy?",
+        "answer": "A yellow hat",
+        "options": [
+          "A yellow hat",
+          "A blue jacket",
+          "Green shoes"
+        ],
+        "why": "The sister buys a yellow hat."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The mother buys a green scarf.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "The mother buys a green scarf for herself."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The writer puts the new shoes under the bed.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "The writer puts them next to the door."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does “herself” mean here?",
+        "answer": "The mother buys it for her own use",
+        "options": [
+          "The mother buys it for her own use",
+          "The mother buys it for the sister",
+          "The mother buys it for the writer"
+        ],
+        "why": "The scarf is for the mother."
+      }
+    ]
+  },
+  "8": {
+    "passage": "My dog can run fast. It cannot fly. Its name is Max and it is brown. Every morning, I give Max food and water. We walk in the park after school. My friend has a small white cat. The cat likes to sleep on a chair. Max likes to play with a ball. When it rains, we stay inside. I play with Max in the living room.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "What can Max do?",
+        "answer": "Run fast",
+        "options": [
+          "Run fast",
+          "Fly",
+          "Read"
+        ],
+        "why": "Max can run fast."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What color is Max?",
+        "answer": "Brown",
+        "options": [
+          "Brown",
+          "White",
+          "Black"
+        ],
+        "why": "Max is brown."
+      },
+      {
+        "kind": "detail",
+        "prompt": "When does Max get food?",
+        "answer": "In the morning",
+        "options": [
+          "In the morning",
+          "In the evening",
+          "At night"
+        ],
+        "why": "The writer gives Max food every morning."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Where do the writer and Max walk after school?",
+        "answer": "In the park",
+        "options": [
+          "In the park",
+          "At school",
+          "In the shop"
+        ],
+        "why": "They walk in the park."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What does the cat like to do?",
+        "answer": "Sleep",
+        "options": [
+          "Sleep",
+          "Run",
+          "Swim"
+        ],
+        "why": "The cat likes to sleep on a chair."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The writer's friend has a white cat.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "The cat is small and white."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "They go to the park when it rains.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "When it rains, they stay inside."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does “inside” mean here?",
+        "answer": "In the house",
+        "options": [
+          "In the house",
+          "In the park",
+          "In the street"
+        ],
+        "why": "They stay in the house when it rains."
+      }
+    ]
+  },
+  "9": {
+    "passage": "The shop is next to my house. There is a bank opposite the shop. The park is behind the bank. I go to the shop every morning to buy bread. On Fridays, I meet my friend in the park. We sometimes go to the library, which is near the school. Our town is small and quiet. There is a bus stop in front of the library. My friend takes the bus home.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "What is next to the writer's house?",
+        "answer": "The shop",
+        "options": [
+          "The shop",
+          "The bank",
+          "The park"
+        ],
+        "why": "The shop is next to the writer's house."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Where is the bank?",
+        "answer": "Opposite the shop",
+        "options": [
+          "Opposite the shop",
+          "Inside the school",
+          "Behind the park"
+        ],
+        "why": "The bank is opposite the shop."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What does the writer buy every morning?",
+        "answer": "Bread",
+        "options": [
+          "Bread",
+          "Books",
+          "Shoes"
+        ],
+        "why": "The writer goes to buy bread."
+      },
+      {
+        "kind": "detail",
+        "prompt": "When do the friends meet in the park?",
+        "answer": "On Fridays",
+        "options": [
+          "On Fridays",
+          "On Mondays",
+          "On Sundays"
+        ],
+        "why": "They meet on Fridays."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What is near the school?",
+        "answer": "The library",
+        "options": [
+          "The library",
+          "The bank",
+          "The writer's house"
+        ],
+        "why": "The library is near the school."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The bus stop is in front of the library.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "The bus stop is in front of the library."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The town is big and noisy.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "The town is small and quiet."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does “opposite” mean in this text?",
+        "answer": "Across from",
+        "options": [
+          "Across from",
+          "Inside",
+          "Under"
+        ],
+        "why": "The bank is across from the shop."
+      }
+    ]
+  },
+  "10": {
+    "passage": "It is winter. There is snow. Today the weather is cold and windy. I wear a warm coat and boots when I go outside. My brother likes snow and makes a snowman in the garden. I prefer summer because I can swim. Tomorrow, we want to stay at home and drink hot tea. We have a warm room with a big window. We can look at the snow from inside.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "What season is it?",
+        "answer": "Winter",
+        "options": [
+          "Winter",
+          "Summer",
+          "Spring"
+        ],
+        "why": "It is winter."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What is the weather like today?",
+        "answer": "Cold and windy",
+        "options": [
+          "Cold and windy",
+          "Hot and sunny",
+          "Warm and dry"
+        ],
+        "why": "The weather is cold and windy."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Who makes a snowman?",
+        "answer": "The brother",
+        "options": [
+          "The brother",
+          "The father",
+          "The sister"
+        ],
+        "why": "The brother makes a snowman."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why does the writer prefer summer?",
+        "answer": "Because the writer can swim",
+        "options": [
+          "Because the writer can swim",
+          "Because the writer can ski",
+          "Because the writer can make snowmen"
+        ],
+        "why": "The writer likes swimming in summer."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What do they want to drink tomorrow?",
+        "answer": "Hot tea",
+        "options": [
+          "Hot tea",
+          "Cold milk",
+          "Juice"
+        ],
+        "why": "They want to drink hot tea."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The writer wears boots outside.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "The writer wears a warm coat and boots."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "They want to go swimming tomorrow.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "They want to stay at home and drink tea."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does “windy” mean?",
+        "answer": "There is a lot of wind",
+        "options": [
+          "There is a lot of wind",
+          "There is a lot of sun",
+          "There is no snow"
+        ],
+        "why": "Windy weather has a lot of wind."
+      }
+    ]
+  },
+  "11": {
+    "passage": "I travel by train with my passport. I am going to visit my aunt in another city. My train leaves at nine in the morning. I take a small bag with clothes and a book. I have my ticket in my pocket. The journey takes three hours. My aunt meets me at the station. We have lunch at her house. In the afternoon, we walk around the city together.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "How does the writer travel?",
+        "answer": "By train",
+        "options": [
+          "By train",
+          "By bus",
+          "By plane"
+        ],
+        "why": "The writer travels by train."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Who is the writer going to visit?",
+        "answer": "An aunt",
+        "options": [
+          "An aunt",
+          "An uncle",
+          "A friend"
+        ],
+        "why": "The writer is going to visit an aunt."
+      },
+      {
+        "kind": "detail",
+        "prompt": "When does the train leave?",
+        "answer": "At nine",
+        "options": [
+          "At nine",
+          "At eight",
+          "At ten"
+        ],
+        "why": "The train leaves at nine in the morning."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How long is the journey?",
+        "answer": "Three hours",
+        "options": [
+          "Three hours",
+          "Two hours",
+          "Four hours"
+        ],
+        "why": "The journey takes three hours."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Where does the aunt meet the writer?",
+        "answer": "At the station",
+        "options": [
+          "At the station",
+          "At the airport",
+          "At school"
+        ],
+        "why": "The aunt meets the writer at the station."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The writer keeps the ticket in a pocket.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "The writer has the ticket in a pocket."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The writer and aunt have lunch on the train.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "They have lunch at the aunt's house."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does “journey” mean here?",
+        "answer": "A trip from one place to another",
+        "options": [
+          "A trip from one place to another",
+          "A book about trains",
+          "A meal at home"
+        ],
+        "why": "The train trip is a journey."
+      }
+    ]
+  }
+}
