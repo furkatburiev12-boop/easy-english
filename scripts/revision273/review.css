@@ -1,0 +1,30 @@
+.reviewPage273{border-radius:22px;max-width:740px;margin:0 auto;padding:18px!important}
+.reviewPage273 h2{margin:0 0 14px;text-align:left;line-height:1.3}
+.reviewStats273{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
+.reviewStats273>div{background:color-mix(in srgb,#8e63da 15%,transparent);border:1px solid #9e78d870;border-radius:16px;padding:15px 8px;text-align:center}
+.reviewStats273 strong,.reviewStats273 small{display:block}
+.reviewStats273 strong{font-size:32px;color:#ad8cf0;font-weight:800;line-height:1.15}
+body.light .reviewStats273 strong{color:#6741ad}
+.reviewStats273 small,.reviewHint273{font-size:14px;line-height:1.5;opacity:.88}
+.reviewCategories273{display:grid;gap:8px;margin:16px 0}
+.reviewCategory273{display:flex!important;align-items:center;justify-content:space-between;text-align:left;gap:8px;min-height:50px;margin:0!important;border-radius:14px!important}
+.reviewCategory273 strong{border-radius:10px;padding:4px 10px;background:#8a63ce33;min-width:25px;text-align:center}
+.reviewCategory273[aria-pressed=true]{outline:2px solid #a87ce9;outline-offset:-2px}
+.reviewPrimary273{background:linear-gradient(135deg,#7752d0,#9852d6)!important;color:white!important;font-weight:800;min-height:52px;border-radius:14px!important}
+.reviewPrimary273:disabled{opacity:.52}
+.reviewPage273 [hidden]{display:none!important}
+.reviewPage273 progress{display:block;width:100%;height:12px;margin:12px 0}
+.reviewPrompt273{margin:18px 0;line-height:1.45;overflow-wrap:anywhere}
+.reviewAnswers273{display:grid;gap:8px}
+.reviewAnswers273 button{margin:0;min-height:46px;white-space:normal;overflow-wrap:anywhere}
+.reviewAnswers273 input{box-sizing:border-box;width:100%;margin:8px 0}
+.reviewFeedback273,.reviewPassage273,.reviewAudio273{margin:12px 0;padding:12px;border-radius:14px;border:1px solid #9c82c45c;line-height:1.5;overflow-wrap:anywhere}
+.reviewFeedback273 p{margin:7px 0}
+.reviewGood273{background:#176446!important;color:white!important;border:1px solid #65dca1!important}
+.reviewBad273{background:#92374d!important;color:white!important;border:1px solid #fb9ca5!important}
+.reviewOrder273{display:flex;flex-wrap:wrap;gap:6px;min-height:49px;padding:7px;border:1px dashed #a58bd8;border-radius:12px}
+.reviewOrder273 button{width:auto!important;flex:0 1 auto;padding:8px 11px}
+.reviewResultMetric273{font-size:clamp(30px,8vw,50px);font-weight:850;color:#a78bf6;text-align:center;padding:22px 0}
+body.light .reviewResultMetric273{color:#6741ad}
+.reviewEmpty273{text-align:center;padding:12px;border:1px solid #9c82c45c;border-radius:12px}
+.reviewEntry273{border:2px solid #a87ce9!important}
