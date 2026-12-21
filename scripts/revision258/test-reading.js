@@ -1,5 +1,5 @@
 const fs=require('node:fs'),assert=require('node:assert/strict'),zlib=require('node:zlib'),vm=require('node:vm'),cp=require('node:child_process'),path=require('node:path');
-const [base,update,baseDir,outDir,bankFile,planFile]=process.argv.slice(2);
+const [base,update,baseDir,outDir,bankFile,planFile,audioFile]=process.argv.slice(2);
 const old=fs.readFileSync(base,'utf8'),now=fs.readFileSync(update,'utf8'),manifest=JSON.parse(fs.readFileSync(path.join(baseDir,'lessons.json'),'utf8'));
 const cut=(s,a,b)=>{let i=s.indexOf(a),j=s.indexOf(b,i+a.length);assert(i>=0&&j>i,a);return s.slice(i,j)};
 const unpack246=b64=>JSON.parse(zlib.inflateSync(Buffer.from(b64,'base64')).toString());
@@ -11,15 +11,18 @@ const bank=extract(now,'readingBank253'),sequences=extract(now,'a1ReadSequence25
 const addBank=JSON.parse(fs.readFileSync(bankFile,'utf8')),addPlan=JSON.parse(fs.readFileSync(planFile,'utf8'));
 assert.deepEqual(bank,{...extract(old,'readingBank253'),...addBank});
 assert.equal(Object.keys(bank).length,92);
-assert.deepEqual(sequences,{...extract(old,'a1ReadSequence253'),...Object.fromEntries(Object.entries(addPlan).map(([t,p])=>[t,p.map(x=>x.key)]))});
+const originalAudio=JSON.parse(fs.readFileSync(audioFile,'utf8'));
+const originalKeys=new Set(Object.values(addPlan).flat().map(p=>p.key));assert.equal(originalKeys.size,283);
+const parts=Object.fromEntries([...originalKeys].map(k=>[k,Math.max(...['male','female'].map(g=>Buffer.from(originalAudio[g][k],'base64').length))>80000?[k+'-part1',k+'-part2']:[k]]));
+assert.deepEqual(sequences,{...extract(old,'a1ReadSequence253'),...Object.fromEntries(Object.entries(addPlan).map(([t,p])=>[t,p.flatMap(x=>parts[x.key])]))});
 const oldRoutes=extract(old,'packAudio236');
 const newManifest=JSON.parse(fs.readFileSync(path.join(outDir,'lessons.json'),'utf8'));
 assert.deepEqual(newManifest.packs.slice(0,-1),manifest.packs);
 assert.equal(newManifest.packs.length,manifest.packs.length+1);
-const keys=new Set(Object.values(addPlan).flat().map(p=>p.key));assert.equal(keys.size,283);
+const keys=new Set(Object.values(parts).flat());assert(keys.size>=283&&keys.size<=566);
 for(const g of ['male','female']){
  for(const [k,url] of Object.entries(oldRoutes[g]))assert.equal(routes[g][k],url,k);
- assert.equal(Object.keys(routes[g]).length,Object.keys(oldRoutes[g]).length+283);
+ assert.equal(Object.keys(routes[g]).length,Object.keys(oldRoutes[g]).length+keys.size);
  for(const k of keys)assert(routes[g][k].startsWith('audio-packs/'+newManifest.packs.at(-1).sha256+'/'));
 }
 for(const [i,e] of Object.entries(addBank)){
@@ -35,12 +38,16 @@ const audioBytes=new Map();
 for(const g of ['male','female'])for(const clips of Object.values(sequences))for(const k of clips){
  const route=routes[g][k];const [,sha,file1,file2]=route.split('/');
  const archive=path.join(sha===newManifest.packs.at(-1).sha256?outDir:baseDir,'audio-'+sha+'.zip');
- const bytes=cp.execFileSync('unzip',['-p',archive,file1+'/'+file2]);assert(bytes.length%144===0);
+ const bytes=cp.execFileSync('unzip',['-p',archive,file1+'/'+file2]);assert(bytes.length>1000&&bytes.length<=80000&&bytes.length%144===0);
  for(let i=0;i<bytes.length;i+=144)assert(bytes[i]===255&&bytes[i+1]===243&&bytes[i+2]===100);
  audioBytes.set(route,bytes);
 }
-assert.equal(audioBytes.size,1930);
-console.log('Preserved 6,000 words, all A1-B2 questions and audio, 20 C1 reading texts, 320 questions and 566 verified new compatible MPEG clips.');
+assert.equal(audioBytes.size,1364+2*keys.size);
+for(const g of ['male','female'])for(const k of originalKeys){
+ const joined=Buffer.concat(parts[k].map(part=>audioBytes.get(routes[g][part])));
+ assert(joined.equals(Buffer.from(originalAudio[g][k],'base64')), 'Lossless original MP3 sequence: '+g+' '+k);
+}
+console.log('Preserved 6,000 words, all A1-B2 questions and audio, 20 C1 reading texts, 320 questions and '+(2*keys.size)+' verified new compatible MPEG clips. All new packed MP3 streams match source bytes exactly.');
 // Exam selection uses the expanded C1 passages, with identical counts and unchanged other sections.
 const query=(source,bank)=>{let c={units,bounds14:[0,12,32,52,72,92],grammar14:Array.from({length:5},()=>[['Choose ___','a','b','c']]),s:{lang:1},readingBank253:bank,shuffle:a=>Array.from(a)};vm.createContext(c);vm.runInContext(cut(source,'function bank14(l,n)','function menu14()'),c);return [0,1,2,3,4].map(l=>JSON.parse(JSON.stringify(c.bank14(l,3))))};
 const oldExam=query(old,extract(old,'readingBank253')),newExam=query(now,bank);
