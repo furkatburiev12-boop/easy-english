@@ -1,0 +1,2262 @@
+{
+  "12": {
+    "passage": "Yesterday Sara went to the market with her sister. They arrived at ten and looked at several stalls before buying anything. Sara bought apples for a cake, and her sister bought milk. They also bought bread from a small shop near the market. They walked home because the bus was late. In the afternoon, they made the cake for their mother. Sara prepared the apples while her sister mixed the other ingredients. Their mother came home at six and was very surprised. They ate the cake together after dinner.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "Where did Sara go?",
+        "answer": "The market",
+        "options": [
+          "The market",
+          "The library",
+          "The hospital"
+        ],
+        "why": "Sara went to the market yesterday."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Who went with Sara?",
+        "answer": "Her sister",
+        "options": [
+          "Her sister",
+          "Her mother",
+          "Her friend"
+        ],
+        "why": "Her sister went with her."
+      },
+      {
+        "kind": "detail",
+        "prompt": "When did they arrive?",
+        "answer": "At ten",
+        "options": [
+          "At ten",
+          "At nine",
+          "At twelve"
+        ],
+        "why": "They arrived at ten in the morning."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why did Sara buy apples?",
+        "answer": "To make a cake",
+        "options": [
+          "To make a cake",
+          "To make soup",
+          "To sell them"
+        ],
+        "why": "Sara bought apples for a cake."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why did they walk home?",
+        "answer": "The bus was late",
+        "options": [
+          "The bus was late",
+          "They lost their money",
+          "The market closed"
+        ],
+        "why": "They walked because the bus was late."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Who was the cake for?",
+        "answer": "Their mother",
+        "options": [
+          "Their mother",
+          "Their teacher",
+          "Their neighbour"
+        ],
+        "why": "They made the cake for their mother."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "They bought bread near the market.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "They bought bread from a small shop near the market."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Their mother helped them make the cake.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "The sisters made the cake before their mother came home."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did Sara do while her sister mixed the ingredients?",
+        "answer": "Prepared the apples",
+        "options": [
+          "Prepared the apples",
+          "Bought the milk",
+          "Ate the cake"
+        ],
+        "why": "Sara prepared the apples while her sister mixed the ingredients."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does “ingredients” mean here?",
+        "answer": "The things used to make food",
+        "options": [
+          "The things used to make food",
+          "The shops at the market",
+          "The people who cook"
+        ],
+        "why": "Ingredients are the foods used to make a dish."
+      }
+    ]
+  },
+  "13": {
+    "passage": "Ali is going to visit his uncle next week. He has bought a train ticket for Tuesday. His uncle lives in a small town near a lake. Ali plans to stay for four days, and he has already packed some warm clothes. He will take his camera because he wants to photograph the lake. His uncle will meet him at the station. On Wednesday, they are going to hire bicycles and ride around the lake. If the weather is bad, they will visit a small museum instead. Ali is looking forward to the trip.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "Who will Ali visit?",
+        "answer": "His uncle",
+        "options": [
+          "His uncle",
+          "His cousin",
+          "His teacher"
+        ],
+        "why": "Ali is visiting his uncle."
+      },
+      {
+        "kind": "detail",
+        "prompt": "When will he travel?",
+        "answer": "Tuesday",
+        "options": [
+          "Tuesday",
+          "Thursday",
+          "Sunday"
+        ],
+        "why": "He has a ticket for Tuesday."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How will he travel?",
+        "answer": "By train",
+        "options": [
+          "By train",
+          "By plane",
+          "By car"
+        ],
+        "why": "He has bought a train ticket."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Where does his uncle live?",
+        "answer": "Near a lake",
+        "options": [
+          "Near a lake",
+          "Near the sea",
+          "In the capital"
+        ],
+        "why": "His uncle lives near a lake."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How long will Ali stay?",
+        "answer": "Four days",
+        "options": [
+          "Four days",
+          "Two days",
+          "A week"
+        ],
+        "why": "Ali plans to stay for four days."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why will he take a camera?",
+        "answer": "To photograph the lake",
+        "options": [
+          "To photograph the lake",
+          "To sell it",
+          "To repair it"
+        ],
+        "why": "He wants to take photographs of the lake."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Ali's uncle will meet him at the station.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "His uncle will meet him at the station."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "They plan to ride bicycles even if the weather is bad.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "They will visit a museum instead if the weather is bad."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What have they planned for Wednesday?",
+        "answer": "To hire bicycles",
+        "options": [
+          "To hire bicycles",
+          "To return home",
+          "To visit the train station"
+        ],
+        "why": "They are planning to hire bicycles and ride around the lake."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does “looking forward to” mean?",
+        "answer": "Feeling excited about something that will happen",
+        "options": [
+          "Feeling excited about something that will happen",
+          "Looking for something you have lost",
+          "Feeling worried about the past"
+        ],
+        "why": "Ali feels excited about his upcoming trip."
+      }
+    ]
+  },
+  "14": {
+    "passage": "Anna feels tired because she has not slept well this week. She has an appointment with her doctor on Monday morning. Her sister will drive her to the clinic. Anna writes down her symptoms so she can remember them during the visit. She also writes down when the problem began. She plans to rest at home after the appointment. She has asked a colleague to cover her morning shift. On Sunday evening, Anna puts her appointment card and notes in her bag. This way, she will not need to look for them in the morning.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "Why is Anna tired?",
+        "answer": "She has not slept well",
+        "options": [
+          "She has not slept well",
+          "She ran a race",
+          "She travelled abroad"
+        ],
+        "why": "Anna has not slept well this week."
+      },
+      {
+        "kind": "detail",
+        "prompt": "When is her appointment?",
+        "answer": "Monday morning",
+        "options": [
+          "Monday morning",
+          "Friday evening",
+          "Tuesday afternoon"
+        ],
+        "why": "Her appointment is on Monday morning."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Who will drive her?",
+        "answer": "Her sister",
+        "options": [
+          "Her sister",
+          "Her doctor",
+          "Her colleague"
+        ],
+        "why": "Her sister will drive her to the clinic."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why does she write down symptoms?",
+        "answer": "To remember them",
+        "options": [
+          "To remember them",
+          "To publish them",
+          "To teach a class"
+        ],
+        "why": "Her notes will help her remember the symptoms."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What will she do after the visit?",
+        "answer": "Rest at home",
+        "options": [
+          "Rest at home",
+          "Go shopping",
+          "Play tennis"
+        ],
+        "why": "She plans to rest at home after the visit."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Who will cover her shift?",
+        "answer": "A colleague",
+        "options": [
+          "A colleague",
+          "Her sister",
+          "Her doctor"
+        ],
+        "why": "A colleague will cover her morning shift."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Anna puts her notes in her bag on Sunday evening.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "She prepares her appointment card and notes on Sunday evening."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Anna plans to go to work during her appointment.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "A colleague will cover her morning shift."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why does Anna prepare her bag the night before?",
+        "answer": "To find everything easily in the morning",
+        "options": [
+          "To find everything easily in the morning",
+          "To give her notes to her colleague",
+          "To go shopping before the appointment"
+        ],
+        "why": "She will not need to look for her things in the morning."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does “appointment” mean here?",
+        "answer": "An arranged time to meet someone",
+        "options": [
+          "An arranged time to meet someone",
+          "A type of medicine",
+          "A journey to work"
+        ],
+        "why": "An appointment is an arranged time to see the doctor."
+      }
+    ]
+  },
+  "15": {
+    "passage": "A bus ticket costs five dollars, and a train ticket costs ten dollars. The bus journey takes two hours, but the train takes only one hour. Max has fifteen dollars and needs to arrive before noon. He checks the timetable and finds that both leave at ten fifteen. He chooses the train because he has a meeting at twelve. The train arrives at eleven fifteen, giving him time to walk to the meeting. He uses his remaining money to buy lunch. Next weekend, when he has more time, he plans to take the cheaper bus.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "Which ticket is cheaper?",
+        "answer": "The bus",
+        "options": [
+          "The bus",
+          "The train",
+          "Both cost the same"
+        ],
+        "why": "The bus costs five dollars and the train costs ten."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How long is the train journey?",
+        "answer": "One hour",
+        "options": [
+          "One hour",
+          "Two hours",
+          "Three hours"
+        ],
+        "why": "The train takes only one hour."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How much money does Max have?",
+        "answer": "Fifteen dollars",
+        "options": [
+          "Fifteen dollars",
+          "Five dollars",
+          "Ten dollars"
+        ],
+        "why": "Max has fifteen dollars before buying a ticket."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why does he choose the train?",
+        "answer": "It is faster",
+        "options": [
+          "It is faster",
+          "It is cheaper",
+          "It stops at his house"
+        ],
+        "why": "He needs the faster service to arrive before his meeting."
+      },
+      {
+        "kind": "detail",
+        "prompt": "When must he arrive?",
+        "answer": "Before noon",
+        "options": [
+          "Before noon",
+          "After midnight",
+          "In the evening"
+        ],
+        "why": "He must arrive before noon."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How much remains after buying the ticket?",
+        "answer": "Five dollars",
+        "options": [
+          "Five dollars",
+          "Ten dollars",
+          "Nothing"
+        ],
+        "why": "Fifteen minus ten leaves five dollars."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Both journeys begin at ten fifteen.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "They both leave at ten fifteen."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The bus would arrive before the meeting at twelve.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "A two-hour bus journey from ten fifteen ends at twelve fifteen."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why does Max plan to use the bus next weekend?",
+        "answer": "He will have more time and can save money",
+        "options": [
+          "He will have more time and can save money",
+          "He will have another meeting at twelve",
+          "He wants to arrive sooner"
+        ],
+        "why": "The bus is cheaper, and next weekend he has more time."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does “remaining” mean in “remaining money”?",
+        "answer": "Left after spending some",
+        "options": [
+          "Left after spending some",
+          "Earned at a new job",
+          "Borrowed from a friend"
+        ],
+        "why": "The remaining money is the money he still has after paying."
+      }
+    ]
+  },
+  "16": {
+    "passage": "Sara needs a shirt for a party. She visits a shop on Saturday and tries on two shirts. The blue one is too large, but the green one fits well. The green shirt costs ten dollars. Sara asks the assistant if she can exchange it later if there is a problem. The assistant says she should keep the receipt. Sara pays in cash because she has left her bank card at home. She keeps the receipt in her bag. At home, she shows the shirt to her sister, who likes the colour.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "Why does Sara need a shirt?",
+        "answer": "For a party",
+        "options": [
+          "For a party",
+          "For a football match",
+          "For a trip"
+        ],
+        "why": "Sara needs the shirt for a party."
+      },
+      {
+        "kind": "detail",
+        "prompt": "When does she visit the shop?",
+        "answer": "Saturday",
+        "options": [
+          "Saturday",
+          "Monday",
+          "Wednesday"
+        ],
+        "why": "She goes to the shop on Saturday."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What is wrong with the blue shirt?",
+        "answer": "It is too large",
+        "options": [
+          "It is too large",
+          "It is too small",
+          "It is dirty"
+        ],
+        "why": "The blue shirt is too large for her."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Which shirt does she buy?",
+        "answer": "Green",
+        "options": [
+          "Green",
+          "Blue",
+          "Red"
+        ],
+        "why": "The green shirt fits well, so she buys it."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why does she pay in cash?",
+        "answer": "Her card is at home",
+        "options": [
+          "Her card is at home",
+          "The shop is closed",
+          "She has no money"
+        ],
+        "why": "She left her bank card at home."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Where does she put the receipt?",
+        "answer": "In her bag",
+        "options": [
+          "In her bag",
+          "In her shoe",
+          "On the counter"
+        ],
+        "why": "She puts the receipt in her bag."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The green shirt costs ten dollars.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "The green shirt costs ten dollars."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Sara's sister dislikes the colour.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "Her sister likes the colour."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why does the assistant tell Sara to keep the receipt?",
+        "answer": "She may need it to exchange the shirt",
+        "options": [
+          "She may need it to exchange the shirt",
+          "She must give it to her sister",
+          "She has not paid for the shirt"
+        ],
+        "why": "The assistant says to keep it in case she needs to exchange the shirt."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does “exchange” mean in this text?",
+        "answer": "Return something and get another item",
+        "options": [
+          "Return something and get another item",
+          "Pay for an item twice",
+          "Choose a shop to visit"
+        ],
+        "why": "To exchange a shirt is to return it and receive another one."
+      }
+    ]
+  },
+  "17": {
+    "passage": "Tom works in an office. He arrives at eight thirty and has a meeting at nine. Today he must prepare a report about sales. His colleague Emma helps him find the figures in last month's records. Tom checks the numbers carefully and puts them in a clear table. They finish the report before lunch. Tom sends it to his manager, who asks him to explain one of the figures. In the afternoon, Tom answers the manager's question and plans his work for tomorrow. He leaves the office at five.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "Where does Tom work?",
+        "answer": "In an office",
+        "options": [
+          "In an office",
+          "On a farm",
+          "In a hospital"
+        ],
+        "why": "Tom works in an office."
+      },
+      {
+        "kind": "detail",
+        "prompt": "When is his meeting?",
+        "answer": "Nine",
+        "options": [
+          "Nine",
+          "Eight",
+          "Ten"
+        ],
+        "why": "His meeting is at nine."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What is the report about?",
+        "answer": "Sales",
+        "options": [
+          "Sales",
+          "Weather",
+          "Sports"
+        ],
+        "why": "He must prepare a sales report."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Who helps him?",
+        "answer": "Emma",
+        "options": [
+          "Emma",
+          "His brother",
+          "A customer"
+        ],
+        "why": "His colleague Emma helps him."
+      },
+      {
+        "kind": "detail",
+        "prompt": "When is the report finished?",
+        "answer": "Before lunch",
+        "options": [
+          "Before lunch",
+          "After dinner",
+          "Next week"
+        ],
+        "why": "They finish the report before lunch."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Who receives the report?",
+        "answer": "His manager",
+        "options": [
+          "His manager",
+          "His friend",
+          "His doctor"
+        ],
+        "why": "He sends the report to his manager."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Emma helps Tom find figures in last month's records.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "Emma helps find the figures in last month's records."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Tom leaves work at seven.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "He leaves the office at five."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What does the manager ask Tom to do after receiving the report?",
+        "answer": "Explain one of the figures",
+        "options": [
+          "Explain one of the figures",
+          "Buy a new computer",
+          "Leave the office immediately"
+        ],
+        "why": "He asks Tom to explain one of the figures."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does “figures” mean in this text?",
+        "answer": "Numbers and amounts",
+        "options": [
+          "Numbers and amounts",
+          "Pictures of people",
+          "Office furniture"
+        ],
+        "why": "The figures show sales numbers."
+      }
+    ]
+  },
+  "18": {
+    "passage": "Mia has visited Italy twice, but she has never visited Japan. Her first trip to Italy was with her parents. On her second trip, she travelled alone and visited museums. She enjoyed learning about art and took photographs of several famous paintings. Next year, she hopes to visit Japan with a friend. They want to see some old temples and try local food. She is saving money for the journey and has started learning a few words of Japanese. She practises for ten minutes each evening using a book from the library.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "How many times has Mia visited Italy?",
+        "answer": "Twice",
+        "options": [
+          "Twice",
+          "Once",
+          "Three times"
+        ],
+        "why": "Mia has visited Italy twice."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Who went with Mia on her first trip?",
+        "answer": "Her parents",
+        "options": [
+          "Her parents",
+          "Her classmates",
+          "Nobody"
+        ],
+        "why": "Her parents went with her on her first trip."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How did she travel on her second trip?",
+        "answer": "Alone",
+        "options": [
+          "Alone",
+          "With her parents",
+          "With her teacher"
+        ],
+        "why": "On her second trip, she travelled alone."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did she visit?",
+        "answer": "Museums",
+        "options": [
+          "Museums",
+          "Factories",
+          "Hospitals"
+        ],
+        "why": "She visited museums."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Where does she hope to go next year?",
+        "answer": "Japan",
+        "options": [
+          "Japan",
+          "Italy",
+          "Canada"
+        ],
+        "why": "She hopes to visit Japan next year."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why is she saving money?",
+        "answer": "For a journey",
+        "options": [
+          "For a journey",
+          "For a new house",
+          "For a bicycle"
+        ],
+        "why": "She is saving money for the journey."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Mia has already visited Japan.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "She has never visited Japan."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Mia practises Japanese for ten minutes each evening.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "She practises for ten minutes each evening."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What do Mia and her friend want to do in Japan?",
+        "answer": "See temples and try local food",
+        "options": [
+          "See temples and try local food",
+          "Visit their old school",
+          "Work in an Italian museum"
+        ],
+        "why": "They want to see old temples and try local food."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does “local food” mean here?",
+        "answer": "Food from the place they visit",
+        "options": [
+          "Food from the place they visit",
+          "Food they bring from home",
+          "Food that is always expensive"
+        ],
+        "why": "Local food is food from that area."
+      }
+    ]
+  },
+  "19": {
+    "passage": "To reach the bank, walk straight from the school and turn left at the bridge. The bank is next to the park. It is opposite a small cafe. The walk takes about ten minutes. If you reach the supermarket, you have gone too far. The bank closes at four today, so try to arrive well before then. There is a bus stop near the school, but the walk is easy. After visiting the bank, you can have a cup of tea in the cafe. To return to school, follow the same route in the opposite direction.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "Where does the route to the bank begin?",
+        "answer": "The school",
+        "options": [
+          "The school",
+          "The bank",
+          "The cafe"
+        ],
+        "why": "The route starts at the school."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Where should you turn left?",
+        "answer": "At the bridge",
+        "options": [
+          "At the bridge",
+          "At the supermarket",
+          "At the park entrance"
+        ],
+        "why": "Turn left at the bridge."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What is next to the bank?",
+        "answer": "The park",
+        "options": [
+          "The park",
+          "The school",
+          "The station"
+        ],
+        "why": "The bank is next to the park."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What is opposite the bank?",
+        "answer": "A cafe",
+        "options": [
+          "A cafe",
+          "A hospital",
+          "A hotel"
+        ],
+        "why": "A small cafe is opposite the bank."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How long does the walk take?",
+        "answer": "Ten minutes",
+        "options": [
+          "Ten minutes",
+          "Twenty minutes",
+          "An hour"
+        ],
+        "why": "The walk takes about ten minutes."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What shows you have gone too far?",
+        "answer": "The supermarket",
+        "options": [
+          "The supermarket",
+          "The bridge",
+          "The school"
+        ],
+        "why": "If you reach the supermarket, you have gone too far."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The bank closes at four today.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "The bank closes at four."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "You should turn right at the bridge on your way to the bank.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "The instructions say to turn left."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Where can you have tea after visiting the bank?",
+        "answer": "In the cafe opposite the bank",
+        "options": [
+          "In the cafe opposite the bank",
+          "In the school office",
+          "On the bridge"
+        ],
+        "why": "The cafe is opposite the bank."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does “route” mean in this text?",
+        "answer": "The way from one place to another",
+        "options": [
+          "The way from one place to another",
+          "The price of a ticket",
+          "The name of a building"
+        ],
+        "why": "The route is the path you follow."
+      }
+    ]
+  },
+  "20": {
+    "passage": "Nina visits a restaurant with her friend at lunchtime. She orders soup and rice, while her friend chooses fish. They drink water because it is a hot day. The waiter brings the food quickly. Nina enjoys the soup but thinks the rice is cold. She politely tells the waiter about the problem. He takes the rice back to the kitchen and brings a warm plate a few minutes later. Nina thanks him because the food is now much better. After lunch, she asks for the bill and pays for both meals.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "Who joins Nina?",
+        "answer": "Her friend",
+        "options": [
+          "Her friend",
+          "Her father",
+          "Her teacher"
+        ],
+        "why": "Nina goes to the restaurant with her friend."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What does Nina order?",
+        "answer": "Soup and rice",
+        "options": [
+          "Soup and rice",
+          "Fish and chips",
+          "Bread and cheese"
+        ],
+        "why": "She orders soup and rice."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What does her friend choose?",
+        "answer": "Fish",
+        "options": [
+          "Fish",
+          "Soup",
+          "Chicken"
+        ],
+        "why": "Her friend chooses fish."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why do they drink water?",
+        "answer": "It is hot",
+        "options": [
+          "It is hot",
+          "It is snowing",
+          "They dislike the waiter"
+        ],
+        "why": "They drink water because it is a hot day."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What problem does Nina notice?",
+        "answer": "The rice is cold",
+        "options": [
+          "The rice is cold",
+          "The soup is cold",
+          "The fish is missing"
+        ],
+        "why": "Nina notices that her rice is cold."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Who pays for both meals?",
+        "answer": "Nina",
+        "options": [
+          "Nina",
+          "Her friend",
+          "The waiter"
+        ],
+        "why": "Nina pays for both meals."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The waiter brings a new warm plate of rice.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "He takes the cold rice away and brings a warm plate."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Nina pays only for her own meal.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "She pays for both meals."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why does Nina thank the waiter?",
+        "answer": "He solves the problem with the rice",
+        "options": [
+          "He solves the problem with the rice",
+          "He gives her a different table",
+          "He brings the bill before the food"
+        ],
+        "why": "He replaces the cold rice with warm rice."
+      },
+      {
+        "kind": "word",
+        "prompt": "What is the “bill” at a restaurant?",
+        "answer": "A note showing what you must pay",
+        "options": [
+          "A note showing what you must pay",
+          "A list of available tables",
+          "A plate of food"
+        ],
+        "why": "The bill shows the cost of the meal."
+      }
+    ]
+  },
+  "21": {
+    "passage": "Ben stays at a hotel for two nights. Breakfast is included in the price. His room is on the third floor and has a view of the river. He asks reception for a map because he wants to explore the city. On Saturday, he walks to a market and visits a museum. He returns to the hotel in the evening and packs most of his things. On Sunday, he checks out at eleven and takes a taxi to the airport. Before leaving, he checks the room to make sure he has not forgotten anything.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "How long does Ben stay?",
+        "answer": "Two nights",
+        "options": [
+          "Two nights",
+          "One night",
+          "Three nights"
+        ],
+        "why": "Ben stays for two nights."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Which meal is included?",
+        "answer": "Breakfast",
+        "options": [
+          "Breakfast",
+          "Lunch",
+          "Dinner"
+        ],
+        "why": "Breakfast is included in the price."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Where is his room?",
+        "answer": "Third floor",
+        "options": [
+          "Third floor",
+          "Ground floor",
+          "Fifth floor"
+        ],
+        "why": "His room is on the third floor."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What can he see from his room?",
+        "answer": "The river",
+        "options": [
+          "The river",
+          "The airport",
+          "The mountains"
+        ],
+        "why": "He can see the river from his room."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why does he ask for a map?",
+        "answer": "To explore the city",
+        "options": [
+          "To explore the city",
+          "To find his room key",
+          "To order food"
+        ],
+        "why": "He wants to explore the city."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How does he reach the airport?",
+        "answer": "By taxi",
+        "options": [
+          "By taxi",
+          "By train",
+          "On foot"
+        ],
+        "why": "He takes a taxi to the airport."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Ben visits a museum on Saturday.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "He visits a museum on Saturday."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Ben leaves the hotel on Monday.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "He checks out on Sunday."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why does Ben check the room before leaving?",
+        "answer": "To make sure he has all his things",
+        "options": [
+          "To make sure he has all his things",
+          "To move to another room",
+          "To look for a map"
+        ],
+        "why": "He wants to make sure he has not forgotten anything."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does “checks out” mean at a hotel?",
+        "answer": "Finishes his stay and leaves",
+        "options": [
+          "Finishes his stay and leaves",
+          "Goes to the hotel restaurant",
+          "Books a new room"
+        ],
+        "why": "Checking out means completing a hotel stay and leaving."
+      }
+    ]
+  },
+  "22": {
+    "passage": "The train to town leaves at six from platform two. Emma arrives at the station at five thirty. She buys a ticket and waits near the platform. An announcement says the train is ten minutes late. Emma calls her brother to explain the delay. He will meet her at the station in town. While waiting, Emma reads a magazine and checks the departure board. The board still shows platform two, so she does not need to move. The train finally leaves at six ten. Emma sends another message when she is on the train.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "Where is the train going?",
+        "answer": "To town",
+        "options": [
+          "To town",
+          "To the airport",
+          "To the coast"
+        ],
+        "why": "The train is going to town."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Which platform is correct?",
+        "answer": "Two",
+        "options": [
+          "Two",
+          "One",
+          "Three"
+        ],
+        "why": "It leaves from platform two."
+      },
+      {
+        "kind": "detail",
+        "prompt": "When does Emma arrive?",
+        "answer": "Five thirty",
+        "options": [
+          "Five thirty",
+          "Six thirty",
+          "Seven"
+        ],
+        "why": "Emma arrives at five thirty."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How late is the train?",
+        "answer": "Ten minutes",
+        "options": [
+          "Ten minutes",
+          "Thirty minutes",
+          "An hour"
+        ],
+        "why": "The train is ten minutes late."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Who does Emma call?",
+        "answer": "Her brother",
+        "options": [
+          "Her brother",
+          "Her teacher",
+          "Her boss"
+        ],
+        "why": "She calls her brother."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why does she call him?",
+        "answer": "To explain the delay",
+        "options": [
+          "To explain the delay",
+          "To buy a ticket",
+          "To cancel his trip"
+        ],
+        "why": "She wants to explain the delay."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The platform changes while Emma waits.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "The board still shows platform two."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Emma sends a message after getting on the train.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "She sends another message when she is on the train."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What time does the train actually leave?",
+        "answer": "At six ten",
+        "options": [
+          "At six ten",
+          "At five thirty",
+          "At six thirty"
+        ],
+        "why": "The train finally leaves at six ten."
+      },
+      {
+        "kind": "word",
+        "prompt": "What is an “announcement” at a station?",
+        "answer": "Information spoken or shown to passengers",
+        "options": [
+          "Information spoken or shown to passengers",
+          "A ticket for a journey",
+          "A bag left on the train"
+        ],
+        "why": "The announcement tells passengers the train is late."
+      }
+    ]
+  },
+  "23": {
+    "passage": "Omar cannot call his friend because his phone battery is empty. He has left his charger at home. He asks a colleague for help, but her charger does not fit his phone. During lunch, he visits a nearby shop and buys a suitable charger. The shop assistant checks the phone model before showing him which charger to buy. Omar charges his phone at work and calls his friend later. He also puts the new charger in his office drawer. Now he will have one at home and one at work.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "Why can't Omar call his friend?",
+        "answer": "His battery is empty",
+        "options": [
+          "His battery is empty",
+          "His phone is lost",
+          "His friend is asleep"
+        ],
+        "why": "His phone battery is empty."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Where is his charger?",
+        "answer": "At home",
+        "options": [
+          "At home",
+          "In his car",
+          "At the shop"
+        ],
+        "why": "He left his charger at home."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Who tries to help?",
+        "answer": "A colleague",
+        "options": [
+          "A colleague",
+          "A doctor",
+          "A driver"
+        ],
+        "why": "A colleague tries to help him."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why cannot he use her charger?",
+        "answer": "It does not fit",
+        "options": [
+          "It does not fit",
+          "It is too expensive",
+          "It is broken"
+        ],
+        "why": "Her charger does not fit his phone."
+      },
+      {
+        "kind": "detail",
+        "prompt": "When does he visit the shop?",
+        "answer": "During lunch",
+        "options": [
+          "During lunch",
+          "Before breakfast",
+          "At midnight"
+        ],
+        "why": "He visits the shop during lunch."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What does he do after charging?",
+        "answer": "Calls his friend",
+        "options": [
+          "Calls his friend",
+          "Sells his phone",
+          "Goes to sleep"
+        ],
+        "why": "He calls his friend after charging his phone."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The shop assistant checks Omar's phone model.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "The assistant checks the model to find a suitable charger."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Omar takes the new charger home.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "He leaves the new charger in his office drawer."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why does Omar leave the new charger at work?",
+        "answer": "He can charge his phone there in the future",
+        "options": [
+          "He can charge his phone there in the future",
+          "He does not have a phone at home",
+          "He wants to sell the charger later"
+        ],
+        "why": "He keeps one charger at home and another at work."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does “suitable” mean here?",
+        "answer": "Right for the particular phone",
+        "options": [
+          "Right for the particular phone",
+          "Smaller than every other charger",
+          "Already broken"
+        ],
+        "why": "A suitable charger works with Omar's phone."
+      }
+    ]
+  },
+  "24": {
+    "passage": "Lola enjoys painting and attends an art club on Saturdays. The club meets in a library. At first, she paints flowers, but now she is learning to paint people. Her teacher gives her advice about colours and how to mix them. Lola wants to show her best picture at a small exhibition next month. She practises at home twice a week. Her friend agrees to help her choose a picture for the exhibition. Before each club meeting, Lola puts her brushes and paints in a bag. She is pleased with her progress.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "What is Lola's hobby?",
+        "answer": "Painting",
+        "options": [
+          "Painting",
+          "Swimming",
+          "Dancing"
+        ],
+        "why": "Lola enjoys painting."
+      },
+      {
+        "kind": "detail",
+        "prompt": "When does the club meet?",
+        "answer": "Saturday",
+        "options": [
+          "Saturday",
+          "Tuesday",
+          "Friday"
+        ],
+        "why": "The art club meets on Saturdays."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Where does it meet?",
+        "answer": "A library",
+        "options": [
+          "A library",
+          "A stadium",
+          "A cafe"
+        ],
+        "why": "The club meets in a library."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What is she learning to paint now?",
+        "answer": "People",
+        "options": [
+          "People",
+          "Flowers",
+          "Cars"
+        ],
+        "why": "She is learning to paint people."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What does her teacher advise her about?",
+        "answer": "Colours",
+        "options": [
+          "Colours",
+          "Cooking",
+          "Travel"
+        ],
+        "why": "Her teacher gives advice about colours."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What event is Lola preparing for next month?",
+        "answer": "An exhibition",
+        "options": [
+          "An exhibition",
+          "An exam",
+          "A sports competition"
+        ],
+        "why": "She wants to show a picture at an exhibition."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Lola practises painting at home twice a week.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "She practises at home twice a week."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Lola's friend will choose a new hobby for her.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "Her friend will help choose a picture."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What does Lola pack before each meeting?",
+        "answer": "Brushes and paints",
+        "options": [
+          "Brushes and paints",
+          "Books and food",
+          "Sports shoes and a ball"
+        ],
+        "why": "She puts her brushes and paints in a bag."
+      },
+      {
+        "kind": "word",
+        "prompt": "What is an “exhibition” in this text?",
+        "answer": "An event where people can see artworks",
+        "options": [
+          "An event where people can see artworks",
+          "A lesson about football",
+          "A shop that sells clothes"
+        ],
+        "why": "At an exhibition, artworks are displayed for people to see."
+      }
+    ]
+  },
+  "25": {
+    "passage": "Our football team trains on Tuesday and plays a match on Friday. This week, our goalkeeper is ill, so another player will take his place. The coach asks us to arrive early for extra practice. We bring water and warm clothes because the weather is cold. During practice, we learn how to pass the ball more quickly. Our coach also asks us to listen to one another and help the new goalkeeper. We hope to win, but he says teamwork is more important. After the match, we will discuss what went well.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "When does the team train?",
+        "answer": "Tuesday",
+        "options": [
+          "Tuesday",
+          "Friday",
+          "Sunday"
+        ],
+        "why": "The team trains on Tuesday."
+      },
+      {
+        "kind": "detail",
+        "prompt": "When is the match?",
+        "answer": "Friday",
+        "options": [
+          "Friday",
+          "Monday",
+          "Thursday"
+        ],
+        "why": "The match is on Friday."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why is the goalkeeper absent?",
+        "answer": "He is ill",
+        "options": [
+          "He is ill",
+          "He is on holiday",
+          "He has retired"
+        ],
+        "why": "The goalkeeper is ill."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why must players arrive early?",
+        "answer": "For extra practice",
+        "options": [
+          "For extra practice",
+          "To buy tickets",
+          "To meet fans"
+        ],
+        "why": "The coach asks them to come early for extra practice."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why do they bring warm clothes?",
+        "answer": "The weather is cold",
+        "options": [
+          "The weather is cold",
+          "The weather is hot",
+          "The coach sells clothes"
+        ],
+        "why": "The weather is cold."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What does the coach value most?",
+        "answer": "Teamwork",
+        "options": [
+          "Teamwork",
+          "Winning every match",
+          "Expensive equipment"
+        ],
+        "why": "The coach says teamwork is more important than winning."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Another player will take the goalkeeper's place.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "Another player is replacing the ill goalkeeper."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The players bring warm clothes because the weather is hot.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "They bring warm clothes because the weather is cold."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What does the team learn during practice?",
+        "answer": "To pass the ball more quickly",
+        "options": [
+          "To pass the ball more quickly",
+          "To sell match tickets",
+          "To play without a goalkeeper"
+        ],
+        "why": "They learn to pass the ball more quickly."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does “teamwork” mean?",
+        "answer": "Working together to reach a goal",
+        "options": [
+          "Working together to reach a goal",
+          "Playing without other people",
+          "Buying equipment for a match"
+        ],
+        "why": "Teamwork means players cooperate and help each other."
+      }
+    ]
+  },
+  "26": {
+    "passage": "Sam saves ten dollars each week to buy a bicycle. The bicycle costs eighty dollars. He already has thirty dollars in a box at home. He decides not to buy snacks after school so he can save more. His father offers to help him repair the bicycle if it breaks. Sam writes down how much money he puts in the box each week. He does not want to borrow money because he wants to pay for it himself. If he keeps saving ten dollars a week, he can buy the bicycle in five more weeks. He hopes to ride it to school.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "What is Sam saving for?",
+        "answer": "A bicycle",
+        "options": [
+          "A bicycle",
+          "A phone",
+          "A computer"
+        ],
+        "why": "Sam is saving for a bicycle."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How much does he save weekly?",
+        "answer": "Ten dollars",
+        "options": [
+          "Ten dollars",
+          "Five dollars",
+          "Twenty dollars"
+        ],
+        "why": "He saves ten dollars each week."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How much does the bicycle cost?",
+        "answer": "Eighty dollars",
+        "options": [
+          "Eighty dollars",
+          "Thirty dollars",
+          "Fifty dollars"
+        ],
+        "why": "The bicycle costs eighty dollars."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How much more does he need?",
+        "answer": "Fifty dollars",
+        "options": [
+          "Fifty dollars",
+          "Thirty dollars",
+          "Eighty dollars"
+        ],
+        "why": "Eighty minus thirty is fifty dollars."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What does Sam stop buying after school?",
+        "answer": "Snacks",
+        "options": [
+          "Snacks",
+          "Books",
+          "School tickets"
+        ],
+        "why": "He stops buying snacks after school."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How does his father offer to help?",
+        "answer": "By helping repair the bicycle",
+        "options": [
+          "By helping repair the bicycle",
+          "By buying a car",
+          "By paying for snacks"
+        ],
+        "why": "His father offers to help repair the bicycle."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Sam already has thirty dollars.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "He has thirty dollars in a box."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Sam wants to borrow the rest of the money.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "He wants to pay for the bicycle himself."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How many more weeks does Sam need if he saves ten dollars each week?",
+        "answer": "Five weeks",
+        "options": [
+          "Five weeks",
+          "Three weeks",
+          "Eight weeks"
+        ],
+        "why": "He needs fifty dollars, so at ten dollars a week he needs five weeks."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does “borrow” mean here?",
+        "answer": "Take money that you must give back",
+        "options": [
+          "Take money that you must give back",
+          "Put money in a box",
+          "Pay for snacks"
+        ],
+        "why": "Borrowing money means receiving it and later paying it back."
+      }
+    ]
+  },
+  "27": {
+    "passage": "Mina revises English every evening before her exam. She finds listening difficult, so she listens to short recordings and writes notes. Her friend helps her practise speaking on Wednesdays. Mina takes a short break after thirty minutes of study. She sometimes uses a dictionary when she finds an unfamiliar word. On the evening before the exam, she prepares her pens and puts her books away early. She goes to bed early because she wants to feel fresh on exam day. She plans to leave home in plenty of time the next morning.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "What subject is Mina studying?",
+        "answer": "English",
+        "options": [
+          "English",
+          "History",
+          "Maths"
+        ],
+        "why": "Mina is revising English."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Which skill is difficult for her?",
+        "answer": "Listening",
+        "options": [
+          "Listening",
+          "Reading",
+          "Writing"
+        ],
+        "why": "Listening is difficult for her."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What does she do while listening?",
+        "answer": "Writes notes",
+        "options": [
+          "Writes notes",
+          "Draws pictures",
+          "Plays games"
+        ],
+        "why": "She writes notes while listening."
+      },
+      {
+        "kind": "detail",
+        "prompt": "When does she practise speaking with her friend?",
+        "answer": "Wednesday",
+        "options": [
+          "Wednesday",
+          "Saturday",
+          "Monday"
+        ],
+        "why": "She practises speaking on Wednesdays."
+      },
+      {
+        "kind": "detail",
+        "prompt": "When does she take a break?",
+        "answer": "After thirty minutes",
+        "options": [
+          "After thirty minutes",
+          "After five hours",
+          "Before starting"
+        ],
+        "why": "She takes a break after thirty minutes."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why does she go to bed early?",
+        "answer": "To feel fresh",
+        "options": [
+          "To feel fresh",
+          "To miss the exam",
+          "To watch television"
+        ],
+        "why": "She wants to feel fresh on exam day."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Mina uses a dictionary for unfamiliar words.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "She sometimes uses a dictionary when she finds an unfamiliar word."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Mina plans to study all night before the exam.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "She puts her books away and goes to bed early."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What does Mina prepare the evening before the exam?",
+        "answer": "Her pens",
+        "options": [
+          "Her pens",
+          "A new phone",
+          "A football"
+        ],
+        "why": "She prepares her pens before putting her books away."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does “revises” mean in this text?",
+        "answer": "Studies again to remember information",
+        "options": [
+          "Studies again to remember information",
+          "Leaves school early",
+          "Writes a new timetable"
+        ],
+        "why": "She studies English again to prepare for the exam."
+      }
+    ]
+  },
+  "28": {
+    "passage": "The school collects paper and plastic for recycling every Friday. Students put the materials in separate boxes near the entrance. A local company collects the boxes in the afternoon. The school uses the money it receives to buy plants for the garden. At first, some pupils put paper in the plastic box by mistake. The teachers made clear signs for each box to help everyone sort the materials correctly. Now more students bring things to recycle every week. Teachers hope the project will encourage students to recycle at home too.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "What does the school collect?",
+        "answer": "Paper and plastic",
+        "options": [
+          "Paper and plastic",
+          "Food and clothes",
+          "Glass and shoes"
+        ],
+        "why": "The school collects paper and plastic."
+      },
+      {
+        "kind": "detail",
+        "prompt": "When is collection day?",
+        "answer": "Friday",
+        "options": [
+          "Friday",
+          "Monday",
+          "Tuesday"
+        ],
+        "why": "Collection day is Friday."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Where are the boxes?",
+        "answer": "Near the entrance",
+        "options": [
+          "Near the entrance",
+          "On the roof",
+          "In the kitchen"
+        ],
+        "why": "The boxes are near the entrance."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Who collects the boxes?",
+        "answer": "A local company",
+        "options": [
+          "A local company",
+          "The students' parents",
+          "A sports team"
+        ],
+        "why": "A local company collects the boxes."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What does the school buy with the money?",
+        "answer": "Plants",
+        "options": [
+          "Plants",
+          "Computers",
+          "Uniforms"
+        ],
+        "why": "The school buys plants for the garden."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What do teachers hope students will do?",
+        "answer": "Recycle at home",
+        "options": [
+          "Recycle at home",
+          "Stop using paper entirely",
+          "Leave school early"
+        ],
+        "why": "Teachers hope students will recycle at home."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Students use the same box for paper and plastic.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "The materials go in separate boxes."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Teachers made signs to help pupils sort the materials.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "Teachers made clear signs for each box."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What problem did the teachers try to solve with the signs?",
+        "answer": "Paper was sometimes put in the plastic box",
+        "options": [
+          "Paper was sometimes put in the plastic box",
+          "The garden had too many plants",
+          "The company arrived early"
+        ],
+        "why": "Some pupils put paper in the wrong box."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does “separate” mean in this text?",
+        "answer": "Not together",
+        "options": [
+          "Not together",
+          "In the same box",
+          "Very heavy"
+        ],
+        "why": "Paper and plastic go in different boxes."
+      }
+    ]
+  },
+  "29": {
+    "passage": "Tim is nervous before his first exam. His friend Leo helps him practise questions in the library. Tim feels better after answering several questions correctly. On exam morning, he arrives early and reads the instructions carefully. Before he starts, he takes a moment to look at the whole paper. He answers the easier questions first and returns to the difficult ones later. After the exam, he thanks Leo for helping him prepare. He is pleased that he finished on time. He decides to prepare earlier for his next test so he will feel more confident.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "Why is Tim nervous?",
+        "answer": "His first exam",
+        "options": [
+          "His first exam",
+          "A football match",
+          "A birthday party"
+        ],
+        "why": "Tim is nervous about his first exam."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Who helps him?",
+        "answer": "Leo",
+        "options": [
+          "Leo",
+          "His teacher",
+          "His sister"
+        ],
+        "why": "His friend Leo helps him."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Where do they practise?",
+        "answer": "The library",
+        "options": [
+          "The library",
+          "The park",
+          "The restaurant"
+        ],
+        "why": "They practise in the library."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What makes Tim feel better?",
+        "answer": "Answering questions correctly",
+        "options": [
+          "Answering questions correctly",
+          "Leaving school",
+          "Buying a new bag"
+        ],
+        "why": "Answering questions correctly makes Tim feel better."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What does he do before answering exam questions?",
+        "answer": "Reads instructions",
+        "options": [
+          "Reads instructions",
+          "Calls Leo",
+          "Goes home"
+        ],
+        "why": "He reads the instructions carefully."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What will Tim do differently next time?",
+        "answer": "Prepare earlier",
+        "options": [
+          "Prepare earlier",
+          "Skip practice",
+          "Arrive late"
+        ],
+        "why": "He decides to prepare earlier next time."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Tim arrives late on exam morning.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "He arrives early."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Tim finishes the exam on time.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "He is pleased that he finished on time."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What does Tim do with the difficult questions?",
+        "answer": "Returns to them after the easier questions",
+        "options": [
+          "Returns to them after the easier questions",
+          "Leaves the exam immediately",
+          "Asks Leo for answers during the exam"
+        ],
+        "why": "He answers the easier ones first and returns to difficult questions later."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does “confident” mean here?",
+        "answer": "Feeling sure of your ability",
+        "options": [
+          "Feeling sure of your ability",
+          "Feeling very cold",
+          "Feeling angry with a friend"
+        ],
+        "why": "He wants to feel sure that he can do well."
+      }
+    ]
+  },
+  "30": {
+    "passage": "Eva mixes flour, eggs and milk to make pancakes for breakfast. She heats a pan and adds a little oil. Her first pancake is too dark because the pan is very hot. She turns the heat down and the next pancakes cook well. Her brother helps by putting plates on the table. He puts fruit on his pancakes, while Eva prefers honey. They make enough pancakes for their parents too. When everyone finishes breakfast, Eva washes the pan and her brother washes the plates. Eva decides to make pancakes again next weekend.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "What is Eva making?",
+        "answer": "Pancakes",
+        "options": [
+          "Pancakes",
+          "Bread",
+          "Soup"
+        ],
+        "why": "Eva is making pancakes."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Which liquid does she mix with flour and eggs?",
+        "answer": "Milk",
+        "options": [
+          "Milk",
+          "Juice",
+          "Tea"
+        ],
+        "why": "She uses milk with flour and eggs."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why is the first pancake too dark?",
+        "answer": "The pan is too hot",
+        "options": [
+          "The pan is too hot",
+          "The flour is old",
+          "She adds fruit"
+        ],
+        "why": "The pan is very hot, so the first pancake is too dark."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How does she solve the problem?",
+        "answer": "Turns the heat down",
+        "options": [
+          "Turns the heat down",
+          "Adds more sugar",
+          "Changes the flour"
+        ],
+        "why": "She turns the heat down."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What does her brother add?",
+        "answer": "Fruit",
+        "options": [
+          "Fruit",
+          "Cheese",
+          "Honey"
+        ],
+        "why": "Her brother puts fruit on his pancakes."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What does Eva prefer?",
+        "answer": "Honey",
+        "options": [
+          "Honey",
+          "Salt",
+          "Butter"
+        ],
+        "why": "Eva prefers honey."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Eva makes enough pancakes for her parents.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "They make enough for their parents too."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Eva's brother washes the pan after breakfast.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "Eva washes the pan, and her brother washes the plates."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What is Eva going to make again next weekend?",
+        "answer": "Pancakes",
+        "options": [
+          "Pancakes",
+          "Soup",
+          "Bread"
+        ],
+        "why": "She decides to make pancakes again next weekend."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does “turns the heat down” mean?",
+        "answer": "Makes the pan less hot",
+        "options": [
+          "Makes the pan less hot",
+          "Moves the table closer",
+          "Adds more flour"
+        ],
+        "why": "Eva makes the pan less hot so the pancakes cook well."
+      }
+    ]
+  },
+  "31": {
+    "passage": "Alex grew up in a village and moved to a city to study. At first, he missed his family and found the city noisy. He joined a student club and made new friends. One of his friends showed him a quiet place near the college where he could study. During holidays, Alex returns to the village to help his parents. He also helps his younger brother with schoolwork. After finishing his course, he hopes to work as a teacher near his hometown. Although he enjoys city life now, he wants to stay close to his family.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "Where did Alex grow up?",
+        "answer": "A village",
+        "options": [
+          "A village",
+          "A city",
+          "An island"
+        ],
+        "why": "Alex grew up in a village."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why did he move?",
+        "answer": "To study",
+        "options": [
+          "To study",
+          "To buy a farm",
+          "To visit a friend"
+        ],
+        "why": "He moved to the city to study."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did he dislike at first?",
+        "answer": "The noise",
+        "options": [
+          "The noise",
+          "The food",
+          "The weather"
+        ],
+        "why": "He found the city noisy."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How did he make friends?",
+        "answer": "Joined a student club",
+        "options": [
+          "Joined a student club",
+          "Bought a car",
+          "Changed his name"
+        ],
+        "why": "He made friends after joining a student club."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What does he do during holidays?",
+        "answer": "Helps his parents",
+        "options": [
+          "Helps his parents",
+          "Works abroad",
+          "Stays at college"
+        ],
+        "why": "He returns to the village to help his parents."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What job does he hope to do?",
+        "answer": "Teacher",
+        "options": [
+          "Teacher",
+          "Driver",
+          "Doctor"
+        ],
+        "why": "He hopes to become a teacher."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Alex helps his younger brother with schoolwork.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "Alex helps his younger brother with schoolwork."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Alex wants to work far away from his hometown.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "He hopes to work as a teacher near his hometown."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How did a new friend help Alex?",
+        "answer": "Showed him a quiet place to study",
+        "options": [
+          "Showed him a quiet place to study",
+          "Bought him a house",
+          "Took him back to his village immediately"
+        ],
+        "why": "A friend showed him a quiet place near the college."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does “hometown” mean in this text?",
+        "answer": "The place someone comes from",
+        "options": [
+          "The place someone comes from",
+          "The largest city in a country",
+          "A place where students buy books"
+        ],
+        "why": "Alex's hometown is where he comes from."
+      }
+    ]
+  }
+}
