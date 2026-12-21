@@ -29,7 +29,7 @@ jobs:
       - name: Record A1 dialogue speakers
         run: |
           set -euo pipefail
-          python -m pip install edge-tts
+          python -m pip install edge-tts imageio-ffmpeg
           python scripts/revision260/audio.py "$RUNNER_TEMP/dialogue-audio/audio.json"
       - uses: actions/upload-artifact@v4
         with:
