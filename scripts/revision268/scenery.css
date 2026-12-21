@@ -1,0 +1,17 @@
+/* Existing map dimensions and controls are unchanged. */
+.gardenMap268{background:#86bd68}
+.gardenMap268 .scenery180{background:#86bd68!important;pointer-events:none;overflow:hidden}
+.gardenMap268 .road180{filter:drop-shadow(0 3px 2px #365c3b55)}
+.gardenMap268 .garden268{width:100%;height:100%;display:block}
+.gardenMap268 .riverFlow268{animation:gardenFlow268 3s linear infinite}
+.gardenMap268 .riverFlowAlt268{animation-duration:3.8s;animation-delay:-1.7s}
+.gardenMap268 .cascade268{animation:gardenCascade268 .58s linear infinite}
+.gardenMap268 .foam268{animation:gardenFoam268 1.7s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
+.gardenMap268 .butterfly268{animation:gardenButterfly268 3s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
+.gardenMap268 .scenery180:not(.gardenVisible268) *{animation-play-state:paused!important}
+.gardenMap268.motionOff190 *{animation:none!important}
+@media(prefers-reduced-motion:reduce){.gardenMap268 *{animation:none!important}}
+@keyframes gardenFlow268{to{stroke-dashoffset:-105}}
+@keyframes gardenCascade268{to{stroke-dashoffset:-10}}
+@keyframes gardenFoam268{to{transform:scale(1.06,.8);opacity:.45}}
+@keyframes gardenButterfly268{0%{transform:translate(0,0) scaleX(1)}25%{transform:translate(3px,-4px) scaleX(.45)}50%{transform:translate(-2px,-8px) scaleX(1)}75%{transform:translate(3px,-4px) scaleX(.5)}100%{transform:translate(0,-3px) scaleX(1)}}
