@@ -1,0 +1,644 @@
+# 0
+m|I ___ ready for school.|am|is|are
+m|My friends ___ at the park.|are|is|am
+m|___ your sister a student?|Is|Are|Am
+c|He is not tired.|He not is tired.|He are not tired.
+t|We ___ (be) happy.|are
+o|Are you from Hissor?
+# 1
+m|Anna has a dog. ___ dog is small.|Her|His|Their
+m|My brother has a bike. ___ bike is red.|His|Her|Our
+m|We live here. This is ___ house.|our|their|his
+c|They love their parents.|They love they parents.|They love theirs parents.
+t|The cat drinks ___ (its/it) milk.|its
+o|This is my father's bag.
+# 2
+m|There are three ___ in the room.|children|childs|childes
+m|I have two ___ on my desk.|boxes|boxs|boxies
+m|She has five ___.|dresses|dresss|dressies
+c|The babies are sleeping.|The babys are sleeping.|The baby are sleeping.
+t|Write the plural: one tooth, two ___.|teeth
+o|We have four red apples.
+# 3
+m|I need ___ umbrella.|an|a|the an
+m|She is ___ teacher.|a|an|a an
+m|There is a cat in the garden. ___ cat is black.|The|An|A
+c|He is an honest man.|He is a honest man.|He is an a honest man.
+t|I saw ___ (a/an) elephant.|an
+o|She has a new book.
+# 4
+m|There ___ a chair in the room.|is|are|am
+m|There ___ two windows upstairs.|are|is|am
+m|___ there any books on the table?|Are|Is|Am
+c|There isn't a garage.|There aren't a garage.|There not is a garage.
+t|There ___ (be) three beds.|are
+o|There is a small garden.
+# 5
+m|___ pen here is mine.|This|These|Those
+m|___ shoes over there are yours.|Those|That|This
+m|___ books here are new.|These|This|That
+c|That is my school over there.|Those is my school over there.|These is my school over there.
+t|___ (this/these) apples here are fresh.|These
+o|These are my new glasses.
+# 6
+m|She ___ English every day.|studies|study|studying
+m|We ___ to school on Saturdays.|go|goes|going
+m|___ he play football?|Does|Do|Is
+c|He doesn't drink coffee.|He don't drink coffee.|He doesn't drinks coffee.
+t|My father ___ (work) in a shop.|works
+o|Do they live near here?
+# 7
+m|She wears a ___ dress.|blue|blues|blue's
+m|Two ___ houses stand here.|small|smalls|small's
+m|The soup ___ hot.|is|are|be
+c|They are happy children.|They are children happys.|They are happies children.
+t|Write the correct adjective form: two ___ (green) trees.|green
+o|I have a red bag.
+# 8
+m|A bird can ___.|fly|flies|flying
+m|She ___ swim, but she can't dive.|can|cans|can to
+m|___ you ride a bicycle?|Can|Do can|Are can
+c|He cannot speak Chinese.|He cannot speaks Chinese.|He cannot to speak Chinese.
+t|Can they ___ (play) tennis?|play
+o|I can read English.
+# 9
+m|The ball is on the floor, directly ___ the table.|under|above|over
+m|The clock is ___ the wall.|on|in|between
+m|The bank is next ___ the shop.|to|of|at
+c|The cat is in the box.|The cat is in on the box.|The cat is in to the box.
+t|The shoes are ___ (on/in) the closed bag.|in
+o|The school is near the park.
+# 10
+m|It ___ snowing now.|is|are|am
+m|It ___ cold yesterday.|was|were|are
+m|___ it raining now?|Is|Are|Do
+c|It is windy today.|Is windy today.|It are windy today.
+t|It ___ (be) sunny today.|is
+o|It is raining outside.
+# 11
+m|I would like ___ cup of tea.|a|to|an
+m|We would like ___ go home.|to|for|at
+m|___ you like some juice?|Would|Do would|Are
+c|She would like to travel.|She would likes to travel.|She would like travel.
+t|He would like ___ (to/for) buy a ticket.|to
+o|Would you like some water?
+# 12
+m|Yesterday she ___ to the market.|went|go|goes
+m|They ___ the film last night.|watched|watch|watching
+m|Did he ___ his homework?|finish|finished|finishes
+c|We didn't visit the museum.|We didn't visited the museum.|We don't visited the museum.
+t|I ___ (buy) a book yesterday.|bought
+o|Did you call your friend?
+# 13
+m|She ___ going to study tonight.|is|are|am
+m|Look at those clouds. It is going ___ rain.|to|for|at
+m|What ___ you going to cook?|are|is|do
+c|They aren't going to travel tomorrow.|They don't going to travel tomorrow.|They aren't going travel tomorrow.
+t|I ___ (be) going to visit my uncle.|am
+o|Are you going to study?
+# 14
+m|You should ___ your teacher.|ask|asks|to ask
+m|He ___ stay up all night before the test.|shouldn't|shouldn't to|don't should
+m|___ I take an umbrella?|Should|Do should|Am should
+c|She should rest today.|She should to rest today.|She should rests today.
+t|You should ___ (sleep) early.|sleep
+o|We should leave now.
+# 15
+m|This book is ___ than that one.|cheaper|cheap|cheapest
+m|My room is ___ than yours.|bigger|more big|biggest
+m|This film is ___ than the first.|more interesting|interestinger|most interesting
+c|Her English is better than mine.|Her English is gooder than mine.|Her English is best than mine.
+t|Write the comparative: This road is ___ (long) than that one.|longer
+o|The train is faster than the bus.
+# 16
+m|How ___ apples do you need?|many|much|little
+m|How ___ rice is in the bag?|much|many|few
+m|There isn't ___ milk left.|much|many|few
+c|How many eggs are there?|How much eggs are there?|How many eggs is there?
+t|How ___ (much/many) water do you drink?|much
+o|How many chairs do we need?
+# 17
+m|She ___ to wear a uniform.|has|have|having
+m|We ___ to arrive on time.|have|has|having
+m|Does he ___ to work tomorrow?|have|has|having
+c|I don't have to get up early tomorrow.|I doesn't have to get up early tomorrow.|I don't has to get up early tomorrow.
+t|They ___ (have) to clean the room.|have
+o|Do you have to leave?
+# 18
+m|I have never ___ to Paris.|been|be|was
+m|She has already ___ her homework.|finished|finish|finishes
+m|___ you ever eaten sushi?|Have|Has|Did have
+c|They haven't seen the film yet.|They haven't saw the film yet.|They hasn't seen the film yet.
+t|He has ___ (lose) his keys.|lost
+o|Have you ever visited Samarkand?
+# 19
+m|___ left at the next corner.|Turn|Turns|Turning
+m|Don't ___ on the grass.|walk|walks|walking
+m|Please ___ your name here.|write|writes|writing
+c|Don't touch the wet paint.|Not touch the wet paint.|Doesn't touch the wet paint.
+t|___ (go) straight ahead.|Go
+o|Turn right at the bank.
+# 20
+m|I'd like ___ some soup, please.|to order|ordering|order
+m|Would you like ___ dessert?|some|to some|some to
+m|She would ___ a glass of water.|like|likes|liking
+c|We would like to see the menu.|We would like see the menu.|We would likes to see the menu.
+t|I'd like ___ (have) a sandwich.|to have
+o|Would you like another coffee?
+# 21
+m|Could I ___ an extra towel?|have|has|to have
+m|Could I ___ in early, please?|check|checked|checking
+m|___ I use your phone?|Could|Do could|Am
+c|Could I open the window?|Could I to open the window?|Could I opens the window?
+t|Could I ___ (borrow) your pen?|borrow
+o|Could I have the key?
+# 22
+m|Our flight ___ at nine tomorrow morning.|leaves|leave|leaving
+m|The museum ___ at ten every day.|opens|open|opening
+m|When ___ the next train arrive?|does|do|is
+c|The bus departs at six.|The bus depart at six.|The bus departing at six.
+t|The lesson ___ (start) at eight.|starts
+o|What time does the train leave?
+# 23
+m|They are ___ a new website now.|building|build|built
+m|She ___ talking on the phone.|is|are|am
+m|___ you using the computer right now?|Are|Do|Is
+c|He isn't working at the moment.|He doesn't working at the moment.|He isn't work at the moment.
+t|I am ___ (write) an email now.|writing
+o|Are they waiting outside?
+# 24
+m|I enjoy ___ books.|reading|to read|read
+m|She enjoys ___ in the park.|walking|to walk|walk
+m|They enjoy ___ together.|cooking|to cook|cook
+c|He enjoys playing the guitar.|He enjoys to play the guitar.|He enjoys play the guitar.
+t|We enjoy ___ (swim) in summer.|swimming
+o|My sister enjoys taking photos.
+# 25
+m|Our team can ___ fast.|run|runs|to run
+m|He can't ___ the ball very far.|throw|throws|throwing
+m|___ your brother play tennis?|Can|Does can|Is can
+c|She can jump very high.|She can jumps very high.|She cans jump very high.
+t|Can the players ___ (train) today?|train
+o|They can win the match.
+# 26
+m|We have ___ money to buy tickets.|enough|too|many of
+m|This bag isn't big ___ for everything.|enough|too|very
+m|He arrived early ___ to get a good seat.|enough|very|much
+c|We don't have enough chairs.|We don't have chairs enough.|We don't have too chairs.
+t|The room is warm ___ for the baby. (Use enough.)|enough
+o|We have enough time.
+# 27
+m|You must ___ your ticket.|show|shows|to show
+m|Students mustn't ___ during the exam.|talk|talking|to talk
+m|___ we bring our ID cards?|Must|Do must|Are must
+c|Everyone must follow the rules.|Everyone must follows the rules.|Everyone must to follow the rules.
+t|You must ___ (listen) carefully.|listen
+o|You must finish this task.
+# 28
+m|We should ___ less plastic.|use|uses|to use
+m|People ___ waste water.|shouldn't|shouldn't to|don't should
+m|___ we recycle these bottles?|Should|Do should|Are should
+c|You should switch off the lights.|You should switches off the lights.|You should to switch off the lights.
+t|We should ___ (protect) the environment.|protect
+o|We should save more energy.
+# 29
+m|The film was ___. I couldn't stop watching it.|exciting|excited|excite
+m|I felt ___ before the exam.|worried|worrying|worry
+m|The instructions were ___; nobody understood them.|confusing|confused|confuse
+c|I'm interested in this subject.|I'm interesting in this subject.|I'm interest in this subject.
+t|The long journey was ___ (tire).|tiring
+o|She was bored during the lesson.
+# 30
+m|Add a ___ salt to the soup.|little|few|many
+m|I bought a ___ tomatoes.|few|little|much
+m|We have a ___ minutes before class.|few|little|much
+c|There is a little milk left.|There are a few milk left.|There is a few milk left.
+t|I need a ___ (little/few) sugar.|little
+o|She has a few friends.
+# 31
+m|At six yesterday, I ___ cooking dinner.|was|were|am
+m|They were ___ football when it started raining.|playing|play|played
+m|___ you sleeping when I called?|Were|Was|Did
+c|He wasn't listening when I spoke.|He didn't listening when I spoke.|He weren't listening when I spoke.
+t|She was ___ (read) when the phone rang.|reading
+o|We were waiting for the bus.
+# 32
+m|She has worked here ___ 2021.|since|for|during
+m|We've known each other ___ ten years.|for|since|from
+m|He hasn't called ___ Monday.|since|for|during
+c|I've lived in this town for six months.|I've lived in this town since six months.|I've lived in this town for last Monday.
+t|I have worn glasses ___ (since/for) childhood.|since
+o|He has been here for hours.
+# 33
+m|If the weather improves, we ___ go hiking.|will|would|had
+m|If you ___ now, you'll catch the train.|leave|will leave|left
+m|She will call if she ___ help.|needs|will need|needed
+c|If I see him, I'll tell him.|If I will see him, I'll tell him.|If I saw him, I'll tell him.
+t|If we hurry, we ___ (will/would) arrive on time.|will
+o|If it rains, we will stay.
+# 34
+m|For good sleep, you ___ avoid late-night screen time. (Advice)|should|should to|ought
+m|Visitors ___ show identification. It is a rule.|must|might|could
+m|You ___ speak to someone if you feel worried. (Advice)|should|should to|ought
+c|You must follow the instructions.|You must to follow the instructions.|You must follows the instructions.
+t|They should ___ (take) a break.|take
+o|You must wear a seatbelt.
+# 35
+m|The report was ___ yesterday.|published|publish|publishing
+m|These products ___ made in our factory.|are|is|was
+m|The meeting will ___ held on Monday.|be|been|being
+c|The letters were delivered this morning.|The letters was delivered this morning.|The letters were deliver this morning.
+t|English is ___ (speak) in many countries.|spoken
+o|The project was completed on time.
+# 36
+m|If I had more time, I ___ learn another language.|would|will|did
+m|If she ___ closer, we could visit her more often.|lived|lives|will live
+m|What would you do if you ___ your keys?|lost|lose|will lose
+c|If we were rich, we would travel.|If we are rich, we would travel.|If we would be rich, we traveled.
+t|If he knew the answer, he ___ (would/will) tell us.|would
+o|If I were free, I would help.
+# 37
+m|We've been friends ___ we were children.|since|for|during
+m|They have been married ___ five years.|for|since|from
+m|She hasn't seen him ___ the party.|since|for|during
+c|They have worked together for a decade.|They have worked together since a decade.|They have worked together for 2015.
+t|He has lived abroad ___ (since/for) last September.|since
+o|We have waited for two hours.
+# 38
+m|Do you know where ___?|the office is|is the office|the office does
+m|Could you tell me when ___?|the train leaves|does the train leave|leaves the train
+m|Do you know whether ___ tomorrow?|she is coming|is she coming|does she coming
+c|Could you tell me what this word means?|Could you tell me what does this word mean?|Could you tell me what means this word?
+t|Rewrite the question order: Do you know where ___ (he / works)?|he works
+o|Can you tell me where she lives?
+# 39
+m|She decided ___ a new course.|to take|taking|take
+m|He avoids ___ late at night.|driving|to drive|drive
+m|They hope ___ the project soon.|to finish|finishing|finish
+c|I enjoy learning new skills.|I enjoy to learn new skills.|I enjoy learn new skills.
+t|We need ___ (revise) for the exam.|to revise
+o|She promised to help us.
+# 40
+m|The bridge ___ built in 1998.|was|were|is
+m|The books were ___ to the library.|returned|return|returning
+m|Several trees ___ planted yesterday.|were|was|are
+c|The road was repaired last month.|The road was repair last month.|The road were repaired last month.
+t|The window was ___ (break) during the storm.|broken
+o|The hall was decorated yesterday.
+# 41
+m|If I ___ you, I would apologize.|were|am|will be
+m|If I were you, I ___ accept the offer.|would|will|can
+m|If I were you, I would ___ more research.|do|did|to do
+c|If I were you, I wouldn't rush.|If I am you, I wouldn't rush.|If I were you, I won't rushed.
+t|If I were you, I ___ (would/will) ask the manager.|would
+o|If I were you, I would wait.
+# 42
+m|The box is too heavy ___ lift.|to|for|that
+m|The room isn't large ___ for our team.|enough|too|very
+m|We don't have ___ information to decide.|enough|too|very
+c|He is old enough to vote.|He is enough old to vote.|He is too old enough to vote.
+t|Write the missing word: It is too late ___ call her.|to
+o|This coat is too small.
+# 43
+m|I ___ to play outside every evening, but not anymore.|used|use|using
+m|She didn't ___ to enjoy cooking.|use|used|uses
+m|Did you ___ to live in a village?|use|used|using
+c|They used to walk to school.|They use to walked to school.|They were used to walk to school.
+t|We ___ (use) to visit our grandparents every summer.|used
+o|He used to play football.
+# 44
+m|A doctor is someone ___ helps patients.|who|where|when
+m|This is the book ___ I bought yesterday.|that|who|where
+m|That's the house ___ I grew up.|where|which|who
+c|I met a woman who speaks four languages.|I met a woman which speaks four languages.|I met a woman where speaks four languages.
+t|The hotel ___ (where/who) we stayed was comfortable.|where
+o|She knows a man who repairs cars.
+# 45
+m|Admission is free. You ___ pay.|don't have to|mustn't to|have not
+m|This is a restricted area. You ___ enter.|mustn't|don't have to|mustn't to
+m|The meeting is optional. She ___ attend.|doesn't have to|mustn't|don't have to
+c|You mustn't use your phone during the exam.|You mustn't to use your phone during the exam.|You don't has to use your phone during the exam.
+t|You ___ (mustn't/don't have to) bring lunch. It is provided.|don't have to~do not have to
+o|You must not park here.
+# 46
+m|By the time we arrived, the film had ___.|started|start|starting
+m|She had ___ the email before I called.|sent|send|sending
+m|___ you finished the report before the meeting?|Had|Have|Did had
+c|They hadn't booked a room before arriving.|They hadn't book a room before arriving.|They hadn't booking a room before arriving.
+t|The train had ___ (leave) before we reached the station.|left
+o|He had already eaten breakfast.
+# 47
+m|If the team communicated better, it ___ avoid misunderstandings.|could|will|had
+m|If I ___ the password, I would log in.|knew|know|will know
+m|Would you travel if you ___ more free time?|had|have|will have
+c|If we lived nearby, we would meet more often.|If we would live nearby, we would meet more often.|If we live nearby, we would met more often.
+t|If she were here, she ___ (would/will) understand.|would
+o|If it were cheaper, I would buy it.
+# 48
+m|Direct: "I am tired." He said he ___ tired.|was|is being|were
+m|Direct: "We are ready." They said they ___ ready.|were|was|been
+m|Direct: "I can help." She said she ___ help.|could|can to|cans
+c|He said that he had lost his wallet.|He said that he had lose his wallet.|He said that did he lose his wallet.
+t|Use standard backshift: "I will call." She said she ___ call.|would
+o|He said that he was busy.
+# 49
+m|The broken glass must ___ replaced.|be|been|being
+m|These instructions should be ___ carefully.|followed|follow|following
+m|The results can ___ checked later.|be|been|being
+c|Plastic bottles should be recycled.|Plastic bottles should recycled.|Plastic bottles should be recycle.
+t|The documents must be ___ (sign).|signed
+o|The equipment must be cleaned.
+# 50
+m|Please tell me what ___ tomorrow.|you need|do you need|need you
+m|I wonder where ___.|they went|did they go|went they
+m|She asked why ___.|I was late|was I late|did I late
+c|Can you explain how the system works?|Can you explain how does the system work?|Can you explain how works the system?
+t|Use statement order: Tell me when ___ (the class / starts).|the class starts
+o|I wonder what she wants.
+# 51
+m|She has been ___ all morning.|studying|studied|study
+m|They ___ been waiting for an hour.|have|has|had to
+m|How long has he been ___ here?|working|worked|work
+c|We have been learning English since January.|We have been learn English since January.|We has been learning English since January.
+t|I have been ___ (practice) pronunciation.|practicing~practising
+o|She has been reading for hours.
+# 52
+m|We will accept the offer provided ___ the terms remain unchanged.|that|than|what
+m|You may use the room ___ that you leave it tidy.|provided|despite|although
+m|The contract will renew provided that both parties ___.|agree|will agreed|agreeing
+c|We can proceed provided that everyone agrees.|We can proceed provided than everyone agrees.|We can proceed provided that everyone agreeing.
+t|Complete the conditional linker: I'll join you provided ___ I finish work.|that
+o|We can continue provided that you agree.
+# 53
+m|The number of visitors is expected ___ increase.|to|for|that
+m|The proposal ___ believed to be feasible.|is|does|has being
+m|The documents are understood ___ accurate.|to be|be|being
+c|The new branch is expected to open soon.|The new branch is expected open soon.|The new branch expects to be open soon.
+t|The project is thought ___ (be) on schedule.|to be
+o|The results are expected to improve.
+# 54
+m|The document might have ___ misplaced.|been|be|being
+m|The data could have been ___ incorrectly.|recorded|record|recording
+m|The task should have been ___ earlier.|completed|complete|completing
+c|The message may have been deleted.|The message may have be deleted.|The message may been deleted.
+t|The parcel might have been ___ (deliver) to the wrong address.|delivered
+o|The files may have been copied.
+# 55
+m|___ I responsible for the budget, I would reduce unnecessary expenses.|Were|Was|Had
+m|Were she in charge, she ___ reconsider the decision.|would|will|had
+m|___ they available, we could arrange another meeting.|Were|Was|Are
+c|Were he more experienced, he might succeed.|Were he more experienced, he might succeeded.|Were he is more experienced, he might succeed.
+t|Complete the formal inversion: ___ I in your position, I would wait.|Were
+o|Were I free, I would attend.
+# 56
+m|He is believed to have ___ the country last year.|left|leave|leaving
+m|The manuscript is thought ___ have disappeared decades ago.|to|for|that
+m|They are reported to have ___ an agreement.|reached|reach|reaching
+c|The architect is said to have designed the building.|The architect is said to have design the building.|The architect is said to has designed the building.
+t|The researchers are believed to have ___ (discover) a new technique.|discovered
+o|She is thought to have resigned.
+# 57
+m|What I need ___ a clear explanation.|is|are|do
+m|___ surprised me was his calm response.|What|Which it|That what
+m|What she wants is ___ chance to explain.|a|to a|an a
+c|What matters most is honesty.|What matters most are honesty.|What matters most do honesty.
+t|What we need ___ (be) more time.|is
+o|What I value is your support.
+# 58
+m|___ the journey was long, we enjoyed it.|Although|Despite|Because of
+m|Although he ___ nervous, he gave a clear presentation.|was|being|been
+m|Although it cost more, they ___ the better-quality option.|chose|choosing|to choose
+c|Although she was tired, she finished the report.|Although she was tired, but she finished the report.|Although being she tired, she finished the report.
+t|Use although: ___ the task was difficult, we completed it.|Although
+o|Although it rained, we continued.
+# 59
+m|He denied having ___ the confidential information.|shared|share|sharing
+m|She regretted ___ missed the opportunity.|having|have|had
+m|They admitted having ___ an error.|made|make|making
+c|He denied having taken the documents.|He denied having took the documents.|He denied have taken the documents.
+t|She apologized for having ___ (forget) the appointment.|forgotten
+o|He regretted having ignored the warning.
+# 60
+m|___ we checked the schedule, we would have arrived earlier.|Had|Have|Were
+m|Had she known, she would have ___ differently.|acted|act|acting
+m|Had they ___ enough time, they could have finished.|had|have|having
+c|Had I studied, I would have passed.|Had I study, I would have passed.|Had I studied, I will have passed.
+t|Complete the inversion: ___ he called me, I would have helped.|Had
+o|Had we known, we would have waited.
+# 61
+m|Not only ___ she organize the event, but she also hosted it.|did|does|was
+m|Not only is he experienced, ___ he is also reliable.|but|than|because
+m|Not only did they ___ the problem, but they also solved it.|identify|identified|identifying
+c|Not only did he apologize, but he also offered assistance.|Not only he did apologize, but he also offered assistance.|Not only did he apologized, but he also offered assistance.
+t|Not only ___ (did/does) she win yesterday, but she also set a record.|did
+o|Not only did she listen, but she responded.
+# 62
+m|___ the supplier delivered on time, we could have met our deadline.|Had|Were|Did
+m|Had we anticipated the shortage, we would have ___ more stock.|ordered|order|ordering
+m|Had the negotiations ___ earlier, the agreement might have succeeded.|started|start|starting
+c|Had we signed earlier, we would have saved time.|Had we sign earlier, we would have saved time.|Had we signed earlier, we will have saved time.
+t|Had they ___ (review) the proposal, they might have accepted it.|reviewed
+o|Had we agreed, we would have proceeded.
+# 63
+m|She admitted having ___ the document without reading it.|signed|sign|signing
+m|He denied ___ altered the records.|having|have|had
+m|The witness regretted having ___ the detail.|omitted|omit|omitting
+c|They acknowledged having made a mistake.|They acknowledged having make a mistake.|They acknowledged have made a mistake.
+t|He denied having ___ (see) the message.|seen
+o|She denied having received the letter.
+# 64
+m|___ some firms benefit, others face challenges.|While|Despite|Because of
+m|While demand rose locally, international sales ___.|declined|declining|to decline
+m|Some people prefer stability, ___ others value flexibility.|while|because of|despite
+c|While the product is cheap, its quality is poor.|While the product is cheap, but its quality is poor.|While the product cheap, its quality is poor.
+t|Use while: ___ some cultures share traditions, others differ.|While
+o|While costs rose, demand remained stable.
+# 65
+m|The new system needs to ___ evaluated.|be|been|being
+m|The results are ready to be ___.|reviewed|review|reviewing
+m|The software appears to ___ updated regularly.|be|been|being
+c|The application needs to be tested.|The application needs to be test.|The application needs to been tested.
+t|The issue deserves to be ___ (examine).|examined
+o|The model needs to be trained.
+# 66
+m|The chair insists that every member ___ present. (Formal subjunctive)|be|is being|was been
+m|They recommend that she ___ the proposal. (Formal subjunctive)|review|reviews|reviewed
+m|It is essential that the report ___ accurate. (Formal subjunctive)|be|being|been
+c|The committee requested that he submit the report.|The committee requested that he submitting the report.|The committee requested that he to submit the report.
+t|Use the formal subjunctive: It is vital that she ___ (be) informed.|be
+o|They insist that everyone be heard.
+# 67
+m|By next month, we will have ___ the project.|completed|complete|completing
+m|She will ___ finished by Friday.|have|has|had
+m|Will you have ___ the budget by tomorrow?|prepared|prepare|preparing
+c|By June, they will have saved enough money.|By June, they will have save enough money.|By June, they will has saved enough money.
+t|By noon, he will have ___ (send) the invoices.|sent
+o|We will have finished by noon.
+# 68
+m|Rarely ___ she lose confidence during presentations.|does|is|do
+m|Rarely did the speaker ___ from her notes.|read|readed|reads
+m|Rarely ___ we seen such an engaged audience.|have|has|did
+c|Rarely does he speak without preparation.|Rarely he does speak without preparation.|Rarely does he speaks without preparation.
+t|Rarely ___ (do) these meetings begin late.|do
+o|Rarely do we encounter such enthusiasm.
+# 69
+m|Despite ___ exhausted, volunteers continued working.|being|be|were
+m|Despite the ___, the event attracted many visitors.|rain|it rained|was raining
+m|Despite ___ several obstacles, they completed the project.|facing|face|faced
+c|Despite the difficulties, they continued.|Despite of the difficulties, they continued.|Despite the difficulties were serious, they continued.
+t|Despite ___ (have) little time, she helped us.|having
+o|Despite the delay, we arrived safely.
+# 70
+m|Having ___ the course, she applied for a position.|completed|complete|completing
+m|Having ___ the instructions, he began the task.|read|reads|reading
+m|___ finished the interview, they discussed the candidates.|Having|Have|Had
+c|Having gained experience, she sought a new role.|Having gain experience, she sought a new role.|Having gained experience, the job seemed ideal to her.
+t|Having ___ (write) his application, he sent it.|written
+o|Having prepared carefully, she felt confident.
+# 71
+m|Just because a claim is repeated doesn't ___ it true.|make|makes|made
+m|___ because something is expensive doesn't mean it is better.|Just|Since|Despite
+m|Just because he disagrees ___ mean he is mistaken.|doesn't|don't|isn't
+c|Just because it's popular doesn't make it reliable.|Just because it's popular doesn't makes it reliable.|Just because it's popular don't make it reliable.
+t|Just because it's difficult doesn't ___ (mean) it's impossible.|mean
+o|Just because she disagrees doesn't make her wrong.
+# 72
+m|Not only ___ the findings challenge the theory, but they also raise new questions.|do|does|are
+m|Not only had she ___ the evidence, but she had also consulted independent experts.|examined|examine|examining
+m|Not only was the argument flawed, ___ its assumptions were also inconsistent.|but|than|despite
+c|Not only did the panel identify the problem, but it also proposed a solution.|Not only the panel did identify the problem, but it also proposed a solution.|Not only did the panel identified the problem, but it also proposed a solution.
+t|Not only ___ (do) this approach save time, but it also reduces duplication.|does
+o|Not only did we agree, but we acted.
+# 73
+m|___ the researchers used a larger sample, their estimates might have been more precise.|Had|Were|Did
+m|Had the participants been selected differently, the results could have ___.|varied|vary|varying
+m|Had the survey ___ carefully designed, it might have revealed more.|been|be|being
+c|Had we anticipated the bias, we could have adjusted the method.|Had we anticipate the bias, we could have adjusted the method.|Had we anticipated the bias, we could had adjusted the method.
+t|Had they ___ (consider) alternative explanations, the conclusions might have differed.|considered
+o|Had we replicated it, we would have known.
+# 74
+m|What makes the narrative compelling ___ its ambiguity.|is|are|does
+m|___ distinguishes the protagonist is her persistence.|What|Which it|Who that
+m|What the reader expects is ___ resolution to the conflict.|a|to a|an a
+c|What concerns the critic is the novel's structure.|What concerns the critic are the novel's structure.|What concerns the critic does the novel's structure.
+t|What matters here ___ (be) the narrator's perspective.|is
+o|What surprises us is the ending.
+# 75
+m|___ the council to revise the policy, several concerns might disappear.|Were|Had|Did
+m|Were the proposal to fail, we ___ reconsider our strategy.|would|will|had
+m|Were the evidence to ___, the conclusions might change.|emerge|emerged|emerging
+c|Were the situation to deteriorate, intervention might be necessary.|Were the situation to deteriorated, intervention might be necessary.|Were the situation deteriorate, intervention might be necessary.
+t|Were the budget ___ (to/for) increase, we could expand the program.|to
+o|Were we to agree, tensions might ease.
+# 76
+m|I would appreciate ___ if you could clarify the wording.|it|that|this to
+m|Would it be possible ___ the deadline?|to extend|extending|extend
+m|I would be grateful if you ___ confirm receipt.|could|can to|would to
+c|I would appreciate it if you could respond promptly.|I would appreciate if you can to respond promptly.|I would appreciate it if you could responded promptly.
+t|Would you mind ___ (review) the draft?|reviewing
+o|I would appreciate your prompt response.
+# 77
+m|Little ___ we realize how influential the decision would become.|did|were|have
+m|Little did she ___ that the situation would change.|suspect|suspected|suspecting
+m|Little ___ he know about their evening plans. (Use present simple.)|does|did|is
+c|Little did I know what lay ahead.|Little I did know what lay ahead.|Little did I knew what lay ahead.
+t|Little ___ (do) they know at the time what would happen next.|did
+o|Little did we know the consequences.
+# 78
+m|The findings appear ___ support the hypothesis.|to|that|for
+m|The available evidence ___ suggest a modest improvement, though further analysis is needed.|may|must to|is may
+m|It seems ___ the sample was not representative.|that|to that|for
+c|The results seem to indicate a possible association.|The results seem indicate a possible association.|The results seems to indicate a possible association.
+t|The initial data appear ___ (show) a consistent pattern.|to show
+o|The evidence seems to support this interpretation.
+# 79
+m|Were imports to decline, domestic prices ___ rise.|might|will to|had
+m|Were exchange rates to ___ sharply, projections would need revision.|fluctuate|fluctuated|fluctuating
+m|___ trade to expand, smaller firms might benefit.|Were|Had|Did
+c|Were demand to increase, suppliers might adjust production.|Were demand to increased, suppliers might adjust production.|Were demand increases, suppliers might adjust production.
+t|Were prices ___ (to/for) fall, demand could increase.|to
+o|Were costs to rise, profits could fall.
+# 80
+m|What influences her decisions ___ uncertainty about the outcome.|is|are|does
+m|___ the participants needed was clearer guidance.|What|Which it|That what
+m|What explains the discrepancy is ___ difference in context.|a|an|to a
+c|What motivates the group is a shared objective.|What motivates the group are a shared objective.|What motivates the group do a shared objective.
+t|What complicates the issue ___ (be) its ambiguity.|is
+o|What concerns him is the uncertainty.
+# 81
+m|Having ___ the letter, she put it aside.|read|reads|reading
+m|Having ___ the truth, he reconsidered his decision.|discovered|discover|discovering
+m|___ lost the key, the protagonist had to seek help.|Having|Had|Have
+c|Having heard the news, she rushed home.|Having hear the news, she rushed home.|Having heard the news, the door slammed shut.
+t|Having ___ (find) the photograph, he remembered the incident.|found
+o|Having read the letter, she smiled.
+# 82
+m|___ you need further information, please contact us.|Should|Would|Had
+m|Should any issues ___, please notify the coordinator.|arise|arises|arose
+m|Should you ___ to reschedule, contact our office.|wish|wishes|wished
+c|Should you require clarification, we will gladly assist.|Should you required clarification, we will gladly assist.|Should require you clarification, we will gladly assist.
+t|___ (Should/Would) you have any concerns, please let us know.|Should
+o|Should you need assistance, contact us.
+# 83
+m|Much ___ I respect the author's work, I disagree with this claim.|as|than|that
+m|Much as we ___ the proposal, we cannot endorse it without evidence.|support|supporting|to support
+m|Much as she appreciated the offer, she ___ it.|declined|declining|to decline
+c|Much as I admire his ambition, I question his approach.|Much than I admire his ambition, I question his approach.|Much as I admire his ambition, but I question his approach.
+t|Much ___ (as/than) I understand your concerns, I remain unconvinced.|as
+o|Much as I agree, I remain cautious.
+# 84
+m|No sooner had the meeting begun ___ the connection failed.|than|when|that
+m|No sooner ___ she submitted the report than she noticed the mistake.|had|has|did
+m|No sooner had they ___ than the rain started.|arrived|arrive|arriving
+c|No sooner had he spoken than the audience applauded.|No sooner he had spoken than the audience applauded.|No sooner had he spoke than the audience applauded.
+t|No sooner had I left ___ my phone rang.|than
+o|No sooner had we arrived than it rained.
+# 85
+m|It was the evidence ___ persuaded the panel.|that|what|where
+m|It ___ the assistant who identified the error.|was|were|did
+m|It is the conclusion ___ I question, not the data.|that|what|where
+c|It was the manager who approved the request.|It was the manager which approved the request.|It was the manager what approved the request.
+t|It was yesterday ___ we discovered the mistake. (Use that.)|that
+o|It was her argument that convinced us.
+# 86
+m|Even ___ the plan fails, the experience will be valuable.|if|though of|despite
+m|Even if he ___, we will continue discussing the proposal.|disagrees|will disagrees|disagreeing
+m|Even if the circumstances changed, she ___ not compromise her principles.|would|will to|had to
+c|Even if it rains, the event will continue.|Even if it will rains, the event will continue.|Even if it raining, the event will continue.
+t|Even ___ (if/of) they object, we will consider the evidence.|if
+o|Even if we fail, we will learn.
+# 87
+m|The device is believed to have ___ during the trial.|malfunctioned|malfunction|malfunctioning
+m|The team is reported ___ have overcome the technical limitation.|to|that|for
+m|The prototype is thought to have been ___ last year.|developed|develop|developing
+c|The researchers are believed to have solved the problem.|The researchers are believed to have solve the problem.|The researchers are believed to has solved the problem.
+t|The experiment is thought to have ___ (yield) useful data.|yielded
+o|The method is believed to have worked.
+# 88
+m|They chose cooperation rather ___ confrontation.|than|that|as
+m|Rather than ___ a fixed definition, the author considers multiple perspectives.|impose|imposed|to imposed
+m|The community focused on adaptation rather than ___ traditions entirely.|abandoning|abandoned|abandons
+c|They chose to negotiate rather than withdraw.|They chose to negotiate rather that withdraw.|They chose to negotiate rather than withdrew.
+t|We should examine evidence rather ___ rely on stereotypes.|than
+o|They chose dialogue rather than conflict.
+# 89
+m|Not until the evidence emerged ___ the journalist question the account.|did|had|was
+m|Not until later did readers ___ the correction.|notice|noticed|noticing
+m|Not until the following day ___ we informed of the changes.|were|was|did
+c|Not until noon did the spokesperson reply.|Not until noon the spokesperson did reply.|Not until noon did the spokesperson replied.
+t|Not until the source was verified ___ (do) she publish the article.|did
+o|Not until midnight did he reply.
+# 90
+m|If we had planned more carefully, we ___ be in a stronger position now.|would|will|had
+m|If she were more confident, she ___ have accepted the leadership role yesterday.|might|will|had
+m|If they ___ invested earlier, they would have better equipment now.|had|have|would
+c|If I had listened, I would understand the issue now.|If I had listen, I would understand the issue now.|If I would have listened, I would understand the issue now.
+t|If the team had prepared, it ___ (would/will) be ready now.|would
+o|If I had studied, I would know more.
+# 91
+m|The more reliable the evidence, the ___ the argument.|stronger|strongest|strong
+m|The less we assume, the ___ objectively we can evaluate the claim.|more|most|much
+m|The more carefully we examine it, ___ clearer the distinction becomes.|the|a|than
+c|The more we investigate, the less certain we become.|More we investigate, the less certain we become.|The more we investigate, less certain we become.
+t|The more you practice, the ___ (good) you become.|better
+o|The more we read, the more we learn.
