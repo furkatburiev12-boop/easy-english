@@ -1,0 +1,54 @@
+/* Profile reward center, preserving the learning map and existing activity styles. */
+body:not(.world177) main article.rewardPage271{
+ background:var(--activitySurface270);border:1px solid var(--activityBorder270);border-radius:22px;color:var(--activityText270);
+ padding:clamp(13px,4vw,20px);margin:10px 0 18px;box-shadow:0 4px 0 var(--activityShadow270),0 9px 18px var(--activityShadow270);overflow-wrap:anywhere
+}
+.rewardPage271 h2.rewardTitle271{font-size:clamp(21px,5.4vw,26px);line-height:1.27;letter-spacing:-.025em;margin:4px 0 15px}
+.rewardPage271 h3{font-size:18px;margin:0 0 12px;line-height:1.3}
+.rewardPage271 p{line-height:1.45}
+.rewardHint271{font-size:13.5px;color:var(--activityMuted270);margin:9px 0 13px}
+.rewardStats271{display:grid;grid-template-columns:repeat(auto-fit,minmax(75px,1fr));gap:7px;margin:12px 0}
+.rewardStat271{background:var(--activityTint270);display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:76px;border:1px solid var(--activityBorder270);border-radius:13px;padding:10px 5px;text-align:center}
+.rewardStat271 strong{font-size:clamp(16px,4.6vw,22px);font-variant-numeric:tabular-nums;margin-bottom:4px}
+.rewardStat271 small{font-size:11px;color:var(--activityMuted270);line-height:1.25}
+.rewardSection271{border:1px solid var(--activityBorder270);background:var(--activityInset270);border-radius:15px;padding:13px 12px;margin:12px 0}
+.rewardWeek271{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px}
+.rewardDay271{text-align:center;display:flex;flex-direction:column;align-items:center;gap:6px;font-size:11px;color:var(--activityMuted270)}
+.rewardDay271 b{display:grid;place-items:center;width:100%;max-width:34px;aspect-ratio:1;border:1px solid var(--activityBorder270);border-radius:10px;background:var(--activityChoice270);font-size:18px}
+.rewardDayDone271 b{background:var(--goodBg270);color:var(--goodText270);border-color:var(--goodBorder270)}
+.rewardToday271 b{outline:2px solid var(--activityPurple270);outline-offset:1px}
+.rewardLinks271,.badgeGrid271{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:15px 0 2px}
+body:not(.world177) main article.rewardPage271 button.rewardTile271{display:flex;flex-direction:column;align-items:flex-start;gap:6px;text-align:left;padding:12px;min-height:114px;margin:0;background:var(--activityChoice270);border:1px solid var(--activityBorder270);border-bottom:3px solid var(--activityBorder270);box-shadow:0 2px 4px var(--activityShadow270);border-radius:14px;color:var(--activityText270)}
+.rewardTile271 i{font-style:normal;font-size:26px;line-height:1.1}
+.rewardTile271 strong{font-size:14px;line-height:1.3}
+.rewardTile271 small{font-size:12px;color:var(--activityMuted270);line-height:1.25}
+.rewardPage271 progress{appearance:none;-webkit-appearance:none;width:100%;height:8px;border:0;border-radius:24px;overflow:hidden;background:var(--track270);margin:5px 0 10px;display:block}
+.rewardPage271 progress::-webkit-progress-bar{background:var(--track270);border-radius:24px}
+.rewardPage271 progress::-webkit-progress-value{background:linear-gradient(90deg,#8250e3,#ba8bf3);border-radius:24px}
+.rewardPage271 progress::-moz-progress-bar{background:linear-gradient(90deg,#8250e3,#ba8bf3)}
+.rewardGoal271{display:grid;grid-template-columns:24px 1fr auto;gap:8px;align-items:center;font-size:14px;color:var(--activityText270)}
+.rewardGoal271 b{font-size:13px;color:var(--activityMuted270)}
+.rewardGoal271 b.rewardDone271{color:var(--goodText270);background:var(--goodBg270);border-radius:7px;padding:3px 7px}
+body:not(.world177) main article.rewardPage271 button.rewardPrimary271{background:linear-gradient(155deg,#8450db,#6137c4);color:#fff;border:1px solid #875fd4;border-bottom:3px solid #4c299e;min-height:47px;font-weight:800;font-size:15px;border-radius:12px;box-shadow:0 2px 0 #39216f35}
+.rewardPage271 button.rewardPrimary271:disabled{opacity:.5}
+.rewardPage271 .rewardButton271{background:var(--activityChoice270);color:var(--activityText270);border:1px solid var(--activityBorder270);min-height:46px;font-size:14px;white-space:normal}
+.badge271{display:flex;flex-direction:column;gap:6px;min-width:0;padding:12px 8px;text-align:center;align-items:center;border:1px solid var(--activityBorder270);border-radius:14px;background:var(--activityInset270)}
+.badgeIcon271{width:51px;height:51px;display:grid;place-items:center;border-radius:50%;font-size:25px;background:var(--activityTint270);border:3px solid var(--activityBorder270);margin-bottom:5px}
+.earned271{border-color:#c29c54;background:var(--activityTint270)}
+.earned271 .badgeIcon271{background:linear-gradient(145deg,#a578e9,#7042cc);border-color:#f2d578;box-shadow:0 3px 0 #ad7f3f}
+.locked271 .badgeIcon271{filter:grayscale(.8);opacity:.75}
+.badge271 strong{font-size:14px;line-height:1.25}.badge271 small{font-size:11px;color:var(--activityMuted270)}.badge271 b{font-size:12px}
+.badge271 .badgeStatus271{font-size:11px;color:var(--activityMuted270)}.earned271 .badgeStatus271{color:var(--activityPurple270);font-weight:800}.badge271 progress{margin:1px 0;height:6px}
+.rewardNotice271{border:1px solid var(--goodBorder270);background:var(--goodBg270);color:var(--goodText270);padding:10px;border-radius:10px;font-size:14px}
+.certificate271{position:relative;text-align:center;background:linear-gradient(145deg,#fffbef,#f3e8ff);color:#32214e;border:3px double #b99449;outline:1px solid #d6b76a;outline-offset:-8px;margin:15px 0;padding:24px 16px;border-radius:14px;display:flex;flex-direction:column;align-items:center;gap:8px}
+.certificateBrand271{color:#7142bf;letter-spacing:.12em;font-size:11px;font-weight:850}
+.certificateSeal271{width:64px;height:64px;background:linear-gradient(150deg,#a982f0,#6c3fc1);border:4px solid #eec969;border-radius:50%;display:grid;place-items:center;font-size:33px;box-shadow:0 4px 0 #b98a42}
+.certificate271 h3{color:#50348d;font-size:19px;margin:8px 0 0}
+.certificateLevel271{font-size:45px;font-weight:900;letter-spacing:.02em;color:#673abe;line-height:1.1}
+.certificate271 p{margin:2px 0;font-size:13px}.certificate271 .certificateName271{font-size:18px;font-weight:800;border-bottom:1px solid #bb9bd9;padding:6px 6px;max-width:100%;overflow-wrap:anywhere}
+.certificate271 .certificateDate271{font-size:12px;color:#6f5e80}.certificate271 small{color:#6e5b80;font-size:10px;line-height:1.45}
+#certificateView271 label{font-weight:650;font-size:14px}#certificateName271{width:100%;background:var(--activityInset270);border:1px solid var(--activityBorder270);color:var(--activityText270);min-height:46px}
+body:not(.world177) main article button.profileRewards271{background:linear-gradient(150deg,#7750cd,#5b35b0);color:white;border:1px solid #ad8de9;border-bottom:3px solid #4c2899}
+.gardenMap268 .chest180{white-space:nowrap;font-size:14px;max-width:92%;padding:11px 16px}
+.gardenMap268 .chestReady271{box-shadow:0 3px 0 #9c652c,0 0 12px #ffe4a259;border-color:#ffe397}
+@media(max-width:350px){.rewardStat271 small{font-size:10px}.rewardTile271 strong,.badge271 strong{font-size:13px}.rewardWeek271{gap:3px}.certificate271{padding:22px 10px}}
