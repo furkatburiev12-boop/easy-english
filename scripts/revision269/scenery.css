@@ -1,0 +1,4 @@
+/* Use a matching non-animated background at topic boundaries and during map rendering. */
+.gardenMap268[data-landscape269]{background:var(--world269,#86bd68)}
+.gardenMap268[data-landscape269] .scenery180{background:var(--world269,#86bd68)!important}
+/* The existing motion preference and reduced-motion style continue to apply. */
