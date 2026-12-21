@@ -3,6 +3,8 @@
 import asyncio,base64,json,subprocess,sys,tempfile
 from pathlib import Path
 import edge_tts
+import imageio_ffmpeg
+FFMPEG=imageio_ffmpeg.get_ffmpeg_exe()
 from array import array
 data=json.loads((Path(__file__).parent/'dialogues.json').read_text())
 voices={'male':'en-GB-RyanNeural','female':'en-GB-SoniaNeural'}
@@ -12,7 +14,7 @@ audio={g:{} for g in voices}
 def check(p):
  raw=p.read_bytes()
  assert 1000<len(raw)<=80000 and len(raw)%144==0 and all(raw[i:i+3]==b'\xff\xf3\x64' for i in range(0,len(raw),144)),(p.name,len(raw))
- pcm=subprocess.check_output(['ffmpeg','-v','error','-xerror','-i',str(p),'-f','s16le','-ar','24000','-ac','1','pipe:1'])
+ pcm=subprocess.check_output([FFMPEG,'-v','error','-xerror','-i',str(p),'-f','s16le','-ar','24000','-ac','1','pipe:1'])
  samples=array('h');samples.frombytes(pcm)
  assert len(samples)>4320 and max(abs(x) for x in samples)>250
  return raw
@@ -37,7 +39,7 @@ async def main():
   await asyncio.gather(*(record(*row) for row in rows))
  for d in data.values():
   raw=b''.join(base64.b64decode(audio[('male','female')[l['speaker']]][l['key']]) for l in d['lines'])
-  pcm=subprocess.check_output(['ffmpeg','-v','error','-xerror','-f','mp3','-i','pipe:0','-f','s16le','-ar','24000','-ac','1','pipe:1'],input=raw)
+  pcm=subprocess.check_output([FFMPEG,'-v','error','-xerror','-f','mp3','-i','pipe:0','-f','s16le','-ar','24000','-ac','1','pipe:1'],input=raw)
   assert len(pcm)>24000*2*25
  out=Path(sys.argv[1]);out.parent.mkdir(parents=True,exist_ok=True);out.write_text(json.dumps(audio,separators=(',',':')))
  print('Verified all 12 complete mixed-voice audio tracks.')
