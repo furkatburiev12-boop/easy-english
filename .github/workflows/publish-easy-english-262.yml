@@ -26,15 +26,13 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Record A2 dialogue speakers
-        run: |
-          set -euo pipefail
-          python -m pip install edge-tts imageio-ffmpeg
-          python scripts/revision262/audio.py "$RUNNER_TEMP/dialogue-audio/audio.json"
-      - uses: actions/upload-artifact@v4
+      - name: Recover verified A2 dialogue recordings from generation run
+        uses: actions/download-artifact@v4
         with:
           name: Easy-English-26.2-A2-Dialogue-Voices
-          path: ${{ runner.temp }}/dialogue-audio/audio.json
+          path: ${{ runner.temp }}/dialogue-audio
+          run-id: 50766400401
+          github-token: ${{ github.token }}
       - name: Download, verify, patch and sign lessons
         env:
           GH_TOKEN: ${{ github.token }}
@@ -54,7 +52,7 @@ jobs:
           openssl dgst -sha256 -verify "$DIR/public.pem" -signature "$RUNNER_TEMP/lesson-base/lessons.sig" "$RUNNER_TEMP/lesson-base/lessons.json"
           python3 scripts/revision262/patch.py "$RUNNER_TEMP/lesson-base" "$RUNNER_TEMP/lesson-release" "$RUNNER_TEMP/dialogue-audio/audio.json"
           node scripts/revision259/test-unit.js
-          node --check scripts/revision262/dialogue.js
+          node --check scripts/revision262/test-a2.js
           npm install --no-save --no-package-lock playwright
           mkdir -p "$RUNNER_TEMP/dialogue-test"
           cp "$RUNNER_TEMP/lesson-release/lessons.html" "$RUNNER_TEMP/dialogue-test/"
