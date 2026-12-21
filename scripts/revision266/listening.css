@@ -1,0 +1,22 @@
+#listeningMenu266 #listenLevel266{display:block;width:100%;margin:8px 0 16px;padding:12px;font-size:16px}
+#listeningMenu266 .listenTopic266{display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:4px;margin:8px 0}
+#listeningMenu266 .listenTopic266 small{font-weight:500;opacity:.85}
+#listening266 .listenControls266{border:1px solid var(--line);background:var(--bg);border-radius:16px;padding:10px;margin:12px 0}
+#listening266 .listenButtons266{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+#listening266 .listenButtons266 button{margin:0;padding:12px 6px;font-size:15px;min-height:48px}
+#listening266 .listenSeekRow266{display:flex;align-items:center;gap:10px;margin-top:12px}
+#listening266 #listenSeek266{min-width:0;width:100%;flex:1;accent-color:var(--accent);padding:0}
+#listening266 #listenClock266{white-space:nowrap;font-size:12px;font-variant-numeric:tabular-nums}
+#listening266 #listenStatus266{font-size:13px;margin:8px 0 0;min-height:1.3em;color:var(--muted,var(--ink))}
+#listening266 .listenPrimary266{background:#6841cc;color:#fff;font-weight:800}
+#listening266 #listenAnswers266 input{box-sizing:border-box;width:100%;padding:13px;margin:8px 0;font-size:18px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink)}
+#listening266 button.listenCorrect266{background:#d6f3df!important;color:#14532d!important;border:2px solid #3f9b62;opacity:1!important}
+#listening266 button.listenWrong266{background:#ffe0e4!important;color:#8f1737!important;border:2px solid #c25070;opacity:1!important}
+#listening266 .listenGoodText266{font-weight:700}
+#listening266 .listenBadText266{font-weight:700}
+#listening266 .listenScore266{font-size:26px;font-weight:800;text-align:center;padding:14px 0}
+#listening266 details{border:1px solid var(--line);border-radius:14px;padding:14px;margin:12px 0}
+#listening266 summary{font-weight:700;cursor:pointer}
+#listening266 #listenReviewBody266 section{margin-top:12px;border-top:1px solid var(--line);padding-top:12px}
+#listening266 #listenTranscriptBody266{line-height:1.7;white-space:pre-wrap}
+#listening266 [hidden]{display:none!important}
