@@ -1,0 +1,92 @@
+0|Ali|five o'clock
+1|parents|kitchen
+2|school bag|there
+3|breakfast|table
+4|garden|sunny
+5|favorite|together
+6|seven|rest
+7|trousers|door
+8|fast|living room
+9|next to|bus
+10|winter|inside
+11|passport|afternoon
+12|market|after dinner
+13|next week|looking forward
+14|slept well|in the morning
+15|five dollars|cheaper bus
+16|party|colour
+17|office|at five
+18|twice|ten minutes
+19|turn left|opposite direction
+20|lunchtime|both meals
+21|two nights|forgotten anything
+22|platform two|another message
+23|battery|at work
+24|painting|progress
+25|Tuesday|what went well
+26|ten dollars|ride it
+27|revises|plenty of time
+28|recycling|encourage students
+29|nervous|more confident
+30|flour|next weekend
+31|grew up|stay close
+32|three years|ask for feedback
+33|canceled|clear plan
+34|midnight|sudden changes
+35|appeared online|original source
+36|engineer|math skills
+37|disagreed|expressed their needs
+38|headphones|work properly
+39|before exams|giving up
+40|book collection|one-time event
+41|job offers|nearby offer
+42|signing a contract|fewer disagreements
+43|festival|following year
+44|plant growth|careful comparison
+45|unfamiliar website|login protection
+46|appointment|in advance
+47|deliveries|criticizing individuals
+48|comedy|imagination and teamwork
+49|reduce waste|neighboring schools
+50|misunderstood|in writing
+51|confidently|real situation
+52|negotiating a contract|practical compromise
+53|transport costs|adjust their strategies
+54|classroom discussions|stronger evidence
+55|automated tool|responsible decision-making
+56|electricity production|reviewing the first
+57|disappointing exam result|revised approach
+58|employee productivity|narrower claim
+59|local unemployment|equally important
+60|transport scheme|evidence collected
+61|strict deadline|appropriate support
+62|foreign market|as well as ambition
+63|fictional dispute|relevant evidence
+64|metal components|growth strategy
+65|classroom trial|replacement for thinking
+66|good intention|ethical questions
+67|operating expenses|immediate commitments
+68|unfamiliar with her field|more memorable
+69|community center|automatically make it accessible
+70|business clients|manageable process
+71|ice cream sales|raise useful questions
+72|become compulsory|sufficiently substantiated
+73|brief interruptions|uniform magnitude
+74|locked cabinet|absence of closure
+75|energy consumption|larger rollout
+76|technical expertise|genuine problem-solving
+77|at odds|reframed the problem
+78|employee retention|individual summaries
+79|agricultural commodity|concentration of risk
+80|unanimous group opinions|judgments are expressed
+81|abandoned family house|reinterpret earlier scenes
+82|received a consignment|verifiable evidence
+83|published an editorial|acknowledging limitations
+84|affordable housing|grammatical sophistication
+85|entirely from home|intellectual flexibility
+86|student performance records|respect affected individuals
+87|recover waste heat|intermediate stage
+88|diaspora community|sustain a tradition
+89|circulated widely online|provenance and context
+90|decision-making procedures|coordinated judgment
+91|service frequency|revise conclusions
