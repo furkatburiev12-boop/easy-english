@@ -15,3 +15,7 @@
 @keyframes gardenCascade268{to{stroke-dashoffset:-10}}
 @keyframes gardenFoam268{to{transform:scale(1.06,.8);opacity:.45}}
 @keyframes gardenButterfly268{0%{transform:translate(0,0) scaleX(1)}25%{transform:translate(3px,-4px) scaleX(.45)}50%{transform:translate(-2px,-8px) scaleX(1)}75%{transform:translate(3px,-4px) scaleX(.5)}100%{transform:translate(0,-3px) scaleX(1)}}
+
+/* Pulse the next lesson's brightness without moving its touch target. */
+.gardenMap268 .next180{animation:gardenNext268 1.8s ease-in-out infinite alternate}
+@keyframes gardenNext268{to{filter:brightness(1.22)}}
