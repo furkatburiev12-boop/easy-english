@@ -73,3 +73,5 @@ jobs:
           for name in lessons.html lessons.sig lessons.json; do cmp "$RUNNER_TEMP/published/$name" "$RUNNER_TEMP/lesson-release/$name"; done
           cat "$RUNNER_TEMP/published/lessons.json"
           echo "Verified published revision 268: decorated map, all original content and 25 offline audio packs preserved."
+
+# Retest stationary lesson touch target.
