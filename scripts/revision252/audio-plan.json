@@ -1,0 +1,530 @@
+{
+  "not only did she challenge the premise, but she also offered evidence.": [
+    {
+      "key": "c1-252-72-model-1",
+      "text": "Not only did she challenge the premise, but she also offered evidence."
+    }
+  ],
+  "a: is the claim substantiated? b: only partly; the premise needs testing.": [
+    {
+      "key": "c1-252-72-dialog-1",
+      "text": "Is the claim substantiated?"
+    },
+    {
+      "key": "c1-252-72-dialog-2",
+      "text": "Only partly; the premise needs testing."
+    }
+  ],
+  "the panel accepted the conclusion provisionally because the evidence was limited. it requested independent verification before issuing a recommendation.": [
+    {
+      "key": "c1-252-72-reading-1",
+      "text": "The panel accepted the conclusion provisionally because the evidence was limited."
+    },
+    {
+      "key": "c1-252-72-reading-2",
+      "text": "It requested independent verification before issuing a recommendation."
+    }
+  ],
+  "had the sample been larger, the estimate might have been more precise.": [
+    {
+      "key": "c1-252-73-model-1",
+      "text": "Had the sample been larger, the estimate might have been more precise."
+    }
+  ],
+  "a: can we replicate the findings? b: we need the original protocol.": [
+    {
+      "key": "c1-252-73-dialog-1",
+      "text": "Can we replicate the findings?"
+    },
+    {
+      "key": "c1-252-73-dialog-2",
+      "text": "We need the original protocol."
+    }
+  ],
+  "researchers repeated a study using a more diverse sample. the effect persisted, although its magnitude declined. they cautioned against treating the initial estimate as universal.": [
+    {
+      "key": "c1-252-73-reading-1",
+      "text": "Researchers repeated a study using a more diverse sample."
+    },
+    {
+      "key": "c1-252-73-reading-2",
+      "text": "The effect persisted, although its magnitude declined."
+    },
+    {
+      "key": "c1-252-73-reading-3",
+      "text": "They cautioned against treating the initial estimate as universal."
+    }
+  ],
+  "what makes the ending striking is its ambiguity.": [
+    {
+      "key": "c1-252-74-model-1",
+      "text": "What makes the ending striking is its ambiguity."
+    }
+  ],
+  "a: is the narrator reliable? b: the contradictions suggest otherwise.": [
+    {
+      "key": "c1-252-74-dialog-1",
+      "text": "Is the narrator reliable?"
+    },
+    {
+      "key": "c1-252-74-dialog-2",
+      "text": "The contradictions suggest otherwise."
+    }
+  ],
+  "the novel never resolves the central mystery. rather than frustrating readers, this ambiguity invites them to reconsider the narrator's motives.": [
+    {
+      "key": "c1-252-74-reading-1",
+      "text": "The novel never resolves the central mystery."
+    },
+    {
+      "key": "c1-252-74-reading-2",
+      "text": "Rather than frustrating readers, this ambiguity invites them to reconsider the narrator's motives."
+    }
+  ],
+  "were the proposal to pass, oversight would be essential.": [
+    {
+      "key": "c1-252-75-model-1",
+      "text": "Were the proposal to pass, oversight would be essential."
+    }
+  ],
+  "a: is the proposal feasible? b: only with adequate oversight.": [
+    {
+      "key": "c1-252-75-dialog-1",
+      "text": "Is the proposal feasible?"
+    },
+    {
+      "key": "c1-252-75-dialog-2",
+      "text": "Only with adequate oversight."
+    }
+  ],
+  "a council piloted a subsidy before expanding it. the pilot revealed administrative costs that had been overlooked, prompting a redesign.": [
+    {
+      "key": "c1-252-75-reading-1",
+      "text": "A council piloted a subsidy before expanding it."
+    },
+    {
+      "key": "c1-252-75-reading-2",
+      "text": "The pilot revealed administrative costs that had been overlooked, prompting a redesign."
+    }
+  ],
+  "i would appreciate it if you could reconsider the wording.": [
+    {
+      "key": "c1-252-76-model-1",
+      "text": "I would appreciate it if you could reconsider the wording."
+    }
+  ],
+  "a: could we revisit that clause? b: certainly, provided the deadline remains unchanged.": [
+    {
+      "key": "c1-252-76-dialog-1",
+      "text": "Could we revisit that clause?"
+    },
+    {
+      "key": "c1-252-76-dialog-2",
+      "text": "Certainly, provided the deadline remains unchanged."
+    }
+  ],
+  "negotiators avoided public criticism while discussing a contentious clause privately. this preserved rapport and enabled a tentative agreement.": [
+    {
+      "key": "c1-252-76-reading-1",
+      "text": "Negotiators avoided public criticism while discussing a contentious clause privately."
+    },
+    {
+      "key": "c1-252-76-reading-2",
+      "text": "This preserved rapport and enabled a tentative agreement."
+    }
+  ],
+  "little did we know how important that decision would become.": [
+    {
+      "key": "c1-252-77-model-1",
+      "text": "Little did we know how important that decision would become."
+    }
+  ],
+  "a: are you still on the fence? b: yes, i need to take stock.": [
+    {
+      "key": "c1-252-77-dialog-1",
+      "text": "Are you still on the fence?"
+    },
+    {
+      "key": "c1-252-77-dialog-2",
+      "text": "Yes, I need to take stock."
+    }
+  ],
+  "the team was at odds over its strategy. in hindsight, the disagreement was a turning point because it forced everyone to reconsider their assumptions.": [
+    {
+      "key": "c1-252-77-reading-1",
+      "text": "The team was at odds over its strategy."
+    },
+    {
+      "key": "c1-252-77-reading-2",
+      "text": "In hindsight, the disagreement was a turning point because it forced everyone to reconsider their assumptions."
+    }
+  ],
+  "the findings appear to support the hypothesis.": [
+    {
+      "key": "c1-252-78-model-1",
+      "text": "The findings appear to support the hypothesis."
+    }
+  ],
+  "a: is this conclusion definitive? b: no, qualify it.": [
+    {
+      "key": "c1-252-78-dialog-1",
+      "text": "Is this conclusion definitive?"
+    },
+    {
+      "key": "c1-252-78-dialog-2",
+      "text": "No, qualify it."
+    }
+  ],
+  "the author synthesized several studies rather than relying on a single source. she acknowledged conflicting findings and limited the scope of her conclusion.": [
+    {
+      "key": "c1-252-78-reading-1",
+      "text": "The author synthesized several studies rather than relying on a single source."
+    },
+    {
+      "key": "c1-252-78-reading-2",
+      "text": "She acknowledged conflicting findings and limited the scope of her conclusion."
+    }
+  ],
+  "were demand to fall, exporters would face pressure.": [
+    {
+      "key": "c1-252-79-model-1",
+      "text": "Were demand to fall, exporters would face pressure."
+    }
+  ],
+  "a: why diversify exports? b: to reduce exposure to volatility.": [
+    {
+      "key": "c1-252-79-dialog-1",
+      "text": "Why diversify exports?"
+    },
+    {
+      "key": "c1-252-79-dialog-2",
+      "text": "To reduce exposure to volatility."
+    }
+  ],
+  "a country depended on one commodity. when prices fell, its export revenue declined. diversification later reduced its vulnerability to price shocks.": [
+    {
+      "key": "c1-252-79-reading-1",
+      "text": "A country depended on one commodity."
+    },
+    {
+      "key": "c1-252-79-reading-2",
+      "text": "When prices fell, its export revenue declined."
+    },
+    {
+      "key": "c1-252-79-reading-3",
+      "text": "Diversification later reduced its vulnerability to price shocks."
+    }
+  ],
+  "what influences our judgment is often unconscious.": [
+    {
+      "key": "c1-252-80-model-1",
+      "text": "What influences our judgment is often unconscious."
+    }
+  ],
+  "a: why did they agree? b: perhaps conformity influenced them.": [
+    {
+      "key": "c1-252-80-dialog-1",
+      "text": "Why did they agree?"
+    },
+    {
+      "key": "c1-252-80-dialog-2",
+      "text": "Perhaps conformity influenced them."
+    }
+  ],
+  "participants changed their answers after hearing a unanimous group opinion. the researchers noted that agreement did not necessarily indicate a genuine change of belief.": [
+    {
+      "key": "c1-252-80-reading-1",
+      "text": "Participants changed their answers after hearing a unanimous group opinion."
+    },
+    {
+      "key": "c1-252-80-reading-2",
+      "text": "The researchers noted that agreement did not necessarily indicate a genuine change of belief."
+    }
+  ],
+  "having missed the train, she returned home.": [
+    {
+      "key": "c1-252-81-model-1",
+      "text": "Having missed the train, she returned home."
+    }
+  ],
+  "a: why use a flashback? b: to reveal her motivation.": [
+    {
+      "key": "c1-252-81-dialog-1",
+      "text": "Why use a flashback?"
+    },
+    {
+      "key": "c1-252-81-dialog-2",
+      "text": "To reveal her motivation."
+    }
+  ],
+  "the story opens with a locked door and later returns to the childhood event that explains its significance. the delayed explanation creates suspense.": [
+    {
+      "key": "c1-252-81-reading-1",
+      "text": "The story opens with a locked door and later returns to the childhood event that explains its significance."
+    },
+    {
+      "key": "c1-252-81-reading-2",
+      "text": "The delayed explanation creates suspense."
+    }
+  ],
+  "should you require clarification, please contact us.": [
+    {
+      "key": "c1-252-82-model-1",
+      "text": "Should you require clarification, please contact us."
+    }
+  ],
+  "a: have you acknowledged receipt? b: yes, in writing.": [
+    {
+      "key": "c1-252-82-dialog-1",
+      "text": "Have you acknowledged receipt?"
+    },
+    {
+      "key": "c1-252-82-dialog-2",
+      "text": "Yes, in writing."
+    }
+  ],
+  "a supplier received a formal complaint about a discrepancy. the reply acknowledged the issue and promised a corrected invoice by friday.": [
+    {
+      "key": "c1-252-82-reading-1",
+      "text": "A supplier received a formal complaint about a discrepancy."
+    },
+    {
+      "key": "c1-252-82-reading-2",
+      "text": "The reply acknowledged the issue and promised a corrected invoice by Friday."
+    }
+  ],
+  "much as i respect the proposal, i cannot endorse it.": [
+    {
+      "key": "c1-252-83-model-1",
+      "text": "Much as I respect the proposal, I cannot endorse it."
+    }
+  ],
+  "a: should we mention objections? b: yes, and address them fairly.": [
+    {
+      "key": "c1-252-83-dialog-1",
+      "text": "Should we mention objections?"
+    },
+    {
+      "key": "c1-252-83-dialog-2",
+      "text": "Yes, and address them fairly."
+    }
+  ],
+  "the editorial supported a reform but conceded that its costs were uncertain. this acknowledgement made the argument more credible to skeptical readers.": [
+    {
+      "key": "c1-252-83-reading-1",
+      "text": "The editorial supported a reform but conceded that its costs were uncertain."
+    },
+    {
+      "key": "c1-252-83-reading-2",
+      "text": "This acknowledgement made the argument more credible to skeptical readers."
+    }
+  ],
+  "no sooner had we arrived than the meeting began.": [
+    {
+      "key": "c1-252-84-model-1",
+      "text": "No sooner had we arrived than the meeting began."
+    }
+  ],
+  "a: why invert the subject? b: to emphasize the sequence.": [
+    {
+      "key": "c1-252-84-dialog-1",
+      "text": "Why invert the subject?"
+    },
+    {
+      "key": "c1-252-84-dialog-2",
+      "text": "To emphasize the sequence."
+    }
+  ],
+  "a writer revised a paragraph by removing repeated phrases and adding clear connectors. the argument became more cohesive without losing detail.": [
+    {
+      "key": "c1-252-84-reading-1",
+      "text": "A writer revised a paragraph by removing repeated phrases and adding clear connectors."
+    },
+    {
+      "key": "c1-252-84-reading-2",
+      "text": "The argument became more cohesive without losing detail."
+    }
+  ],
+  "it is the evidence that matters, not the speaker.": [
+    {
+      "key": "c1-252-85-model-1",
+      "text": "It is the evidence that matters, not the speaker."
+    }
+  ],
+  "a: is that a counterexample? b: yes, it challenges the generalization.": [
+    {
+      "key": "c1-252-85-dialog-1",
+      "text": "Is that a counterexample?"
+    },
+    {
+      "key": "c1-252-85-dialog-2",
+      "text": "Yes, it challenges the generalization."
+    }
+  ],
+  "a debater challenged a universal claim with a single documented exception. the opposing speaker then narrowed the claim to reflect the available evidence.": [
+    {
+      "key": "c1-252-85-reading-1",
+      "text": "A debater challenged a universal claim with a single documented exception."
+    },
+    {
+      "key": "c1-252-85-reading-2",
+      "text": "The opposing speaker then narrowed the claim to reflect the available evidence."
+    }
+  ],
+  "even if the outcome were beneficial, consent would remain essential.": [
+    {
+      "key": "c1-252-86-model-1",
+      "text": "Even if the outcome were beneficial, consent would remain essential."
+    }
+  ],
+  "a: is the process fair? b: we must consider consent and equity.": [
+    {
+      "key": "c1-252-86-dialog-1",
+      "text": "Is the process fair?"
+    },
+    {
+      "key": "c1-252-86-dialog-2",
+      "text": "We must consider consent and equity."
+    }
+  ],
+  "a committee rejected a beneficial proposal because participants had not consented. it requested a revised process that respected individual autonomy.": [
+    {
+      "key": "c1-252-86-reading-1",
+      "text": "A committee rejected a beneficial proposal because participants had not consented."
+    },
+    {
+      "key": "c1-252-86-reading-2",
+      "text": "It requested a revised process that respected individual autonomy."
+    }
+  ],
+  "the prototype is believed to have reduced energy consumption.": [
+    {
+      "key": "c1-252-87-model-1",
+      "text": "The prototype is believed to have reduced energy consumption."
+    }
+  ],
+  "a: is it ready for deployment? b: not until we test scalability.": [
+    {
+      "key": "c1-252-87-dialog-1",
+      "text": "Is it ready for deployment?"
+    },
+    {
+      "key": "c1-252-87-dialog-2",
+      "text": "Not until we test scalability."
+    }
+  ],
+  "a prototype performed well in a laboratory but failed under larger workloads. engineers revised the design before attempting commercial deployment.": [
+    {
+      "key": "c1-252-87-reading-1",
+      "text": "A prototype performed well in a laboratory but failed under larger workloads."
+    },
+    {
+      "key": "c1-252-87-reading-2",
+      "text": "Engineers revised the design before attempting commercial deployment."
+    }
+  ],
+  "rather than abandoning their heritage, they adapted it.": [
+    {
+      "key": "c1-252-88-model-1",
+      "text": "Rather than abandoning their heritage, they adapted it."
+    }
+  ],
+  "a: can traditions evolve? b: yes, continuity does not require uniformity.": [
+    {
+      "key": "c1-252-88-dialog-1",
+      "text": "Can traditions evolve?"
+    },
+    {
+      "key": "c1-252-88-dialog-2",
+      "text": "Yes, continuity does not require uniformity."
+    }
+  ],
+  "a diaspora community adapted its festival to a new setting while retaining its central rituals. younger members helped introduce new forms of participation.": [
+    {
+      "key": "c1-252-88-reading-1",
+      "text": "A diaspora community adapted its festival to a new setting while retaining its central rituals."
+    },
+    {
+      "key": "c1-252-88-reading-2",
+      "text": "Younger members helped introduce new forms of participation."
+    }
+  ],
+  "not until the source was verified did they publish the story.": [
+    {
+      "key": "c1-252-89-model-1",
+      "text": "Not until the source was verified did they publish the story."
+    }
+  ],
+  "a: is the image authentic? b: check its provenance first.": [
+    {
+      "key": "c1-252-89-dialog-1",
+      "text": "Is the image authentic?"
+    },
+    {
+      "key": "c1-252-89-dialog-2",
+      "text": "Check its provenance first."
+    }
+  ],
+  "a photograph was shared with a misleading caption. journalists traced it to an earlier event and published a correction explaining its original context.": [
+    {
+      "key": "c1-252-89-reading-1",
+      "text": "A photograph was shared with a misleading caption."
+    },
+    {
+      "key": "c1-252-89-reading-2",
+      "text": "Journalists traced it to an earlier event and published a correction explaining its original context."
+    }
+  ],
+  "had we delegated earlier, the team would be more independent now.": [
+    {
+      "key": "c1-252-90-model-1",
+      "text": "Had we delegated earlier, the team would be more independent now."
+    }
+  ],
+  "a: what if the supplier fails? b: we have a contingency plan.": [
+    {
+      "key": "c1-252-90-dialog-1",
+      "text": "What if the supplier fails?"
+    },
+    {
+      "key": "c1-252-90-dialog-2",
+      "text": "We have a contingency plan."
+    }
+  ],
+  "a manager delegated decisions to local teams while establishing common goals. response times improved because teams no longer needed approval for routine matters.": [
+    {
+      "key": "c1-252-90-reading-1",
+      "text": "A manager delegated decisions to local teams while establishing common goals."
+    },
+    {
+      "key": "c1-252-90-reading-2",
+      "text": "Response times improved because teams no longer needed approval for routine matters."
+    }
+  ],
+  "the more carefully we examine the evidence, the less certain the conclusion seems.": [
+    {
+      "key": "c1-252-91-model-1",
+      "text": "The more carefully we examine the evidence, the less certain the conclusion seems."
+    }
+  ],
+  "a: what assumptions underpin this claim? b: let us examine them individually.": [
+    {
+      "key": "c1-252-91-dialog-1",
+      "text": "What assumptions underpin this claim?"
+    },
+    {
+      "key": "c1-252-91-dialog-2",
+      "text": "Let us examine them individually."
+    }
+  ],
+  "an analyst compared two explanations using the same criteria. neither explained every observation, so she proposed a provisional conclusion and identified missing evidence.": [
+    {
+      "key": "c1-252-91-reading-1",
+      "text": "An analyst compared two explanations using the same criteria."
+    },
+    {
+      "key": "c1-252-91-reading-2",
+      "text": "Neither explained every observation, so she proposed a provisional conclusion and identified missing evidence."
+    }
+  ]
+}
