@@ -1,0 +1,522 @@
+{
+  "provided that both parties agree, we can sign the contract.": [
+    {
+      "key": "b2-251-52-model-1",
+      "text": "Provided that both parties agree, we can sign the contract."
+    }
+  ],
+  "a: can you accept a lower price? b: provided that you order more, yes.": [
+    {
+      "key": "b2-251-52-dialog-1",
+      "text": "Can you accept a lower price?"
+    },
+    {
+      "key": "b2-251-52-dialog-2",
+      "text": "Provided that you order more, yes."
+    }
+  ],
+  "the supplier refused the initial offer, but accepted a larger order at a lower unit price. both sides benefited from the compromise.": [
+    {
+      "key": "b2-251-52-reading-1",
+      "text": "The supplier refused the initial offer, but accepted a larger order at a lower unit price."
+    },
+    {
+      "key": "b2-251-52-reading-2",
+      "text": "Both sides benefited from the compromise."
+    }
+  ],
+  "prices are expected to rise.": [
+    {
+      "key": "b2-251-53-model-1",
+      "text": "Prices are expected to rise."
+    }
+  ],
+  "a: why are prices rising? b: demand has increased faster than supply.": [
+    {
+      "key": "b2-251-53-dialog-1",
+      "text": "Why are prices rising?"
+    },
+    {
+      "key": "b2-251-53-dialog-2",
+      "text": "Demand has increased faster than supply."
+    }
+  ],
+  "a town faced rising prices after transport costs increased. local businesses reduced unnecessary expenditure instead of immediately raising all prices.": [
+    {
+      "key": "b2-251-53-reading-1",
+      "text": "A town faced rising prices after transport costs increased."
+    },
+    {
+      "key": "b2-251-53-reading-2",
+      "text": "Local businesses reduced unnecessary expenditure instead of immediately raising all prices."
+    }
+  ],
+  "the results may have been influenced by bias.": [
+    {
+      "key": "b2-251-54-model-1",
+      "text": "The results may have been influenced by bias."
+    }
+  ],
+  "a: is the finding reliable? b: we need a larger sample.": [
+    {
+      "key": "b2-251-54-dialog-1",
+      "text": "Is the finding reliable?"
+    },
+    {
+      "key": "b2-251-54-dialog-2",
+      "text": "We need a larger sample."
+    }
+  ],
+  "researchers tested a teaching method with one small class. they warned that the results might not apply to other schools without further trials.": [
+    {
+      "key": "b2-251-54-reading-1",
+      "text": "Researchers tested a teaching method with one small class."
+    },
+    {
+      "key": "b2-251-54-reading-2",
+      "text": "They warned that the results might not apply to other schools without further trials."
+    }
+  ],
+  "were the system more transparent, users might trust it.": [
+    {
+      "key": "b2-251-55-model-1",
+      "text": "Were the system more transparent, users might trust it."
+    }
+  ],
+  "a: should the app collect location data? b: only with informed consent.": [
+    {
+      "key": "b2-251-55-dialog-1",
+      "text": "Should the app collect location data?"
+    },
+    {
+      "key": "b2-251-55-dialog-2",
+      "text": "Only with informed consent."
+    }
+  ],
+  "a company introduced a tool that recommended jobs. after users questioned its fairness, the company published an explanation of its selection criteria.": [
+    {
+      "key": "b2-251-55-reading-1",
+      "text": "A company introduced a tool that recommended jobs."
+    },
+    {
+      "key": "b2-251-55-reading-2",
+      "text": "After users questioned its fairness, the company published an explanation of its selection criteria."
+    }
+  ],
+  "the agreement is believed to have reduced tensions.": [
+    {
+      "key": "b2-251-56-model-1",
+      "text": "The agreement is believed to have reduced tensions."
+    }
+  ],
+  "a: who will mediate? b: both sides must agree on a mediator.": [
+    {
+      "key": "b2-251-56-dialog-1",
+      "text": "Who will mediate?"
+    },
+    {
+      "key": "b2-251-56-dialog-2",
+      "text": "Both sides must agree on a mediator."
+    }
+  ],
+  "two countries disputed access to a river. a mediator helped them establish a shared monitoring system without resolving every disagreement.": [
+    {
+      "key": "b2-251-56-reading-1",
+      "text": "Two countries disputed access to a river."
+    },
+    {
+      "key": "b2-251-56-reading-2",
+      "text": "A mediator helped them establish a shared monitoring system without resolving every disagreement."
+    }
+  ],
+  "what matters most is how we respond.": [
+    {
+      "key": "b2-251-57-model-1",
+      "text": "What matters most is how we respond."
+    }
+  ],
+  "a: how do you cope with pressure? b: i break tasks into smaller steps.": [
+    {
+      "key": "b2-251-57-dialog-1",
+      "text": "How do you cope with pressure?"
+    },
+    {
+      "key": "b2-251-57-dialog-2",
+      "text": "I break tasks into smaller steps."
+    }
+  ],
+  "a student assumed that a poor result meant she lacked ability. her tutor encouraged her to treat feedback as information rather than a judgment of her worth.": [
+    {
+      "key": "b2-251-57-reading-1",
+      "text": "A student assumed that a poor result meant she lacked ability."
+    },
+    {
+      "key": "b2-251-57-reading-2",
+      "text": "Her tutor encouraged her to treat feedback as information rather than a judgment of her worth."
+    }
+  ],
+  "although the evidence is limited, the claim deserves attention.": [
+    {
+      "key": "b2-251-58-model-1",
+      "text": "Although the evidence is limited, the claim deserves attention."
+    }
+  ],
+  "a: is my argument convincing? b: add evidence and address the counterargument.": [
+    {
+      "key": "b2-251-58-dialog-1",
+      "text": "Is my argument convincing?"
+    },
+    {
+      "key": "b2-251-58-dialog-2",
+      "text": "Add evidence and address the counterargument."
+    }
+  ],
+  "an essay argued that remote work improves productivity. the writer revised it after discovering that outcomes varied by occupation and working conditions.": [
+    {
+      "key": "b2-251-58-reading-1",
+      "text": "An essay argued that remote work improves productivity."
+    },
+    {
+      "key": "b2-251-58-reading-2",
+      "text": "The writer revised it after discovering that outcomes varied by occupation and working conditions."
+    }
+  ],
+  "the journalist denied having invented the quotation.": [
+    {
+      "key": "b2-251-59-model-1",
+      "text": "The journalist denied having invented the quotation."
+    }
+  ],
+  "a: can we publish this claim? b: not until we verify the source.": [
+    {
+      "key": "b2-251-59-dialog-1",
+      "text": "Can we publish this claim?"
+    },
+    {
+      "key": "b2-251-59-dialog-2",
+      "text": "Not until we verify the source."
+    }
+  ],
+  "a newspaper corrected a headline after learning that the figures described a different region. the correction explained the error openly.": [
+    {
+      "key": "b2-251-59-reading-1",
+      "text": "A newspaper corrected a headline after learning that the figures described a different region."
+    },
+    {
+      "key": "b2-251-59-reading-2",
+      "text": "The correction explained the error openly."
+    }
+  ],
+  "had the city invested earlier, costs might have been lower.": [
+    {
+      "key": "b2-251-60-model-1",
+      "text": "Had the city invested earlier, costs might have been lower."
+    }
+  ],
+  "a: how can we reduce emissions? b: improve public transport first.": [
+    {
+      "key": "b2-251-60-dialog-1",
+      "text": "How can we reduce emissions?"
+    },
+    {
+      "key": "b2-251-60-dialog-2",
+      "text": "Improve public transport first."
+    }
+  ],
+  "a city funded electric buses and improved walking routes. officials tracked passenger numbers before deciding whether to expand the scheme.": [
+    {
+      "key": "b2-251-60-reading-1",
+      "text": "A city funded electric buses and improved walking routes."
+    },
+    {
+      "key": "b2-251-60-reading-2",
+      "text": "Officials tracked passenger numbers before deciding whether to expand the scheme."
+    }
+  ],
+  "not only did she delegate tasks, but she also offered support.": [
+    {
+      "key": "b2-251-61-model-1",
+      "text": "Not only did she delegate tasks, but she also offered support."
+    }
+  ],
+  "a: should i assign every detail? b: give the team some autonomy.": [
+    {
+      "key": "b2-251-61-dialog-1",
+      "text": "Should I assign every detail?"
+    },
+    {
+      "key": "b2-251-61-dialog-2",
+      "text": "Give the team some autonomy."
+    }
+  ],
+  "a manager let employees choose how to complete a project while setting clear deadlines. the team reported problems early and finished on time.": [
+    {
+      "key": "b2-251-61-reading-1",
+      "text": "A manager let employees choose how to complete a project while setting clear deadlines."
+    },
+    {
+      "key": "b2-251-61-reading-2",
+      "text": "The team reported problems early and finished on time."
+    }
+  ],
+  "had we checked the regulations, we would have avoided the delay.": [
+    {
+      "key": "b2-251-62-model-1",
+      "text": "Had we checked the regulations, we would have avoided the delay."
+    }
+  ],
+  "a: why was the shipment delayed? b: we overlooked a customs requirement.": [
+    {
+      "key": "b2-251-62-dialog-1",
+      "text": "Why was the shipment delayed?"
+    },
+    {
+      "key": "b2-251-62-dialog-2",
+      "text": "We overlooked a customs requirement."
+    }
+  ],
+  "a retailer planned to enter a foreign market. before signing a distribution agreement, it hired a local adviser to check import regulations and estimate costs.": [
+    {
+      "key": "b2-251-62-reading-1",
+      "text": "A retailer planned to enter a foreign market."
+    },
+    {
+      "key": "b2-251-62-reading-2",
+      "text": "Before signing a distribution agreement, it hired a local adviser to check import regulations and estimate costs."
+    }
+  ],
+  "the witness denied having seen the document.": [
+    {
+      "key": "b2-251-63-model-1",
+      "text": "The witness denied having seen the document."
+    }
+  ],
+  "a: can the decision be challenged? b: the defendant may file an appeal.": [
+    {
+      "key": "b2-251-63-dialog-1",
+      "text": "Can the decision be challenged?"
+    },
+    {
+      "key": "b2-251-63-dialog-2",
+      "text": "The defendant may file an appeal."
+    }
+  ],
+  "a court examined conflicting testimony. rather than relying on assumptions, the judge requested additional documents before reaching a verdict.": [
+    {
+      "key": "b2-251-63-reading-1",
+      "text": "A court examined conflicting testimony."
+    },
+    {
+      "key": "b2-251-63-reading-2",
+      "text": "Rather than relying on assumptions, the judge requested additional documents before reaching a verdict."
+    }
+  ],
+  "while global trade creates opportunities, it can also increase inequality.": [
+    {
+      "key": "b2-251-64-model-1",
+      "text": "While global trade creates opportunities, it can also increase inequality."
+    }
+  ],
+  "a: does outsourcing always save money? b: not when coordination costs are high.": [
+    {
+      "key": "b2-251-64-dialog-1",
+      "text": "Does outsourcing always save money?"
+    },
+    {
+      "key": "b2-251-64-dialog-2",
+      "text": "Not when coordination costs are high."
+    }
+  ],
+  "a factory joined an international supply chain. orders increased, but the business became more vulnerable to disruptions abroad.": [
+    {
+      "key": "b2-251-64-reading-1",
+      "text": "A factory joined an international supply chain."
+    },
+    {
+      "key": "b2-251-64-reading-2",
+      "text": "Orders increased, but the business became more vulnerable to disruptions abroad."
+    }
+  ],
+  "the model needs to be evaluated before it is deployed.": [
+    {
+      "key": "b2-251-65-model-1",
+      "text": "The model needs to be evaluated before it is deployed."
+    }
+  ],
+  "a: can we trust every prediction? b: no, human oversight is essential.": [
+    {
+      "key": "b2-251-65-dialog-1",
+      "text": "Can we trust every prediction?"
+    },
+    {
+      "key": "b2-251-65-dialog-2",
+      "text": "No, human oversight is essential."
+    }
+  ],
+  "a school tested an ai writing tool. teachers found that it produced useful suggestions but sometimes invented facts, so they required students to verify its claims.": [
+    {
+      "key": "b2-251-65-reading-1",
+      "text": "A school tested an AI writing tool."
+    },
+    {
+      "key": "b2-251-65-reading-2",
+      "text": "Teachers found that it produced useful suggestions but sometimes invented facts, so they required students to verify its claims."
+    }
+  ],
+  "it is essential that every claim be examined.": [
+    {
+      "key": "b2-251-66-model-1",
+      "text": "It is essential that every claim be examined."
+    }
+  ],
+  "a: is the conclusion justified? b: only if the premises are sound.": [
+    {
+      "key": "b2-251-66-dialog-1",
+      "text": "Is the conclusion justified?"
+    },
+    {
+      "key": "b2-251-66-dialog-2",
+      "text": "Only if the premises are sound."
+    }
+  ],
+  "two students debated whether a good intention was enough to justify an action. they agreed that consequences and principles both deserved consideration.": [
+    {
+      "key": "b2-251-66-reading-1",
+      "text": "Two students debated whether a good intention was enough to justify an action."
+    },
+    {
+      "key": "b2-251-66-reading-2",
+      "text": "They agreed that consequences and principles both deserved consideration."
+    }
+  ],
+  "by the time the payment arrives, we will have paid the rent.": [
+    {
+      "key": "b2-251-67-model-1",
+      "text": "By the time the payment arrives, we will have paid the rent."
+    }
+  ],
+  "a: why keep a reserve? b: to cover unexpected expenses.": [
+    {
+      "key": "b2-251-67-dialog-1",
+      "text": "Why keep a reserve?"
+    },
+    {
+      "key": "b2-251-67-dialog-2",
+      "text": "To cover unexpected expenses."
+    }
+  ],
+  "a profitable shop struggled to pay suppliers because customers paid late. the owner began tracking cash flow separately from profit.": [
+    {
+      "key": "b2-251-67-reading-1",
+      "text": "A profitable shop struggled to pay suppliers because customers paid late."
+    },
+    {
+      "key": "b2-251-67-reading-2",
+      "text": "The owner began tracking cash flow separately from profit."
+    }
+  ],
+  "rarely do speakers succeed without preparation.": [
+    {
+      "key": "b2-251-68-model-1",
+      "text": "Rarely do speakers succeed without preparation."
+    }
+  ],
+  "a: how can i engage the audience? b: start with a relevant story.": [
+    {
+      "key": "b2-251-68-dialog-1",
+      "text": "How can I engage the audience?"
+    },
+    {
+      "key": "b2-251-68-dialog-2",
+      "text": "Start with a relevant story."
+    }
+  ],
+  "a speaker rehearsed her presentation and removed unnecessary slides. during the talk, she paused after key points so the audience could reflect.": [
+    {
+      "key": "b2-251-68-reading-1",
+      "text": "A speaker rehearsed her presentation and removed unnecessary slides."
+    },
+    {
+      "key": "b2-251-68-reading-2",
+      "text": "During the talk, she paused after key points so the audience could reflect."
+    }
+  ],
+  "despite having limited resources, the group expanded its services.": [
+    {
+      "key": "b2-251-69-model-1",
+      "text": "Despite having limited resources, the group expanded its services."
+    }
+  ],
+  "a: what prevents access? b: transport is a major barrier.": [
+    {
+      "key": "b2-251-69-dialog-1",
+      "text": "What prevents access?"
+    },
+    {
+      "key": "b2-251-69-dialog-2",
+      "text": "Transport is a major barrier."
+    }
+  ],
+  "a community centre offered evening classes, but some residents could not attend because buses stopped running early. the centre arranged shared transport.": [
+    {
+      "key": "b2-251-69-reading-1",
+      "text": "A community centre offered evening classes, but some residents could not attend because buses stopped running early."
+    },
+    {
+      "key": "b2-251-69-reading-2",
+      "text": "The centre arranged shared transport."
+    }
+  ],
+  "having completed the course, she applied for a new position.": [
+    {
+      "key": "b2-251-70-model-1",
+      "text": "Having completed the course, she applied for a new position."
+    }
+  ],
+  "a: how can i demonstrate my skills? b: build a portfolio of projects.": [
+    {
+      "key": "b2-251-70-dialog-1",
+      "text": "How can I demonstrate my skills?"
+    },
+    {
+      "key": "b2-251-70-dialog-2",
+      "text": "Build a portfolio of projects."
+    }
+  ],
+  "a translator wanted to change careers. she identified transferable skills, completed a short course and prepared examples of her work for interviews.": [
+    {
+      "key": "b2-251-70-reading-1",
+      "text": "A translator wanted to change careers."
+    },
+    {
+      "key": "b2-251-70-reading-2",
+      "text": "She identified transferable skills, completed a short course and prepared examples of her work for interviews."
+    }
+  ],
+  "just because two events occur together does not mean that one causes the other.": [
+    {
+      "key": "b2-251-71-model-1",
+      "text": "Just because two events occur together does not mean that one causes the other."
+    }
+  ],
+  "a: does the graph prove causation? b: no, we need stronger evidence.": [
+    {
+      "key": "b2-251-71-dialog-1",
+      "text": "Does the graph prove causation?"
+    },
+    {
+      "key": "b2-251-71-dialog-2",
+      "text": "No, we need stronger evidence."
+    }
+  ],
+  "a report linked higher ice cream sales to more swimming accidents. a reader noticed that hot weather could explain both trends without one causing the other.": [
+    {
+      "key": "b2-251-71-reading-1",
+      "text": "A report linked higher ice cream sales to more swimming accidents."
+    },
+    {
+      "key": "b2-251-71-reading-2",
+      "text": "A reader noticed that hot weather could explain both trends without one causing the other."
+    }
+  ]
+}
