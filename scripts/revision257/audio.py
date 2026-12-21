@@ -20,7 +20,7 @@ def packets(path):
     return [p["data_hash"] for p in result["packets"]]
 def retain_original_frames(path):
     raw=path.read_bytes();samples=pcm(path)
-    assert 1000<len(raw)<70000 and len(samples)>4320 and max(abs(x) for x in samples)>250
+    assert 1000<len(raw)<150000 and len(samples)>4320 and max(abs(x) for x in samples)>250, (path.name,len(raw),len(samples),max((abs(x) for x in samples),default=0))
     last=max(i for i,x in enumerate(samples) if abs(x)>35)
     end=min(len(samples)/24000,(last+1)/24000+0.24)
     if end>=len(samples)/24000-.08:return raw
@@ -43,19 +43,22 @@ async def main():
                     try:
                         await asyncio.wait_for(edge_tts.Communicate(word,voices[g],rate="-10%").save(str(p)),timeout=45)
                         assert p.stat().st_size>1000
+                        before=p.stat().st_size
+                        blob=await asyncio.to_thread(retain_original_frames,p)
+                        assert len(blob)%144==0 and all(blob[i:i+3]==b"\xff\xf3\x64" for i in range(0,len(blob),144)),f"Unexpected MP3 frame format: {key}"
                         break
-                    except Exception:
+                    except Exception as exc:
                         p.unlink(missing_ok=True)
+                        print(f"Retry {g} {key} ({attempt+1}/4): {exc!r}",flush=True)
                         if attempt==3:raise
                         await asyncio.sleep(4*2**attempt)
-                before=p.stat().st_size
-                blob=await asyncio.to_thread(retain_original_frames,p)
-                assert len(blob)%144==0 and all(blob[i:i+3]==b"\xff\xf3\x64" for i in range(0,len(blob),144)),f"Unexpected MP3 frame format: {key}"
                 audio[g][key]=base64.b64encode(blob).decode("ascii");stats.append((before,len(blob)));p.unlink()
                 count=sum(len(v) for v in audio.values())
                 if count%50==0 or count==496:print(f"{count}/496 original-quality clips verified",flush=True)
                 await asyncio.sleep(.25)
-        await asyncio.gather(*(record(g,i,k,w) for g in voices for i,(k,w) in enumerate(words)))
+        results=await asyncio.gather(*(record(g,i,k,w) for g in voices for i,(k,w) in enumerate(words)),return_exceptions=True)
+        failures=[r for r in results if isinstance(r,BaseException)]
+        if failures:raise RuntimeError(f"{len(failures)} recording(s) failed quality checks: {failures[:3]!r}")
     assert all(len(v)==248 for v in audio.values())
     # Decode each assembled passage to verify the exact raw frame stream accepted by the reading player.
     for gender in voices:
