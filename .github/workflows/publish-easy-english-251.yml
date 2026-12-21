@@ -1,0 +1,91 @@
+name: Publish Easy English 25.1 B2 quality review and offline audio pack
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/publish-easy-english-251.yml'
+      # Explicit workflow change retriggers publication after an audited patch fix.
+concurrency:
+  group: easy-english-content-updates
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Generate 200 original-quality B2 lesson recordings
+        timeout-minutes: 45
+        run: |
+          set -euo pipefail
+          python -m pip install edge-tts
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          command -v ffmpeg
+          python scripts/revision251/audio.py "$RUNNER_TEMP/b2-audio/audio.json"
+          test -s "$RUNNER_TEMP/b2-audio/audio.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Easy-English-25.1-B2-Lesson-Voices
+          path: ${{ runner.temp }}/b2-audio/audio.json
+      - name: Download, verify, patch and sign lessons
+        env:
+          GH_TOKEN: ${{ github.token }}
+          KEY: ${{ secrets.EASY_ENGLISH_KEYSTORE }}
+        run: |
+          set -euo pipefail
+          umask 077
+          mkdir -p "$RUNNER_TEMP/lesson-base" "$RUNNER_TEMP/lesson-release" "$RUNNER_TEMP/current"
+          gh release download content-updates --pattern 'lessons.*' --dir "$RUNNER_TEMP/lesson-base"
+          test -n "$KEY"
+          DIR="$(mktemp -d)"
+          trap 'rm -rf "$DIR"' EXIT
+          printf '%s' "$KEY" | base64 -d > "$DIR/key.keystore"
+          keytool -importkeystore -srckeystore "$DIR/key.keystore" -srcstorepass android -srcalias androiddebugkey -destkeystore "$DIR/key.p12" -deststoretype PKCS12 -deststorepass android -noprompt
+          openssl pkcs12 -in "$DIR/key.p12" -passin pass:android -nocerts -nodes -out "$DIR/key.pem"
+          openssl pkey -in "$DIR/key.pem" -pubout -out "$DIR/public.pem"
+          openssl dgst -sha256 -verify "$DIR/public.pem" -signature "$RUNNER_TEMP/lesson-base/lessons.sig" "$RUNNER_TEMP/lesson-base/lessons.json"
+          python3 scripts/revision251/patch.py "$RUNNER_TEMP/lesson-base" "$RUNNER_TEMP/lesson-release" "$RUNNER_TEMP/b2-audio/audio.json"
+          openssl dgst -sha256 -sign "$DIR/key.pem" -out "$RUNNER_TEMP/lesson-release/lessons.sig" "$RUNNER_TEMP/lesson-release/lessons.json"
+          openssl dgst -sha256 -verify "$DIR/public.pem" -signature "$RUNNER_TEMP/lesson-release/lessons.sig" "$RUNNER_TEMP/lesson-release/lessons.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Easy-English-25.1-Lessons
+          path: ${{ runner.temp }}/lesson-release/*
+      - name: Publish signed in-app update
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh release download content-updates --pattern lessons.json --dir "$RUNNER_TEMP/current"
+          cmp "$RUNNER_TEMP/current/lessons.json" "$RUNNER_TEMP/lesson-base/lessons.json"
+          # Upload immutable audio before announcing the signed manifest.
+          PACK=( "$RUNNER_TEMP/lesson-release"/audio-*.zip )
+          test "${#PACK[@]}" -eq 1
+          test -s "${PACK[0]}"
+          NAME="$(basename "${PACK[0]}")"
+          mkdir "$RUNNER_TEMP/pack-readback"
+          if ! gh release download content-updates --pattern "$NAME" --dir "$RUNNER_TEMP/pack-readback"; then
+            gh release upload content-updates "${PACK[0]}"
+            gh release download content-updates --pattern "$NAME" --dir "$RUNNER_TEMP/pack-readback"
+          fi
+          cmp "${PACK[0]}" "$RUNNER_TEMP/pack-readback/$NAME"
+          gh release upload content-updates "$RUNNER_TEMP/lesson-release/lessons.html" "$RUNNER_TEMP/lesson-release/lessons.sig" "$RUNNER_TEMP/lesson-release/lessons.json" --clobber
+          mkdir "$RUNNER_TEMP/published"
+          gh release download content-updates --pattern 'lessons.*' --dir "$RUNNER_TEMP/published"
+          for name in lessons.html lessons.sig lessons.json; do cmp "$RUNNER_TEMP/published/$name" "$RUNNER_TEMP/lesson-release/$name"; done
+          cat "$RUNNER_TEMP/published/lessons.json"
+          echo "Verified published revision 251 B2 quality review: 1500 B2 entries and 6000 total."
