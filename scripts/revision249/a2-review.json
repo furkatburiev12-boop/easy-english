@@ -1,0 +1,1415 @@
+{
+  "ipa": {
+    "abroad": "əˈbrɔːd",
+    "adulthood": "ˈædʌlthʊd",
+    "afford": "əˈfɔːd",
+    "afraid": "əˈfreɪd",
+    "ago": "əˈɡəʊ",
+    "already": "ɔːlˈredi",
+    "angry": "ˈæŋɡri",
+    "anniversary": "ˌænɪˈvɜːsəri",
+    "appetizer": "ˈæpɪtaɪzə",
+    "appointment": "əˈpɔɪntmənt",
+    "arrange": "əˈreɪndʒ",
+    "arrival": "əˈraɪvəl",
+    "arrived": "əˈraɪvd",
+    "assignment": "əˈsaɪnmənt",
+    "attendance": "əˈtendəns",
+    "available": "əˈveɪləbəl",
+    "awful": "ɔːfl",
+    "bake": "beɪk",
+    "barcode": "ˈbɑːkəʊd",
+    "bargain": "ˈbɑːɡɪn",
+    "battery": "ˈbætəri",
+    "better": "ˈbetə",
+    "bill": "bɪl",
+    "boil": "bɔɪl",
+    "bored": "bɔːd",
+    "born": "bɔːn",
+    "borrow": "ˈbɒrəʊ",
+    "bought": "bɔːt",
+    "bridge": "brɪdʒ",
+    "budget": "ˈbʌdʒɪt",
+    "busy": "ˈbɪzi",
+    "cable": "keɪbl",
+    "calm": "kɑːm",
+    "cancel": "ˈkænsəl",
+    "career": "kəˈrɪə",
+    "cash": "kæʃ",
+    "cashier": "kæˈʃɪə",
+    "celebrate": "ˈselɪbreɪt",
+    "championship": "ˈtʃæmpiənʃɪp",
+    "change": "tʃeɪndʒ",
+    "charger": "ˈtʃɑːdʒə",
+    "cheap": "tʃiːp",
+    "checkout": "ˈtʃekaʊt",
+    "chess": "tʃes",
+    "childhood": "ˈtʃaɪldhʊd",
+    "chop": "tʃɒp",
+    "clean": "kliːn",
+    "coach": "kəʊtʃ",
+    "coin": "kɔɪn",
+    "colleague": "ˈkɒliːɡ",
+    "collect": "kəˈlekt",
+    "comfortable": "ˈkʌmftəbəl",
+    "concert": "ˈkɒnsət",
+    "connect": "kəˈnekt",
+    "corner": "ˈkɔːnə",
+    "cost": "kɒst",
+    "cough": "kɒf",
+    "course": "kɔːs",
+    "cross": "krɒs",
+    "customer": "ˈkʌstəmə",
+    "cycling": "ˈsaɪklɪŋ",
+    "different": "ˈdɪfrənt",
+    "dirty": "ˈdɜːti",
+    "discount": "ˈdɪskaʊnt",
+    "doctor": "ˈdɒktə",
+    "download": "ˌdaʊnˈləʊd",
+    "dream": "driːm",
+    "earn": "ɜːn",
+    "embarrassed": "ɪmˈbærəst",
+    "employer": "ɪmˈplɔɪə",
+    "energy": "ˈenədʒi",
+    "ever": "ˈevə",
+    "exam": "ɪɡˈzæm",
+    "exchange": "ɪksˈtʃeɪndʒ",
+    "excited": "ɪkˈsaɪtɪd",
+    "exercise": "ˈeksəsˌaɪz",
+    "expensive": "ɪkˈspensɪv",
+    "experience": "ɪkˈspɪəriəns",
+    "explain": "ɪkˈspleɪn",
+    "fail": "feɪl",
+    "fare": "feə",
+    "fast": "fɑːst",
+    "fever": "ˈfiːvə",
+    "finish": "ˈfɪnɪʃ",
+    "floor": "flɔː",
+    "flour": "ˈflaʊə",
+    "forest": "ˈfɒrɪst",
+    "fry": "fraɪ",
+    "gardening": "ˈɡɑːdənɪŋ",
+    "goalkeeper": "ˈɡəʊlkiːpə",
+    "grade": "ɡreɪd",
+    "graduate": "ˈɡrædʒueɪt",
+    "grate": "ɡreɪt",
+    "guest": "ɡest",
+    "headache": "ˈhedeɪk",
+    "healthy": "ˈhelθi",
+    "heavier": "ˈheviə",
+    "hiking": "ˈhaɪkɪŋ",
+    "holiday": "ˈhɒlɪdˌeɪ",
+    "homework": "ˈhəʊmwɜːk",
+    "hope": "həʊp",
+    "hopeful": "həʊpfl",
+    "hostel": "hɒstl",
+    "improve": "ɪmˈpruːv",
+    "ingredient": "ɪnˈɡriːdiənt",
+    "instrument": "ˈɪnstrəmənt",
+    "intend": "ɪnˈtend",
+    "join": "dʒɔɪn",
+    "journey": "ˈdʒɜːni",
+    "joyful": "dʒɔɪfl",
+    "junction": "ˈdʒʌŋkʃən",
+    "kettle": "ketl",
+    "keyboard": "ˈkiːbɔːd",
+    "knitting": "ˈnɪtɪŋ",
+    "label": "ˈleɪbəl",
+    "ladle": "leɪdl",
+    "large": "lɑːdʒ",
+    "left": "left",
+    "lend": "lend",
+    "lift": "lɪft",
+    "litter": "ˈlɪtə",
+    "lonely": "ˈləʊnli",
+    "lose": "luːz",
+    "manager": "ˈmænɪdʒə",
+    "marry": "ˈmæri",
+    "match": "mætʃ",
+    "meal": "miːl",
+    "medicine": "ˈmedsən",
+    "meeting": "ˈmiːtɪŋ",
+    "memory": "ˈmeməri",
+    "menu": "ˈmenjuː",
+    "message": "ˈmesɪdʒ",
+    "met": "met",
+    "mix": "mɪks",
+    "move": "muːv",
+    "napkin": "ˈnæpkɪn",
+    "narrower": "ˈnærəʊə",
+    "nervous": "ˈnɜːvəs",
+    "never": "ˈnevə",
+    "note": "nəʊt",
+    "oil": "ɔɪl",
+    "painting": "ˈpeɪntɪŋ",
+    "pass": "pɑːs",
+    "passenger": "ˈpæsɪndʒə",
+    "password": "ˈpɑːswɜːd",
+    "pavement": "ˈpeɪvmənt",
+    "pay": "peɪ",
+    "peaceful": "piːsfl",
+    "peel": "piːl",
+    "pepper": "ˈpepə",
+    "photography": "fəˈtɒɡrəfi",
+    "plan": "plæn",
+    "planet": "ˈplænɪt",
+    "plastic": "ˈplæstɪk",
+    "platform": "ˈplætfɔːm",
+    "player": "ˈpleɪə",
+    "pleased": "pliːzd",
+    "pottery": "ˈpɒtəri",
+    "pour": "pɔː",
+    "prepare": "prɪˈpeə",
+    "prescription": "prɪˈskrɪpʃən",
+    "price": "praɪs",
+    "promise": "ˈprɒmɪs",
+    "protect": "prəˈtekt",
+    "proud": "praʊd",
+    "puzzles": "pʌzlz",
+    "race": "reɪs",
+    "rash": "ræʃ",
+    "receipt": "rɪˈsiːt",
+    "recently": "ˈriːsəntli",
+    "reception": "rɪˈsepʃən",
+    "recipe": "ˈresəpi",
+    "recycle": "ˌriːˈsaɪkəl",
+    "referee": "ˌrefəˈriː",
+    "refund": "ˈriːfʌnd",
+    "relax": "rɪˈlæks",
+    "relieved": "rɪˈliːvd",
+    "repaired": "rɪˈpeəd",
+    "reservation": "ˌrezəˈveɪʃən",
+    "rest": "rest",
+    "retire": "rɪˈtaɪə",
+    "returned": "rɪˈtɜːnd",
+    "reuse": "ˌriːˈjuːz",
+    "revise": "rɪˈvaɪz",
+    "right": "raɪt",
+    "river": "ˈrɪvə",
+    "roundabout": "ˈraʊndəbaʊt",
+    "route": "ruːt",
+    "salary": "ˈsæləri",
+    "salt": "sɒlt",
+    "save": "seɪv",
+    "savings": "ˈseɪvɪŋz",
+    "saw": "sɔː",
+    "scholarship": "ˈskɒləʃˌɪp",
+    "score": "skɔː",
+    "scoreboard": "ˈskɔːbɔːd",
+    "screen": "skriːn",
+    "search": "sɜːtʃ",
+    "seat": "siːt",
+    "seen": "siːn",
+    "semester": "sɪˈmestə",
+    "shift": "ʃɪft",
+    "shuttle": "ʃʌtl",
+    "similar": "ˈsɪmɪlə",
+    "size": "saɪz",
+    "slice": "slaɪs",
+    "slow": "sləʊ",
+    "small": "smɔːl",
+    "soon": "suːn",
+    "sour": "ˈsaʊə",
+    "spend": "spend",
+    "spicy": "ˈspaɪsi",
+    "stadium": "ˈsteɪdiəm",
+    "starter": "ˈstɑːtə",
+    "station": "ˈsteɪʃən",
+    "stay": "steɪ",
+    "stir": "stɜː",
+    "straight": "streɪt",
+    "subject": "ˈsʌbdʒekt",
+    "success": "səkˈses",
+    "surprised": "səˈpraɪzd",
+    "sweet": "swiːt",
+    "task": "tɑːsk",
+    "team": "tiːm",
+    "textbook": "ˈtekstbʊk",
+    "timetable": "ˈtaɪmteɪbəl",
+    "tired": "ˈtaɪəd",
+    "tournament": "ˈtʊənəmənt",
+    "traffic": "ˈtræfɪk",
+    "train": "treɪn",
+    "transfer": "ˈtrænsfɜː",
+    "tried": "traɪd",
+    "tunnel": "tʌnl",
+    "uniform": "ˈjuːnɪfɔːm",
+    "upset": "ʌpˈset",
+    "vacancy": "ˈveɪkənsi",
+    "visited": "ˈvɪzɪtɪd",
+    "waiter": "ˈweɪtə",
+    "wallet": "ˈwɒlɪt",
+    "waste": "weɪst",
+    "website": "ˈwebsaɪt",
+    "went": "went",
+    "wider": "ˈwaɪdə",
+    "win": "wɪn",
+    "worried": "ˈwʌrid",
+    "worse": "wɜːs",
+    "yesterday": "ˈjestədeɪ",
+    "yet": "jet",
+    "forgot": "fəˈɡɒt",
+    "discovered": "dɪˈskʌvəd",
+    "event": "ɪˈvent",
+    "remember": "rɪˈmembə",
+    "during": "ˈdjʊərɪŋ",
+    "afterwards": "ˈɑːftəwədz",
+    "before": "bɪˈfɔː",
+    "after": "ˈɑːftə",
+    "earlier": "ˈɜːliə",
+    "previously": "ˈpriːviəsli",
+    "began": "bɪˈɡæn",
+    "used to": "ˈjuːst tə",
+    "decide": "dɪˈsaɪd",
+    "invite": "ɪnˈvaɪt",
+    "postpone": "pəʊstˈpəʊn",
+    "expect": "ɪkˈspekt",
+    "tonight": "təˈnaɪt",
+    "weekend": "ˌwiːkˈend",
+    "temperature": "ˈtemprətʃə",
+    "ambulance": "ˈæmbjələns",
+    "thermometer": "θəˈmɒmɪtə",
+    "infection": "ɪnˈfekʃən",
+    "trolley": "ˈtrɒli",
+    "aisle": "aɪl",
+    "employee": "ɪmˈplɔɪiː",
+    "interview": "ˈɪntəvjuː",
+    "assistant": "əˈsɪstənt",
+    "invitation": "ˌɪnvɪˈteɪʃən",
+    "unusual": "ʌnˈjuːʒuəl",
+    "unforgettable": "ˌʌnfəˈɡetəbəl",
+    "exciting": "ɪkˈsaɪtɪŋ",
+    "memorable": "ˈmemərəbəl",
+    "disappointing": "ˌdɪsəˈpɔɪntɪŋ",
+    "opposite": "ˈɒpəzɪt",
+    "nearby": "ˌnɪəˈbaɪ",
+    "direction": "dəˈrekʃən",
+    "intersection": "ˌɪntəˈsekʃən",
+    "dessert": "dɪˈzɜːt",
+    "delicious": "dɪˈlɪʃəs",
+    "vegetarian": "ˌvedʒɪˈteəriən",
+    "included": "ɪnˈkluːdɪd",
+    "accommodation": "əˌkɒməˈdeɪʃən",
+    "suite": "swiːt",
+    "delay": "dɪˈleɪ",
+    "departure": "dɪˈpɑːtʃə",
+    "underground": "ˈʌndəɡraʊnd",
+    "commuter": "kəˈmjuːtə",
+    "commute": "kəˈmjuːt",
+    "upload": "ˌʌpˈləʊd",
+    "microphone": "ˈmaɪkrəfəʊn",
+    "online": "ˌɒnˈlaɪn",
+    "crochet": "ˈkrəʊʃeɪ",
+    "ceramics": "səˈræmɪks",
+    "competition": "ˌkɒmpəˈtɪʃən",
+    "opponent": "əˈpəʊnənt",
+    "gymnastics": "dʒɪmˈnæstɪks",
+    "athlete": "ˈæθliːt",
+    "spectator": "spekˈteɪtə",
+    "withdrawal": "wɪðˈdrɔːəl",
+    "allowance": "əˈlaʊəns",
+    "debt": "det",
+    "mistake": "mɪˈsteɪk",
+    "certificate": "səˈtɪfɪkət",
+    "pronunciation": "prəˌnʌnsiˈeɪʃən",
+    "vocabulary": "vəˈkæbjələri",
+    "university": "ˌjuːnɪˈvɜːsəti",
+    "pollution": "pəˈluːʃən",
+    "reusable": "ˌriːˈjuːzəbəl",
+    "environment": "ɪnˈvaɪrənmənt",
+    "disappointed": "ˌdɪsəˈpɔɪntɪd",
+    "confused": "kənˈfjuːzd",
+    "anxious": "ˈæŋkʃəs",
+    "ashamed": "əˈʃeɪmd",
+    "saucepan": "ˈsɔːspən",
+    "spatula": "ˈspætʃələ",
+    "apron": "ˈeɪprən",
+    "retirement": "rɪˈtaɪəmənt",
+    "divorce": "dɪˈvɔːs",
+    "graduation": "ˌɡrædʒuˈeɪʃən"
+  },
+  "translations": {
+    "12:visited": [
+      "ба дидор рафт, боздид кард",
+      "навестил, посетил"
+    ],
+    "12:happened": [
+      "рӯй дод",
+      "произошло, случилось"
+    ],
+    "12:happen": [
+      "рӯй додан",
+      "происходить, случаться"
+    ],
+    "12:used to": [
+      "пештар мекард (одати гузашта)",
+      "раньше обычно делал"
+    ],
+    "13:hope": [
+      "умед, умед доштан",
+      "надежда, надеяться"
+    ],
+    "13:holiday": [
+      "таътил, рӯзи ид",
+      "отпуск, праздник"
+    ],
+    "13:promise": [
+      "ваъда, ваъда додан",
+      "обещание, обещать"
+    ],
+    "13:book a ticket": [
+      "чиптаро пешакӣ банд кардан",
+      "забронировать билет"
+    ],
+    "13:set off": [
+      "ба роҳ баромадан",
+      "отправляться в путь"
+    ],
+    "13:hope to": [
+      "умед доштан",
+      "надеяться"
+    ],
+    "14:rash": [
+      "доначаҳои пӯст, дамидани пӯст",
+      "сыпь"
+    ],
+    "14:nurse": [
+      "ҳамшираи тиббӣ",
+      "медсестра, медбрат"
+    ],
+    "14:runny nose": [
+      "оби бинӣ рафтан, обравии бинӣ",
+      "насморк"
+    ],
+    "14:plaster": [
+      "часпонаки захм",
+      "лейкопластырь"
+    ],
+    "15:different": [
+      "гуногун, фарқкунанда",
+      "разный, отличающийся"
+    ],
+    "15:shallow": [
+      "камчуқур",
+      "неглубокий"
+    ],
+    "15:as tall as": [
+      "ба қадри касе баланд, ҳамқад",
+      "такой же высокий, как"
+    ],
+    "16:change": [
+      "бақияи пул, пули баргардондашуда",
+      "сдача"
+    ],
+    "16:receipt": [
+      "расиди харид",
+      "кассовый чек"
+    ],
+    "16:second-hand": [
+      "истифодашуда, дасти дуюм",
+      "подержанный"
+    ],
+    "16:cash register": [
+      "дастгоҳи хазина",
+      "кассовый аппарат"
+    ],
+    "17:part-time": [
+      "бо вақти нопурраи корӣ",
+      "с неполным рабочим временем"
+    ],
+    "17:full-time": [
+      "бо вақти пурраи корӣ",
+      "с полной занятостью"
+    ],
+    "17:wage": [
+      "музди меҳнат",
+      "заработная плата"
+    ],
+    "18:tried": [
+      "кӯшиш кард, санҷида дид",
+      "попробовал"
+    ],
+    "18:seen": [
+      "дида, дидааст",
+      "видел, увидел"
+    ],
+    "18:fun": [
+      "шавқ, хурсандӣ, шавқовар",
+      "веселье, весёлый"
+    ],
+    "19:appointment": [
+      "вақти таъиншудаи мулоқот",
+      "назначенная встреча"
+    ],
+    "19:available": [
+      "дастрас, холӣ",
+      "доступный, свободный"
+    ],
+    "19:pavement": [
+      "пиёдароҳ",
+      "тротуар (брит.)"
+    ],
+    "20:tip": [
+      "чойпулӣ",
+      "чаевые"
+    ],
+    "20:starter": [
+      "пештаом",
+      "закуска"
+    ],
+    "20:takeaway": [
+      "таоми бо худ бурданӣ",
+      "еда навынос"
+    ],
+    "21:lift": [
+      "лифт, болобардор",
+      "лифт"
+    ],
+    "21:available": [
+      "холӣ, дастрас",
+      "свободный, доступный"
+    ],
+    "21:vacancy": [
+      "ҳуҷраи холӣ",
+      "свободный номер"
+    ],
+    "22:departure": [
+      "рафтан, вақти ҳаракат",
+      "отправление, вылет"
+    ],
+    "22:commuter": [
+      "мусофири ҳаррӯзаи байни хона ва кор",
+      "пассажир, ежедневно ездящий на работу"
+    ],
+    "22:underground": [
+      "метро",
+      "метро"
+    ],
+    "23:password": [
+      "рамзи махфӣ",
+      "пароль"
+    ],
+    "23:speaker": [
+      "баландгӯяк",
+      "динамик, колонка"
+    ],
+    "23:username": [
+      "номи корбар",
+      "имя пользователя"
+    ],
+    "24:collect": [
+      "ҷамъоварӣ кардан",
+      "коллекционировать"
+    ],
+    "24:craft": [
+      "ҳунармандӣ, ҳунари дастӣ",
+      "ремесло, рукоделие"
+    ],
+    "25:score": [
+      "ҳисоб, хол",
+      "счёт, очки"
+    ],
+    "25:champion": [
+      "қаҳрамони мусобиқа",
+      "чемпион"
+    ],
+    "25:trainer": [
+      "мураббӣ",
+      "тренер"
+    ],
+    "26:debit card": [
+      "корти дебетӣ",
+      "дебетовая карта"
+    ],
+    "26:note": [
+      "пули коғазӣ",
+      "банкнота"
+    ],
+    "26:allowance": [
+      "маблағи мунтазам додашаванда, пули кисагӣ",
+      "карманные деньги, пособие"
+    ],
+    "27:pass": [
+      "бомуваффақият супоридан (имтиҳон)",
+      "сдать (экзамен)"
+    ],
+    "27:fail": [
+      "аз имтиҳон нагузаштан",
+      "не сдать (экзамен)"
+    ],
+    "27:semester": [
+      "нимсолаи таҳсил",
+      "семестр"
+    ],
+    "28:reusable": [
+      "дубора истифодашаванда",
+      "многоразовый"
+    ],
+    "28:recycling bin": [
+      "қуттии партов барои коркарди дубора",
+      "контейнер для вторсырья"
+    ],
+    "29:nervous": [
+      "ҳаяҷонзада, изтиробнок",
+      "взволнованный, нервничающий"
+    ],
+    "29:disappointed": [
+      "ноумедшуда",
+      "разочарованный"
+    ],
+    "29:ashamed": [
+      "шармсор, хиҷолатзада",
+      "испытывающий стыд"
+    ],
+    "30:ingredient": [
+      "моддаи таркибӣ, маҳсулоти лозим",
+      "ингредиент"
+    ],
+    "30:grate": [
+      "аз турбтарош гузарондан, реза кардан",
+      "натирать на тёрке"
+    ],
+    "30:grater": [
+      "турбтарош",
+      "тёрка"
+    ],
+    "31:born": [
+      "таваллудшуда",
+      "родившийся"
+    ],
+    "31:marry": [
+      "издивоҷ кардан",
+      "жениться, выходить замуж"
+    ],
+    "31:retirement": [
+      "ба нафақа баромадан, давраи нафақа",
+      "выход на пенсию, пенсия"
+    ]
+  },
+  "examples": {
+    "12:left": [
+      [
+        "She left the house at eight.",
+        "Ӯ соати ҳашт аз хона баромад.",
+        "Она вышла из дома в восемь."
+      ],
+      [
+        "They left the party early.",
+        "Онҳо аз базм барвақт рафтанд.",
+        "Они рано ушли с вечеринки."
+      ]
+    ],
+    "12:used to": [
+      [
+        "I used to walk to school.",
+        "Ман пештар ба мактаб пиёда мерафтам.",
+        "Раньше я ходил в школу пешком."
+      ],
+      [
+        "He used to live in a village.",
+        "Ӯ пештар дар деҳа зиндагӣ мекард.",
+        "Раньше он жил в деревне."
+      ]
+    ],
+    "13:hope": [
+      [
+        "I hope to see you soon.",
+        "Умедворам, ки ба зудӣ шуморо мебинам.",
+        "Надеюсь скоро увидеть вас."
+      ],
+      [
+        "We still have hope.",
+        "Мо ҳанӯз умед дорем.",
+        "У нас всё ещё есть надежда."
+      ]
+    ],
+    "13:promise": [
+      [
+        "I promise to call tonight.",
+        "Ваъда медиҳам, ки имшаб занг мезанам.",
+        "Обещаю позвонить сегодня вечером."
+      ],
+      [
+        "She kept her promise.",
+        "Ӯ ба ваъдааш вафо кард.",
+        "Она сдержала своё обещание."
+      ]
+    ],
+    "14:rest": [
+      [
+        "You need some rest.",
+        "Ба шумо каме истироҳат лозим аст.",
+        "Вам нужно немного отдохнуть."
+      ],
+      [
+        "He had a rest after lunch.",
+        "Ӯ баъди хӯроки нисфирӯзӣ каме истироҳат кард.",
+        "Он немного отдохнул после обеда."
+      ]
+    ],
+    "14:nurse": [
+      [
+        "The nurse took my temperature.",
+        "Ҳамшираи тиббӣ ҳарорати баданамро чен кард.",
+        "Медсестра измерила мне температуру."
+      ],
+      [
+        "The nurse helped the patient.",
+        "Ҳамшираи тиббӣ ба бемор ёрӣ дод.",
+        "Медсестра помогла пациенту."
+      ]
+    ],
+    "15:light": [
+      [
+        "This bag is very light.",
+        "Ин сумка хеле сабук аст.",
+        "Эта сумка очень лёгкая."
+      ],
+      [
+        "The blue box is lighter than the red one.",
+        "Қуттии кабуд аз қуттии сурх сабуктар аст.",
+        "Синяя коробка легче красной."
+      ]
+    ],
+    "15:rough": [
+      [
+        "The road is rough here.",
+        "Роҳ дар ин ҷо ноҳамвор аст.",
+        "Здесь неровная дорога."
+      ],
+      [
+        "The old table has a rough surface.",
+        "Рӯйи мизи кӯҳна ноҳамвор аст.",
+        "У старого стола шероховатая поверхность."
+      ]
+    ],
+    "16:change": [
+      [
+        "Here is your change.",
+        "Ин бақияи пули шумост.",
+        "Вот ваша сдача."
+      ],
+      [
+        "I gave the cashier ten dollars and got two dollars in change.",
+        "Ман ба хазинадор даҳ доллар додам ва ду доллар бақия гирифтам.",
+        "Я дал кассиру десять долларов и получил два доллара сдачи."
+      ]
+    ],
+    "16:counter": [
+      [
+        "Please pay at the counter.",
+        "Лутфан, дар назди пештахта пардохт кунед.",
+        "Пожалуйста, оплатите у стойки."
+      ],
+      [
+        "The bags are on the counter.",
+        "Сумкаҳо рӯйи пештахтаанд.",
+        "Сумки лежат на прилавке."
+      ]
+    ],
+    "17:office": [
+      [
+        "I work in a small office.",
+        "Ман дар идораи хурде кор мекунам.",
+        "Я работаю в небольшом офисе."
+      ],
+      [
+        "Our office closes at five.",
+        "Идораи мо соати панҷ баста мешавад.",
+        "Наш офис закрывается в пять."
+      ]
+    ],
+    "17:uniform": [
+      [
+        "The workers wear a blue uniform.",
+        "Коргарон либоси кории кабуд мепӯшанд.",
+        "Рабочие носят синюю форму."
+      ],
+      [
+        "He puts on his uniform before work.",
+        "Ӯ пеш аз кор либоси корияшро мепӯшад.",
+        "Он надевает форму перед работой."
+      ]
+    ],
+    "18:tried": [
+      [
+        "I have tried sushi twice.",
+        "Ман ду бор суширо чашидаам.",
+        "Я два раза пробовал суши."
+      ],
+      [
+        "We tried a new game yesterday.",
+        "Мо дирӯз бозии наверо санҷидем.",
+        "Вчера мы попробовали новую игру."
+      ]
+    ],
+    "18:experience": [
+      [
+        "Visiting the mountains was a wonderful experience.",
+        "Сафар ба кӯҳҳо таҷрибаи олиҷаноб буд.",
+        "Поездка в горы стала прекрасным опытом."
+      ],
+      [
+        "Have you ever had a similar experience?",
+        "Оё ягон бор чунин таҷриба доштед?",
+        "У вас когда-нибудь был похожий опыт?"
+      ]
+    ],
+    "19:appointment": [
+      [
+        "I have an appointment at the bank at ten.",
+        "Соати даҳ дар бонк мулоқоти таъиншуда дорам.",
+        "В десять у меня назначена встреча в банке."
+      ],
+      [
+        "We need to get there before our appointment.",
+        "Мо бояд пеш аз вақти мулоқот ба он ҷо расем.",
+        "Нам нужно приехать туда до назначенной встречи."
+      ]
+    ],
+    "19:available": [
+      [
+        "Is a map available at the information desk?",
+        "Оё дар пештахтаи иттилоотӣ харита дастрас аст?",
+        "Есть ли карта на информационной стойке?"
+      ],
+      [
+        "Free city maps are available here.",
+        "Дар ин ҷо харитаҳои ройгони шаҳр дастрасанд.",
+        "Здесь есть бесплатные карты города."
+      ]
+    ],
+    "20:tip": [
+      [
+        "We left a tip for the waiter.",
+        "Мо барои пешхизмат чойпулӣ гузоштем.",
+        "Мы оставили чаевые официанту."
+      ],
+      [
+        "The tip was not included in the bill.",
+        "Чойпулӣ ба ҳисоб дохил набуд.",
+        "Чаевые не были включены в счёт."
+      ]
+    ],
+    "20:bill": [
+      [
+        "Could we have the bill, please?",
+        "Лутфан, ҳисобро меоред?",
+        "Можно счёт, пожалуйста?"
+      ],
+      [
+        "We shared the bill after dinner.",
+        "Мо пас аз хӯроки шом ҳисобро байни худ тақсим кардем.",
+        "После ужина мы разделили счёт."
+      ]
+    ],
+    "21:lift": [
+      [
+        "Take the lift to the third floor.",
+        "Бо лифт ба ошёнаи сеюм бароед.",
+        "Поднимитесь на лифте на третий этаж."
+      ],
+      [
+        "The lift is next to reception.",
+        "Лифт дар паҳлуи қабулгоҳ аст.",
+        "Лифт находится рядом со стойкой регистрации."
+      ]
+    ],
+    "21:available": [
+      [
+        "Is a double room available tonight?",
+        "Оё барои имшаб ҳуҷраи дунафара холӣ ҳаст?",
+        "Есть ли свободный двухместный номер на сегодня?"
+      ],
+      [
+        "No rooms are available this weekend.",
+        "Ин охири ҳафта ҳуҷраи холӣ нест.",
+        "На эти выходные свободных номеров нет."
+      ]
+    ],
+    "22:delay": [
+      [
+        "There is a twenty-minute delay.",
+        "Ҳаракат бист дақиқа ба таъхир афтодааст.",
+        "Задержка составляет двадцать минут."
+      ],
+      [
+        "The driver apologized for the delay.",
+        "Ронанда барои таъхир узр пурсид.",
+        "Водитель извинился за задержку."
+      ]
+    ],
+    "22:commuter": [
+      [
+        "Many commuters take this train to work.",
+        "Бисёр мусофирон ҳар рӯз бо ин қатора ба кор мераванд.",
+        "Многие ежедневно ездят на работу на этом поезде."
+      ],
+      [
+        "Commuters often travel early in the morning.",
+        "Мусофирони ҳаррӯза аксаран саҳарии барвақт ба роҳ мебароянд.",
+        "Люди, ездящие на работу, часто отправляются рано утром."
+      ]
+    ],
+    "23:speaker": [
+      [
+        "The speaker is too quiet.",
+        "Садои баландгӯяк хеле паст аст.",
+        "Динамик звучит слишком тихо."
+      ],
+      [
+        "Connect the speaker to your phone.",
+        "Баландгӯякро ба телефони худ пайваст кунед.",
+        "Подключите колонку к телефону."
+      ]
+    ],
+    "23:save": [
+      [
+        "Save the file before closing the app.",
+        "Пеш аз бастани барнома файлро захира кунед.",
+        "Сохраните файл перед закрытием приложения."
+      ],
+      [
+        "I saved the photo on my phone.",
+        "Ман аксро дар телефонам захира кардам.",
+        "Я сохранил фото в телефоне."
+      ]
+    ],
+    "24:collect": [
+      [
+        "I collect postcards from different countries.",
+        "Ман аз кишварҳои гуногун сураткортҳо ҷамъ мекунам.",
+        "Я коллекционирую открытки из разных стран."
+      ],
+      [
+        "She collects old coins.",
+        "Ӯ тангаҳои кӯҳнаро ҷамъ мекунад.",
+        "Она коллекционирует старые монеты."
+      ]
+    ],
+    "24:instrument": [
+      [
+        "Can you play a musical instrument?",
+        "Оё шумо ягон асбоби мусиқӣ навохта метавонед?",
+        "Вы умеете играть на музыкальном инструменте?"
+      ],
+      [
+        "The guitar is my favorite instrument.",
+        "Гитара асбоби мусиқии дӯстдоштаи ман аст.",
+        "Гитара — мой любимый музыкальный инструмент."
+      ]
+    ],
+    "25:score": [
+      [
+        "What was the final score?",
+        "Ҳисоби ниҳоӣ чанд шуд?",
+        "Каким был окончательный счёт?"
+      ],
+      [
+        "The score was two to one.",
+        "Ҳисоб ду бар як буд.",
+        "Счёт был два — один."
+      ]
+    ],
+    "25:trainer": [
+      [
+        "Our trainer shows us how to exercise.",
+        "Мураббии мо тарзи машқ карданро нишон медиҳад.",
+        "Наш тренер показывает нам, как выполнять упражнения."
+      ],
+      [
+        "I train with a new trainer on Mondays.",
+        "Ман рӯзҳои душанбе бо мураббии нав тамрин мекунам.",
+        "По понедельникам я тренируюсь с новым тренером."
+      ]
+    ],
+    "26:debit card": [
+      [
+        "I paid for lunch with my debit card.",
+        "Ман пули хӯроки нисфирӯзиро бо корти дебетиам пардохт кардам.",
+        "Я оплатил обед дебетовой картой."
+      ],
+      [
+        "She uses her debit card to withdraw cash.",
+        "Ӯ бо корти дебетиаш пули нақд мегирад.",
+        "Она снимает наличные с помощью дебетовой карты."
+      ]
+    ],
+    "26:balance": [
+      [
+        "Check your bank account balance.",
+        "Бақияи суратҳисоби бонкиатонро санҷед.",
+        "Проверьте остаток на банковском счёте."
+      ],
+      [
+        "My balance is too low to buy that phone.",
+        "Бақияи пулам барои харидани он телефон кофӣ нест.",
+        "На счёте недостаточно денег для покупки этого телефона."
+      ]
+    ],
+    "27:pass": [
+      [
+        "I hope to pass the English exam.",
+        "Умедворам, ки имтиҳони забони англисиро бомуваффақият месупорам.",
+        "Надеюсь сдать экзамен по английскому."
+      ],
+      [
+        "She passed all her exams.",
+        "Ӯ ҳамаи имтиҳонҳояшро бомуваффақият супорид.",
+        "Она сдала все экзамены."
+      ]
+    ],
+    "27:improve": [
+      [
+        "Reading every day helps you improve your English.",
+        "Ҳар рӯз хондан ба беҳтар кардани забони англисии шумо ёрӣ медиҳад.",
+        "Ежедневное чтение помогает улучшить ваш английский."
+      ],
+      [
+        "He wants to improve his spelling.",
+        "Ӯ мехоҳад имлояшро беҳтар кунад.",
+        "Он хочет улучшить своё правописание."
+      ]
+    ],
+    "28:recycling bin": [
+      [
+        "Put the empty bottle in the recycling bin.",
+        "Шишаи холиро ба қуттии партов барои коркарди дубора андозед.",
+        "Положите пустую бутылку в контейнер для вторсырья."
+      ],
+      [
+        "There is a recycling bin outside our school.",
+        "Дар беруни мактаби мо қуттии партов барои коркарди дубора ҳаст.",
+        "Рядом со школой есть контейнер для вторсырья."
+      ]
+    ],
+    "28:reusable": [
+      [
+        "These bags are reusable.",
+        "Ин халтаҳоро дубора истифода бурдан мумкин аст.",
+        "Эти сумки многоразовые."
+      ],
+      [
+        "I take a reusable bottle to school.",
+        "Ман ба мактаб шишаи оби бисёркарата мебарам.",
+        "Я беру в школу многоразовую бутылку."
+      ]
+    ],
+    "29:nervous": [
+      [
+        "I feel nervous before the interview.",
+        "Пеш аз мусоҳиба ман ҳаяҷон дорам.",
+        "Я волнуюсь перед собеседованием."
+      ],
+      [
+        "She was nervous about speaking in public.",
+        "Ӯ аз суханронӣ дар назди мардум изтироб дошт.",
+        "Она волновалась из-за выступления перед публикой."
+      ]
+    ],
+    "29:excited": [
+      [
+        "We are excited about the school trip.",
+        "Мо аз сафари дарпешистодаи мактабӣ хеле хурсандем.",
+        "Мы с нетерпением ждём школьной поездки."
+      ],
+      [
+        "The children were excited to see the snow.",
+        "Кӯдакон аз дидани барф хеле хурсанд шуданд.",
+        "Дети очень обрадовались снегу."
+      ]
+    ],
+    "30:ingredient": [
+      [
+        "Flour is the main ingredient in this bread.",
+        "Орд маҳсулоти асосии ин нон аст.",
+        "Мука — основной ингредиент этого хлеба."
+      ],
+      [
+        "We need three ingredients for this sauce.",
+        "Барои ин чошнӣ се маҳсулот лозим аст.",
+        "Для этого соуса нам нужны три ингредиента."
+      ]
+    ],
+    "30:grater": [
+      [
+        "Use a grater to grate the cheese.",
+        "Панирро бо турбтарош реза кунед.",
+        "Натрите сыр на тёрке."
+      ],
+      [
+        "The grater is in the kitchen drawer.",
+        "Турбтарош дар ҷевони кашидашавандаи ошхона аст.",
+        "Тёрка лежит в кухонном ящике."
+      ]
+    ],
+    "31:born": [
+      [
+        "I was born in Tajikistan.",
+        "Ман дар Тоҷикистон таваллуд шудаам.",
+        "Я родился в Таджикистане."
+      ],
+      [
+        "She was born in May.",
+        "Ӯ дар моҳи май таваллуд шудааст.",
+        "Она родилась в мае."
+      ]
+    ],
+    "31:change": [
+      [
+        "Moving to a new city can change your life.",
+        "Ба шаҳри нав кӯчидан метавонад зиндагии шуморо тағйир диҳад.",
+        "Переезд в новый город может изменить вашу жизнь."
+      ],
+      [
+        "He wants to change his job.",
+        "Ӯ мехоҳад корашро иваз кунад.",
+        "Он хочет сменить работу."
+      ]
+    ]
+  },
+  "grammar": [
+    [
+      "Past Simple — finished past actions. Affirmative: I visited my friend; she went home. Negative: I didn't visit him. Question: Did you visit him? Yes, I did. No, I didn't. After did/didn't use the base verb. Regular verbs take -ed; irregular forms must be learned.",
+      "Past Simple — замони гузаштаи сода (амали анҷомёфта). Хабарӣ: I visited my friend; She went home. Инкорӣ: I didn't visit him. Саволӣ: Did you visit him? Ҷавоби кӯтоҳ: Yes, I did. No, I didn't. Пас аз did/didn't феъли асосӣ меояд. Ба феълҳои дуруст -ed илова мешавад; шакли феълҳои нодурустро аз ёд кунед.",
+      "Past Simple — простое прошедшее время (завершённое действие). Утверждение: I visited my friend; She went home. Отрицание: I didn't visit him. Вопрос: Did you visit him? Краткий ответ: Yes, I did. No, I didn't. После did/didn't — начальная форма глагола. Правильные глаголы получают -ed; неправильные формы нужно запомнить."
+    ],
+    [
+      "Be going to / will — plans and decisions. Affirmative: I am going to study. Negative: She isn't going to travel. Question: Are you going to work? Yes, I am. No, I'm not. Use am/is/are + going to + base verb for intentions. Use will + base verb for a decision made now: I'll help you.",
+      "Be going to / will — нақша ва қарор. Хабарӣ: I am going to study. Инкорӣ: She isn't going to travel. Саволӣ: Are you going to work? Yes, I am. No, I'm not. Барои ният: am/is/are + going to + феъли асосӣ. Барои қароре, ки ҳозир қабул мешавад, will + феъли асосӣ: I'll help you.",
+      "Be going to / will — планы и решения. Утверждение: I am going to study. Отрицание: She isn't going to travel. Вопрос: Are you going to work? Yes, I am. No, I'm not. Для намерений: am/is/are + going to + глагол. Для решения в момент речи: will + глагол (I'll help you)."
+    ],
+    [
+      "Should — advice. Affirmative: You should rest. Negative: You shouldn't worry. Question: Should I call the doctor? Yes, you should. No, you shouldn't. Use the base verb without to after should.",
+      "Should — маслиҳат. Хабарӣ: You should rest. Инкорӣ: You shouldn't worry. Саволӣ: Should I call the doctor? Yes, you should. No, you shouldn't. Пас аз should феъли асосӣ бе to меояд.",
+      "Should — совет. Утверждение: You should rest. Отрицание: You shouldn't worry. Вопрос: Should I call the doctor? Yes, you should. No, you shouldn't. После should — глагол без to."
+    ],
+    [
+      "Comparatives — comparing two things. Short adjectives: fast → faster than; big → bigger than; happy → happier than. Long adjectives: more comfortable than. Irregular: good → better; bad → worse. Affirmative: The train is faster. Negative: It isn't faster. Question: Is it faster? Yes, it is. No, it isn't.",
+      "Comparatives — дараҷаи муқоисавии сифат. Сифатҳои кӯтоҳ: fast → faster than; big → bigger than; happy → happier than. Сифатҳои дароз: more comfortable than. Истисно: good → better; bad → worse. Хабарӣ: The train is faster. Инкорӣ: It isn't faster. Саволӣ: Is it faster? Yes, it is. No, it isn't.",
+      "Comparatives — сравнительная степень прилагательных. Короткие: fast → faster than; big → bigger than; happy → happier than. Длинные: more comfortable than. Исключения: good → better; bad → worse. Утверждение: The train is faster. Отрицание: It isn't faster. Вопрос: Is it faster? Yes, it is. No, it isn't."
+    ],
+    [
+      "How much / how many — quantity and price. How much water do you need? Use much with uncountable nouns. How many shirts do you need? Use many with plural countable nouns. Price: How much is it? It is ten dollars. I don't need much water. I don't need many shirts.",
+      "How much / how many — миқдор ва нарх. How much water do you need? Much бо исмҳои шумурданашаванда меояд. How many shirts do you need? Many бо исмҳои ҷамъии шумурдашаванда меояд. Нарх: How much is it? It is ten dollars. Инкорӣ: I don't need much water. I don't need many shirts.",
+      "How much / how many — количество и цена. How much water do you need? Much с неисчисляемыми существительными. How many shirts do you need? Many с исчисляемыми во множественном числе. Цена: How much is it? It is ten dollars. Отрицание: I don't need much water. I don't need many shirts."
+    ],
+    [
+      "Have to — necessity. Affirmative: I have to work; he has to work. Negative: I don't have to work; he doesn't have to work (not necessary). Question: Does he have to work? Yes, he does. No, he doesn't. Mustn't means forbidden, not just unnecessary.",
+      "Have to — зарурат. Хабарӣ: I have to work; He has to work. Инкорӣ: I don't have to work; He doesn't have to work (зарур нест). Саволӣ: Does he have to work? Yes, he does. No, he doesn't. Mustn't маънои манъ буданро дорад, на танҳо зарур набудан.",
+      "Have to — необходимость. Утверждение: I have to work; He has to work. Отрицание: I don't have to work; He doesn't have to work (не обязательно). Вопрос: Does he have to work? Yes, he does. No, he doesn't. Mustn't означает запрет, а не отсутствие необходимости."
+    ],
+    [
+      "Present Perfect — experiences at an unspecified past time. Affirmative: I have visited Italy; she has visited Italy. Negative: I haven't visited Japan. Question: Have you ever been abroad? Yes, I have. No, I haven't. Use have/has + past participle. With a finished time such as yesterday, use Past Simple.",
+      "Present Perfect — замони ҳозираи анҷомёфта (таҷриба дар вақти номуайяни гузашта). Хабарӣ: I have visited Italy; She has visited Italy. Инкорӣ: I haven't visited Japan. Саволӣ: Have you ever been abroad? Yes, I have. No, I haven't. Have/has + шакли сеюми феъл. Бо вақти муайяни гузашта, масалан yesterday, Past Simple истифода мешавад.",
+      "Present Perfect — настоящее совершённое время (опыт без указания завершённого времени). Утверждение: I have visited Italy; She has visited Italy. Отрицание: I haven't visited Japan. Вопрос: Have you ever been abroad? Yes, I have. No, I haven't. Have/has + третья форма глагола. С yesterday употребляйте Past Simple."
+    ],
+    [
+      "Imperative — instructions. Positive: Turn left. Negative: Don't cross here. Use the base verb; the subject you is normally omitted. For a polite direction add please. A question is a different form: Can you tell me the way?",
+      "Imperative — шакли амрии феъл. Хабарӣ нест, балки фармон: Turn left. Инкорӣ: Don't cross here. Феъли асосӣ истифода шуда, мубтадои you одатан гуфта намешавад. Барои боадабона гуфтан please илова кунед. Саволи боадабона: Can you tell me the way?",
+      "Imperative — повелительное наклонение. Указание: Turn left. Отрицательное: Don't cross here. Используйте начальную форму глагола, подлежащее you обычно опускается. Для вежливости добавьте please. Вопрос: Can you tell me the way?"
+    ],
+    [
+      "Would like — polite wishes and offers. Affirmative: I'd like some soup. Negative: I wouldn't like any dessert. Question: Would you like some tea? Yes, please. No, thank you. Use would like + noun or would like to + base verb: I'd like to order.",
+      "Would like — хоҳиш ва пешниҳоди боадабона. Хабарӣ: I'd like some soup. Инкорӣ: I wouldn't like any dessert. Саволӣ: Would you like some tea? Yes, please. No, thank you. Would like + исм ё would like to + феъли асосӣ: I'd like to order.",
+      "Would like — вежливое пожелание или предложение. Утверждение: I'd like some soup. Отрицание: I wouldn't like any dessert. Вопрос: Would you like some tea? Yes, please. No, thank you. Would like + существительное или would like to + глагол: I'd like to order."
+    ],
+    [
+      "Could — polite requests. Use Could I + base verb to ask permission: Could I book a room? Yes, of course. Sorry, you can't. Use Could you + base verb to ask for help: Could you call a taxi? For past ability: I could swim at five; I couldn't swim at three.",
+      "Could — хоҳиши боадабона. Барои иҷозат: Could I + феъли асосӣ? Could I book a room? Yes, of course. Sorry, you can't. Барои хоҳиши ёрӣ: Could you call a taxi? Барои қобилият дар гузашта: I could swim at five; I couldn't swim at three.",
+      "Could — вежливая просьба. Для разрешения: Could I + глагол? Could I book a room? Yes, of course. Sorry, you can't. Для просьбы о помощи: Could you call a taxi? Прошлая способность: I could swim at five; I couldn't swim at three."
+    ],
+    [
+      "Present Simple — timetables. Affirmative: The train leaves at six. Negative: The train doesn't leave at seven. Question: Does the train leave at six? Yes, it does. No, it doesn't. Add -s/-es with he/she/it in affirmative sentences, but use the base verb after does.",
+      "Present Simple — замони ҳозираи сода барои ҷадвали ҳаракат. Хабарӣ: The train leaves at six. Инкорӣ: The train doesn't leave at seven. Саволӣ: Does the train leave at six? Yes, it does. No, it doesn't. Бо he/she/it дар хабарӣ -s/-es илова мешавад; пас аз does феъли асосӣ меояд.",
+      "Present Simple — простое настоящее для расписаний. Утверждение: The train leaves at six. Отрицание: The train doesn't leave at seven. Вопрос: Does the train leave at six? Yes, it does. No, it doesn't. В утверждении с he/she/it добавьте -s/-es; после does — начальная форма."
+    ],
+    [
+      "Present Continuous — actions happening now. Affirmative: I am downloading a file. Negative: She isn't downloading a file. Question: Are you downloading it? Yes, I am. No, I'm not. Use am/is/are + verb-ing (make → making; run → running).",
+      "Present Continuous — замони ҳозираи давомдор (амале, ки ҳозир иҷро мешавад). Хабарӣ: I am downloading a file. Инкорӣ: She isn't downloading a file. Саволӣ: Are you downloading it? Yes, I am. No, I'm not. Am/is/are + феъл бо -ing (make → making; run → running).",
+      "Present Continuous — настоящее длительное время (действие сейчас). Утверждение: I am downloading a file. Отрицание: She isn't downloading a file. Вопрос: Are you downloading it? Yes, I am. No, I'm not. Am/is/are + глагол с -ing (make → making; run → running)."
+    ],
+    [
+      "Enjoy + -ing — activities you like. Affirmative: I enjoy playing chess; she enjoys drawing. Negative: He doesn't enjoy cooking. Question: Do you enjoy cycling? Yes, I do. No, I don't. After enjoy use a noun or a verb ending in -ing, not to + verb.",
+      "Enjoy + -ing — машғулияти дӯстдошта. Хабарӣ: I enjoy playing chess; She enjoys drawing. Инкорӣ: He doesn't enjoy cooking. Саволӣ: Do you enjoy cycling? Yes, I do. No, I don't. Пас аз enjoy исм ё феъл бо -ing меояд, на to + феъл.",
+      "Enjoy + -ing — любимые занятия. Утверждение: I enjoy playing chess; She enjoys drawing. Отрицание: He doesn't enjoy cooking. Вопрос: Do you enjoy cycling? Yes, I do. No, I don't. После enjoy — существительное или глагол с -ing, не инфинитив с to."
+    ],
+    [
+      "Can — ability. Affirmative: He can run fast. Negative: He can't swim. Question: Can he swim? Yes, he can. No, he can't. Use can + base verb without to. Can does not change for he/she/it.",
+      "Can — қобилият. Хабарӣ: He can run fast. Инкорӣ: He can't swim. Саволӣ: Can he swim? Yes, he can. No, he can't. Can + феъли асосӣ бе to. Can бо he/she/it тағйир намеёбад.",
+      "Can — способность. Утверждение: He can run fast. Отрицание: He can't swim. Вопрос: Can he swim? Yes, he can. No, he can't. Can + глагол без to. Can не меняется с he/she/it."
+    ],
+    [
+      "Enough — sufficient quantity or degree. Before nouns: enough money, enough tickets. After adjectives: cheap enough, old enough. Affirmative: I have enough money. Negative: I don't have enough money. Question: Do you have enough money? Yes, I do. No, I don't.",
+      "Enough — миқдор ё дараҷаи кофӣ. Пеш аз исм: enough money, enough tickets. Баъд аз сифат: cheap enough, old enough. Хабарӣ: I have enough money. Инкорӣ: I don't have enough money. Саволӣ: Do you have enough money? Yes, I do. No, I don't.",
+      "Enough — достаточное количество или степень. Перед существительным: enough money, enough tickets. После прилагательного: cheap enough, old enough. Утверждение: I have enough money. Отрицание: I don't have enough money. Вопрос: Do you have enough money? Yes, I do. No, I don't."
+    ],
+    [
+      "Must — strong obligation. Affirmative: You must bring a pen. Negative: You mustn't cheat (it is forbidden). Question: Must I bring a pen? Yes, you must. No, you don't have to (not required). Must + base verb without to.",
+      "Must — уҳдадории қатъӣ. Хабарӣ: You must bring a pen. Инкорӣ: You mustn't cheat (манъ аст). Саволӣ: Must I bring a pen? Yes, you must. No, you don't have to (зарур нест). Must + феъли асосӣ бе to.",
+      "Must — строгая обязанность. Утверждение: You must bring a pen. Отрицание: You mustn't cheat (запрещено). Вопрос: Must I bring a pen? Yes, you must. No, you don't have to (не обязательно). Must + глагол без to."
+    ],
+    [
+      "Should / shouldn't — recommendations. Affirmative: We should recycle paper. Negative: We shouldn't drop litter. Question: Should we reuse bags? Yes, we should. No, we shouldn't. Should gives advice; must expresses a stronger requirement.",
+      "Should / shouldn't — тавсия. Хабарӣ: We should recycle paper. Инкорӣ: We shouldn't drop litter. Саволӣ: Should we reuse bags? Yes, we should. No, we shouldn't. Should тавсия медиҳад; must талаботи қатъитарро ифода мекунад.",
+      "Should / shouldn't — рекомендации. Утверждение: We should recycle paper. Отрицание: We shouldn't drop litter. Вопрос: Should we reuse bags? Yes, we should. No, we shouldn't. Should — совет, must — более строгое требование."
+    ],
+    [
+      "-ed / -ing adjectives — feelings and causes. I am bored (my feeling); the film is boring (it causes boredom). She is excited; the trip is exciting. Negative: I am not tired. Question: Are you interested? Yes, I am. No, I'm not. Not all adjectives of feelings use these endings.",
+      "Сифатҳои -ed / -ing — эҳсос ва сабаби он. I am bored (ман дилгирам); The film is boring (филм дилгиркунанда аст). She is excited; The trip is exciting. Инкорӣ: I am not tired. Саволӣ: Are you interested? Yes, I am. No, I'm not. Ҳамаи сифатҳои эҳсосот ин пасвандҳоро надоранд.",
+      "Прилагательные -ed / -ing — чувство и его причина. I am bored (мне скучно); The film is boring (фильм скучный). She is excited; The trip is exciting. Отрицание: I am not tired. Вопрос: Are you interested? Yes, I am. No, I'm not. Не все прилагательные чувств имеют эти окончания."
+    ],
+    [
+      "A little / a few — small positive quantities. A little + uncountable noun: a little salt. A few + plural countable noun: a few eggs. Without a, little/few emphasize that the amount is very small. Question: Do we have a few eggs? Yes, we do. No, we don't.",
+      "A little / a few — миқдори кам, вале мавҷуд. A little + исми шумурданашаванда: a little salt. A few + исми ҷамъии шумурдашаванда: a few eggs. Бе a, little/few ба хеле кам будани миқдор таъкид мекунанд. Саволӣ: Do we have a few eggs? Yes, we do. No, we don't.",
+      "A little / a few — небольшое, но имеющееся количество. A little + неисчисляемое: a little salt. A few + исчисляемое во множественном числе: a few eggs. Без a little/few подчёркивают, что количества очень мало. Вопрос: Do we have a few eggs? Yes, we do. No, we don't."
+    ],
+    [
+      "Past Continuous — an action in progress in the past. Affirmative: I was studying when you called. Negative: They weren't sleeping. Question: Were you studying? Yes, I was. No, I wasn't. Use was/were + verb-ing; Past Simple often describes the short interrupting action.",
+      "Past Continuous — замони гузаштаи давомдор. Хабарӣ: I was studying when you called. Инкорӣ: They weren't sleeping. Саволӣ: Were you studying? Yes, I was. No, I wasn't. Was/were + феъл бо -ing. Past Simple аксар вақт амали кӯтоҳеро ифода мекунад, ки дар вақти амали давомдор рӯй медиҳад.",
+      "Past Continuous — прошедшее длительное время. Утверждение: I was studying when you called. Отрицание: They weren't sleeping. Вопрос: Were you studying? Yes, I was. No, I wasn't. Was/were + глагол с -ing. Past Simple часто описывает краткое действие, которое произошло во время длительного."
+    ]
+  ],
+  "quiz": [
+    [
+      "I ___ my friend yesterday.",
+      "visited",
+      "visit",
+      "visiting"
+    ],
+    [
+      "Did she ___ home early?",
+      "go",
+      "went",
+      "gone"
+    ],
+    [
+      "I am going ___ tonight.",
+      "to study",
+      "study",
+      "studied"
+    ],
+    [
+      "Look at those clouds! It's going to ___.",
+      "rain",
+      "rains",
+      "raining"
+    ],
+    [
+      "You ___ wear a warm coat today.",
+      "should",
+      "should to",
+      "are should"
+    ],
+    [
+      "___ I call you later?",
+      "Should",
+      "Am",
+      "Does"
+    ],
+    [
+      "This bag is ___ than mine.",
+      "heavier",
+      "heaviest",
+      "heavy"
+    ],
+    [
+      "This chair is ___ comfortable than that one.",
+      "more",
+      "most",
+      "many"
+    ],
+    [
+      "How ___ water do you need?",
+      "much",
+      "many",
+      "few"
+    ],
+    [
+      "How ___ apples are in the basket?",
+      "many",
+      "much",
+      "little"
+    ],
+    [
+      "She ___ to work on Mondays.",
+      "has",
+      "have",
+      "having"
+    ],
+    [
+      "Does he ___ to pay today?",
+      "have",
+      "has",
+      "having"
+    ],
+    [
+      "Have you ever ___ to London?",
+      "been",
+      "go",
+      "went"
+    ],
+    [
+      "She hasn't ___ her homework yet.",
+      "finished",
+      "finish",
+      "finishing"
+    ],
+    [
+      "___ left at the next street.",
+      "Turn",
+      "Turned",
+      "Turning"
+    ],
+    [
+      "Don't ___ the road here.",
+      "cross",
+      "crossed",
+      "crosses"
+    ],
+    [
+      "I'd like ___ some tea.",
+      "to order",
+      "order",
+      "ordered"
+    ],
+    [
+      "___ you like a sandwich?",
+      "Would",
+      "Are",
+      "Have"
+    ],
+    [
+      "Could I ___ a room, please?",
+      "book",
+      "booked",
+      "booking"
+    ],
+    [
+      "Could you ___ me with my bag?",
+      "help",
+      "helps",
+      "helping"
+    ],
+    [
+      "The bus ___ at eight every morning.",
+      "leaves",
+      "leave",
+      "leaving"
+    ],
+    [
+      "Does the train ___ at seven?",
+      "leave",
+      "leaves",
+      "left"
+    ],
+    [
+      "I'm ___ a new file now.",
+      "downloading",
+      "download",
+      "downloads"
+    ],
+    [
+      "What ___ she doing right now?",
+      "is",
+      "are",
+      "does"
+    ],
+    [
+      "I enjoy ___ chess.",
+      "playing",
+      "to play",
+      "play"
+    ],
+    [
+      "He enjoys ___ pictures.",
+      "drawing",
+      "draw",
+      "to draw"
+    ],
+    [
+      "She can ___ very well.",
+      "swim",
+      "swims",
+      "swimming"
+    ],
+    [
+      "Can you run fast? Yes, I ___.",
+      "can",
+      "do",
+      "am"
+    ],
+    [
+      "We don't have ___ money to buy it.",
+      "enough",
+      "too",
+      "many"
+    ],
+    [
+      "This coat isn't warm ___.",
+      "enough",
+      "many",
+      "few"
+    ],
+    [
+      "Students mustn't ___ during the exam.",
+      "cheat",
+      "cheats",
+      "cheating"
+    ],
+    [
+      "___ I bring my textbook?",
+      "Must",
+      "Does",
+      "Am"
+    ],
+    [
+      "We should ___ paper.",
+      "recycle",
+      "recycled",
+      "recycling"
+    ],
+    [
+      "People shouldn't ___ litter in the park.",
+      "drop",
+      "drops",
+      "dropping"
+    ],
+    [
+      "The film was so ___ that I fell asleep.",
+      "boring",
+      "bored",
+      "bore"
+    ],
+    [
+      "I'm ___ about my new job.",
+      "excited",
+      "exciting",
+      "excite"
+    ],
+    [
+      "Add a ___ salt to the soup.",
+      "little",
+      "few",
+      "many"
+    ],
+    [
+      "We need a ___ eggs for breakfast.",
+      "few",
+      "little",
+      "much"
+    ],
+    [
+      "I ___ studying when you called.",
+      "was",
+      "were",
+      "am"
+    ],
+    [
+      "They ___ sleeping at midnight yesterday.",
+      "were",
+      "was",
+      "are"
+    ]
+  ]
+}
