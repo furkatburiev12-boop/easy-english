@@ -1,0 +1,4 @@
+#navigation259{position:sticky;top:var(--nav-top259,72px);z-index:1;display:flex;align-items:center;justify-content:flex-start;padding:8px 0;margin:4px 0 12px;background:var(--bg);border-bottom:1px solid var(--line)}
+#navigation259 #back259{display:inline-flex;align-items:center;justify-content:center;min-height:44px;width:auto;max-width:100%;margin:0;padding:8px 16px;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--ink);font-size:15px;font-weight:700;box-shadow:none;transform:none}
+#navigation259 #back259:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.legacyBack259{display:none!important}
