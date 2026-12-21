@@ -1,0 +1,12 @@
+/* New environmental details inherit existing off-screen and motion controls. */
+.gardenMap268 .duckBob274{animation:duckBob274 4.8s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
+.gardenMap268 .fishSwim274{animation:fishSwim274 5.6s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
+.gardenMap268 .riverDetail274:nth-child(even) .duckBob274{animation-delay:-2.6s}
+.gardenMap268 .riverDetail274:nth-child(even) .fishSwim274{animation-delay:-2s}
+@keyframes duckBob274{0%{transform:translate(-1px,-2px) rotate(-3deg)}100%{transform:translate(1px,4px) rotate(2deg)}}
+@keyframes fishSwim274{0%{transform:translate(-3px,-3px);opacity:.64}100%{transform:translate(3px,5px);opacity:1}}
+.gardenMap268 .scenery180:not(.gardenVisible268) .riverDetail274 *{animation-play-state:paused!important}
+.gardenMap268.motionOff190 .riverDetail274 *, .gardenMap268.motionOff190 .butterfly268{animation:none!important}
+@media(prefers-reduced-motion:reduce){.gardenMap268 .riverDetail274 *{animation:none!important}}
+/* Enhanced warm curb and contact shadow under the existing road. */
+.gardenMap268 .road180{filter:drop-shadow(0 3px 2px #30533350)}
