@@ -1,0 +1,614 @@
+{
+  "i have worked here since may.": [
+    {
+      "key": "b1-250-32-model-1",
+      "text": "I have worked here since May."
+    }
+  ],
+  "a: how long have you worked here? b: for three years. i applied for a promotion last week.": [
+    {
+      "key": "b1-250-32-dialog-1",
+      "text": "How long have you worked here?"
+    },
+    {
+      "key": "b1-250-32-dialog-2",
+      "text": "For three years."
+    },
+    {
+      "key": "b1-250-32-dialog-3",
+      "text": "I applied for a promotion last week."
+    }
+  ],
+  "sara has worked at a hotel for three years. she enjoys helping guests, but she wants more responsibility. last week she applied for a new position. her interview is on friday.": [
+    {
+      "key": "b1-250-32-reading-1",
+      "text": "Sara has worked at a hotel for three years."
+    },
+    {
+      "key": "b1-250-32-reading-2",
+      "text": "She enjoys helping guests, but she wants more responsibility."
+    },
+    {
+      "key": "b1-250-32-reading-3",
+      "text": "Last week she applied for a new position."
+    },
+    {
+      "key": "b1-250-32-reading-4",
+      "text": "Her interview is on Friday."
+    }
+  ],
+  "if we miss the train, we will take a bus.": [
+    {
+      "key": "b1-250-33-model-1",
+      "text": "If we miss the train, we will take a bus."
+    }
+  ],
+  "a: our flight has been cancelled. b: if we ask at the desk, they will help us.": [
+    {
+      "key": "b1-250-33-dialog-1",
+      "text": "Our flight has been cancelled."
+    },
+    {
+      "key": "b1-250-33-dialog-2",
+      "text": "If we ask at the desk, they will help us."
+    }
+  ],
+  "omar arrived at the airport early, but his flight was cancelled because of a storm. the airline offered him a seat on the next morning's flight. he decided to stay in a nearby hotel.": [
+    {
+      "key": "b1-250-33-reading-1",
+      "text": "Omar arrived at the airport early, but his flight was cancelled because of a storm."
+    },
+    {
+      "key": "b1-250-33-reading-2",
+      "text": "The airline offered him a seat on the next morning's flight."
+    },
+    {
+      "key": "b1-250-33-reading-3",
+      "text": "He decided to stay in a nearby hotel."
+    }
+  ],
+  "you should get enough sleep.": [
+    {
+      "key": "b1-250-34-model-1",
+      "text": "You should get enough sleep."
+    }
+  ],
+  "a: i feel tired every morning. b: you should try going to bed earlier.": [
+    {
+      "key": "b1-250-34-dialog-1",
+      "text": "I feel tired every morning."
+    },
+    {
+      "key": "b1-250-34-dialog-2",
+      "text": "You should try going to bed earlier."
+    }
+  ],
+  "lena used to stay awake until midnight. she felt tired at work, so she changed her routine. now she walks after dinner and goes to bed earlier. she feels more energetic.": [
+    {
+      "key": "b1-250-34-reading-1",
+      "text": "Lena used to stay awake until midnight."
+    },
+    {
+      "key": "b1-250-34-reading-2",
+      "text": "She felt tired at work, so she changed her routine."
+    },
+    {
+      "key": "b1-250-34-reading-3",
+      "text": "Now she walks after dinner and goes to bed earlier."
+    },
+    {
+      "key": "b1-250-34-reading-4",
+      "text": "She feels more energetic."
+    }
+  ],
+  "the article was published yesterday.": [
+    {
+      "key": "b1-250-35-model-1",
+      "text": "The article was published yesterday."
+    }
+  ],
+  "a: is this news reliable? b: let's check the original source.": [
+    {
+      "key": "b1-250-35-dialog-1",
+      "text": "Is this news reliable?"
+    },
+    {
+      "key": "b1-250-35-dialog-2",
+      "text": "Let's check the original source."
+    }
+  ],
+  "a story appeared online about a new school. amir checked the local newspaper and the school's website before sharing it. he discovered that the story was two years old.": [
+    {
+      "key": "b1-250-35-reading-1",
+      "text": "A story appeared online about a new school."
+    },
+    {
+      "key": "b1-250-35-reading-2",
+      "text": "Amir checked the local newspaper and the school's website before sharing it."
+    },
+    {
+      "key": "b1-250-35-reading-3",
+      "text": "He discovered that the story was two years old."
+    }
+  ],
+  "i would travel more if i had more money.": [
+    {
+      "key": "b1-250-36-model-1",
+      "text": "I would travel more if I had more money."
+    }
+  ],
+  "a: what would you do if you had a year off? b: i would study another language.": [
+    {
+      "key": "b1-250-36-dialog-1",
+      "text": "What would you do if you had a year off?"
+    },
+    {
+      "key": "b1-250-36-dialog-2",
+      "text": "I would study another language."
+    }
+  ],
+  "nadia wants to become an engineer. she studies every evening and attends a weekend course. although the work is difficult, she believes her efforts will help her achieve her goal.": [
+    {
+      "key": "b1-250-36-reading-1",
+      "text": "Nadia wants to become an engineer."
+    },
+    {
+      "key": "b1-250-36-reading-2",
+      "text": "She studies every evening and attends a weekend course."
+    },
+    {
+      "key": "b1-250-36-reading-3",
+      "text": "Although the work is difficult, she believes her efforts will help her achieve her goal."
+    }
+  ],
+  "we have known each other for ten years.": [
+    {
+      "key": "b1-250-37-model-1",
+      "text": "We have known each other for ten years."
+    }
+  ],
+  "a: how long have you known sara? b: since primary school.": [
+    {
+      "key": "b1-250-37-dialog-1",
+      "text": "How long have you known Sara?"
+    },
+    {
+      "key": "b1-250-37-dialog-2",
+      "text": "Since primary school."
+    }
+  ],
+  "sara and mina disagreed about their holiday plans. mina listened carefully and apologized for interrupting. they agreed to choose a destination together.": [
+    {
+      "key": "b1-250-37-reading-1",
+      "text": "Sara and Mina disagreed about their holiday plans."
+    },
+    {
+      "key": "b1-250-37-reading-2",
+      "text": "Mina listened carefully and apologized for interrupting."
+    },
+    {
+      "key": "b1-250-37-reading-3",
+      "text": "They agreed to choose a destination together."
+    }
+  ],
+  "could you tell me how to return this item?": [
+    {
+      "key": "b1-250-38-model-1",
+      "text": "Could you tell me how to return this item?"
+    }
+  ],
+  "a: could i have a refund? b: certainly, if you have the receipt.": [
+    {
+      "key": "b1-250-38-dialog-1",
+      "text": "Could I have a refund?"
+    },
+    {
+      "key": "b1-250-38-dialog-2",
+      "text": "Certainly, if you have the receipt."
+    }
+  ],
+  "omar bought headphones that stopped working after two days. he took them back with his receipt. the shop offered a replacement, which he accepted.": [
+    {
+      "key": "b1-250-38-reading-1",
+      "text": "Omar bought headphones that stopped working after two days."
+    },
+    {
+      "key": "b1-250-38-reading-2",
+      "text": "He took them back with his receipt."
+    },
+    {
+      "key": "b1-250-38-reading-3",
+      "text": "The shop offered a replacement, which he accepted."
+    }
+  ],
+  "i enjoy learning new words, but i need to practise speaking.": [
+    {
+      "key": "b1-250-39-model-1",
+      "text": "I enjoy learning new words, but I need to practise speaking."
+    }
+  ],
+  "a: how do you revise? b: i make flashcards and test myself.": [
+    {
+      "key": "b1-250-39-dialog-1",
+      "text": "How do you revise?"
+    },
+    {
+      "key": "b1-250-39-dialog-2",
+      "text": "I make flashcards and test myself."
+    }
+  ],
+  "lola used to study only before exams. now she reviews a few words every day and records herself speaking. her confidence has improved.": [
+    {
+      "key": "b1-250-39-reading-1",
+      "text": "Lola used to study only before exams."
+    },
+    {
+      "key": "b1-250-39-reading-2",
+      "text": "Now she reviews a few words every day and records herself speaking."
+    },
+    {
+      "key": "b1-250-39-reading-3",
+      "text": "Her confidence has improved."
+    }
+  ],
+  "the park was cleaned by volunteers.": [
+    {
+      "key": "b1-250-40-model-1",
+      "text": "The park was cleaned by volunteers."
+    }
+  ],
+  "a: how can i help? b: you can collect books for the charity.": [
+    {
+      "key": "b1-250-40-dialog-1",
+      "text": "How can I help?"
+    },
+    {
+      "key": "b1-250-40-dialog-2",
+      "text": "You can collect books for the charity."
+    }
+  ],
+  "a group of neighbours organized a book collection. they received hundreds of books and donated them to a small library. the library opened a new reading room.": [
+    {
+      "key": "b1-250-40-reading-1",
+      "text": "A group of neighbours organized a book collection."
+    },
+    {
+      "key": "b1-250-40-reading-2",
+      "text": "They received hundreds of books and donated them to a small library."
+    },
+    {
+      "key": "b1-250-40-reading-3",
+      "text": "The library opened a new reading room."
+    }
+  ],
+  "if i were you, i would compare the options.": [
+    {
+      "key": "b1-250-41-model-1",
+      "text": "If I were you, I would compare the options."
+    }
+  ],
+  "a: should i take the new job? b: if i were you, i would compare the salaries.": [
+    {
+      "key": "b1-250-41-dialog-1",
+      "text": "Should I take the new job?"
+    },
+    {
+      "key": "b1-250-41-dialog-2",
+      "text": "If I were you, I would compare the salaries."
+    }
+  ],
+  "farid received two job offers. one paid more, but the other was closer to home. he considered travel costs and chose the nearby job to spend more time with his family.": [
+    {
+      "key": "b1-250-41-reading-1",
+      "text": "Farid received two job offers."
+    },
+    {
+      "key": "b1-250-41-reading-2",
+      "text": "One paid more, but the other was closer to home."
+    },
+    {
+      "key": "b1-250-41-reading-3",
+      "text": "He considered travel costs and chose the nearby job to spend more time with his family."
+    }
+  ],
+  "the flat is too expensive for me to rent.": [
+    {
+      "key": "b1-250-42-model-1",
+      "text": "The flat is too expensive for me to rent."
+    }
+  ],
+  "a: is the flat furnished? b: yes, but you must pay a deposit.": [
+    {
+      "key": "b1-250-42-dialog-1",
+      "text": "Is the flat furnished?"
+    },
+    {
+      "key": "b1-250-42-dialog-2",
+      "text": "Yes, but you must pay a deposit."
+    }
+  ],
+  "nina compared three flats before signing a contract. the cheapest one needed repairs, so she chose a furnished flat near her office. she read the contract carefully before paying the deposit.": [
+    {
+      "key": "b1-250-42-reading-1",
+      "text": "Nina compared three flats before signing a contract."
+    },
+    {
+      "key": "b1-250-42-reading-2",
+      "text": "The cheapest one needed repairs, so she chose a furnished flat near her office."
+    },
+    {
+      "key": "b1-250-42-reading-3",
+      "text": "She read the contract carefully before paying the deposit."
+    }
+  ],
+  "we used to celebrate the festival at home.": [
+    {
+      "key": "b1-250-43-model-1",
+      "text": "We used to celebrate the festival at home."
+    }
+  ],
+  "a: did you use to wear traditional clothes? b: yes, at family celebrations.": [
+    {
+      "key": "b1-250-43-dialog-1",
+      "text": "Did you use to wear traditional clothes?"
+    },
+    {
+      "key": "b1-250-43-dialog-2",
+      "text": "Yes, at family celebrations."
+    }
+  ],
+  "every spring, the village holds a festival. older residents teach children traditional songs and explain their meaning. the event helps younger generations understand their heritage.": [
+    {
+      "key": "b1-250-43-reading-1",
+      "text": "Every spring, the village holds a festival."
+    },
+    {
+      "key": "b1-250-43-reading-2",
+      "text": "Older residents teach children traditional songs and explain their meaning."
+    },
+    {
+      "key": "b1-250-43-reading-3",
+      "text": "The event helps younger generations understand their heritage."
+    }
+  ],
+  "the scientist who led the experiment explained the results.": [
+    {
+      "key": "b1-250-44-model-1",
+      "text": "The scientist who led the experiment explained the results."
+    }
+  ],
+  "a: what did you measure? b: the temperature of the water.": [
+    {
+      "key": "b1-250-44-dialog-1",
+      "text": "What did you measure?"
+    },
+    {
+      "key": "b1-250-44-dialog-2",
+      "text": "The temperature of the water."
+    }
+  ],
+  "students tested how light affected plant growth. they placed similar plants in different locations and measured them weekly. their results suggested that plants need sufficient light to grow well.": [
+    {
+      "key": "b1-250-44-reading-1",
+      "text": "Students tested how light affected plant growth."
+    },
+    {
+      "key": "b1-250-44-reading-2",
+      "text": "They placed similar plants in different locations and measured them weekly."
+    },
+    {
+      "key": "b1-250-44-reading-3",
+      "text": "Their results suggested that plants need sufficient light to grow well."
+    }
+  ],
+  "you must not share your password.": [
+    {
+      "key": "b1-250-45-model-1",
+      "text": "You must not share your password."
+    }
+  ],
+  "a: should i open this link? b: check who sent it first.": [
+    {
+      "key": "b1-250-45-dialog-1",
+      "text": "Should I open this link?"
+    },
+    {
+      "key": "b1-250-45-dialog-2",
+      "text": "Check who sent it first."
+    }
+  ],
+  "a message asked ali to enter his password on an unfamiliar website. he checked the sender and contacted the company directly. he discovered that the message was fake and deleted it.": [
+    {
+      "key": "b1-250-45-reading-1",
+      "text": "A message asked Ali to enter his password on an unfamiliar website."
+    },
+    {
+      "key": "b1-250-45-reading-2",
+      "text": "He checked the sender and contacted the company directly."
+    },
+    {
+      "key": "b1-250-45-reading-3",
+      "text": "He discovered that the message was fake and deleted it."
+    }
+  ],
+  "i had filled in the form before i arrived.": [
+    {
+      "key": "b1-250-46-model-1",
+      "text": "I had filled in the form before I arrived."
+    }
+  ],
+  "a: have you signed the form? b: yes, i signed it yesterday.": [
+    {
+      "key": "b1-250-46-dialog-1",
+      "text": "Have you signed the form?"
+    },
+    {
+      "key": "b1-250-46-dialog-2",
+      "text": "Yes, I signed it yesterday."
+    }
+  ],
+  "mariam booked an appointment online. before leaving home, she checked the required documents and completed the application. at the office, she only needed to show her identification.": [
+    {
+      "key": "b1-250-46-reading-1",
+      "text": "Mariam booked an appointment online."
+    },
+    {
+      "key": "b1-250-46-reading-2",
+      "text": "Before leaving home, she checked the required documents and completed the application."
+    },
+    {
+      "key": "b1-250-46-reading-3",
+      "text": "At the office, she only needed to show her identification."
+    }
+  ],
+  "if we had more time, we could try another solution.": [
+    {
+      "key": "b1-250-47-model-1",
+      "text": "If we had more time, we could try another solution."
+    }
+  ],
+  "a: what if the plan fails? b: we could try an alternative.": [
+    {
+      "key": "b1-250-47-dialog-1",
+      "text": "What if the plan fails?"
+    },
+    {
+      "key": "b1-250-47-dialog-2",
+      "text": "We could try an alternative."
+    }
+  ],
+  "a team noticed that deliveries often arrived late. instead of blaming drivers, they studied the routes and found a scheduling problem. changing the schedule reduced delays.": [
+    {
+      "key": "b1-250-47-reading-1",
+      "text": "A team noticed that deliveries often arrived late."
+    },
+    {
+      "key": "b1-250-47-reading-2",
+      "text": "Instead of blaming drivers, they studied the routes and found a scheduling problem."
+    },
+    {
+      "key": "b1-250-47-reading-3",
+      "text": "Changing the schedule reduced delays."
+    }
+  ],
+  "she said that the film was excellent.": [
+    {
+      "key": "b1-250-48-model-1",
+      "text": "She said that the film was excellent."
+    }
+  ],
+  "a: did you enjoy the play? b: yes, i would recommend it.": [
+    {
+      "key": "b1-250-48-dialog-1",
+      "text": "Did you enjoy the play?"
+    },
+    {
+      "key": "b1-250-48-dialog-2",
+      "text": "Yes, I would recommend it."
+    }
+  ],
+  "the local theatre performed a comedy about family life. although the stage was small, the actors made the audience laugh. a reviewer praised their creative performance.": [
+    {
+      "key": "b1-250-48-reading-1",
+      "text": "The local theatre performed a comedy about family life."
+    },
+    {
+      "key": "b1-250-48-reading-2",
+      "text": "Although the stage was small, the actors made the audience laugh."
+    },
+    {
+      "key": "b1-250-48-reading-3",
+      "text": "A reviewer praised their creative performance."
+    }
+  ],
+  "more trees should be planted in the city.": [
+    {
+      "key": "b1-250-49-model-1",
+      "text": "More trees should be planted in the city."
+    }
+  ],
+  "a: how can we protect wildlife? b: habitats should be protected.": [
+    {
+      "key": "b1-250-49-dialog-1",
+      "text": "How can we protect wildlife?"
+    },
+    {
+      "key": "b1-250-49-dialog-2",
+      "text": "Habitats should be protected."
+    }
+  ],
+  "a school started a recycling project to reduce waste. students collected paper and plastic separately and planted trees in the yard. other schools soon copied their project.": [
+    {
+      "key": "b1-250-49-reading-1",
+      "text": "A school started a recycling project to reduce waste."
+    },
+    {
+      "key": "b1-250-49-reading-2",
+      "text": "Students collected paper and plastic separately and planted trees in the yard."
+    },
+    {
+      "key": "b1-250-49-reading-3",
+      "text": "Other schools soon copied their project."
+    }
+  ],
+  "could you explain what you mean?": [
+    {
+      "key": "b1-250-50-model-1",
+      "text": "Could you explain what you mean?"
+    }
+  ],
+  "a: i am not sure i understand. b: let me explain it differently.": [
+    {
+      "key": "b1-250-50-dialog-1",
+      "text": "I am not sure I understand."
+    },
+    {
+      "key": "b1-250-50-dialog-2",
+      "text": "Let me explain it differently."
+    }
+  ],
+  "during a meeting, two colleagues misunderstood each other. one asked a polite question instead of interrupting. they clarified their ideas and finally agreed on a plan.": [
+    {
+      "key": "b1-250-50-reading-1",
+      "text": "During a meeting, two colleagues misunderstood each other."
+    },
+    {
+      "key": "b1-250-50-reading-2",
+      "text": "One asked a polite question instead of interrupting."
+    },
+    {
+      "key": "b1-250-50-reading-3",
+      "text": "They clarified their ideas and finally agreed on a plan."
+    }
+  ],
+  "i have been practising english for six months.": [
+    {
+      "key": "b1-250-51-model-1",
+      "text": "I have been practising English for six months."
+    }
+  ],
+  "a: how long have you been practising? b: since june.": [
+    {
+      "key": "b1-250-51-dialog-1",
+      "text": "How long have you been practising?"
+    },
+    {
+      "key": "b1-250-51-dialog-2",
+      "text": "Since June."
+    }
+  ],
+  "rustam wanted to speak english confidently. he practised daily for six months, recorded his progress and joined a conversation club. although he still made mistakes, he could communicate much more easily.": [
+    {
+      "key": "b1-250-51-reading-1",
+      "text": "Rustam wanted to speak English confidently."
+    },
+    {
+      "key": "b1-250-51-reading-2",
+      "text": "He practised daily for six months, recorded his progress and joined a conversation club."
+    },
+    {
+      "key": "b1-250-51-reading-3",
+      "text": "Although he still made mistakes, he could communicate much more easily."
+    }
+  ]
+}
