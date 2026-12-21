@@ -1,0 +1,3582 @@
+{
+  "72": {
+    "passage": "A university panel was asked to assess whether a new mentoring program should become compulsory for first-year students. Its supporters presented survey responses suggesting participants felt more confident about their studies. Several panel members initially regarded these responses as compelling evidence of effectiveness. However, a reviewer pointed out that students had volunteered for the program rather than being randomly assigned to it. Those who volunteered might already have been particularly motivated. Moreover, confidence and academic achievement were related but distinct outcomes. The panel distinguished between evidence supporting a promising initiative and evidence justifying a universal requirement. It accepted the preliminary conclusion provisionally, subject to independent verification. Rather than postponing all activity, it recommended a voluntary extension in several departments. An independent team would examine participation, academic outcomes, and the experiences of students who chose not to join. The panel also requested an estimate of staff workload, since expansion might affect other services. Some advocates regarded this cautious decision as a failure to recognize the program's merits. The chair responded that acknowledging uncertainty did not amount to rejecting the initiative. A recommendation could be proportionate to the strength of the evidence available. The discussion illustrated the distinction between a reasonable hypothesis and a conclusion sufficiently substantiated to support a binding policy.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "What decision was the panel considering?",
+        "answer": "Whether mentoring should be compulsory",
+        "options": [
+          "Whether mentoring should be compulsory",
+          "Whether surveys should be abolished",
+          "Whether academic achievement should be ignored"
+        ],
+        "why": "It was assessing compulsory mentoring."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What positive outcome did survey respondents report?",
+        "answer": "Greater confidence",
+        "options": [
+          "Greater confidence",
+          "Higher staff salaries",
+          "Guaranteed academic success"
+        ],
+        "why": "The surveys concerned confidence."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What selection issue weakened the evidence?",
+        "answer": "Participants had volunteered.",
+        "options": [
+          "Participants had volunteered.",
+          "Participants were randomly assigned.",
+          "No students had participated."
+        ],
+        "why": "Volunteers might differ from other students."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why was acceptance provisional?",
+        "answer": "The evidence was limited.",
+        "options": [
+          "The evidence was limited.",
+          "The panel had proven the program ineffective.",
+          "The survey measured every relevant outcome."
+        ],
+        "why": "More verification was needed."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What distinction did the panel draw between outcomes?",
+        "answer": "Confidence and achievement were not identical.",
+        "options": [
+          "Confidence and achievement were not identical.",
+          "Confidence and workload were identical.",
+          "Academic success could not be measured."
+        ],
+        "why": "The passage explicitly distinguishes the two."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did it recommend in the meantime?",
+        "answer": "A voluntary extension in several departments",
+        "options": [
+          "A voluntary extension in several departments",
+          "An immediate compulsory rollout",
+          "Termination of every mentoring activity"
+        ],
+        "why": "It allowed a limited extension."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Whose experiences would independent reviewers examine?",
+        "answer": "Also students opting out",
+        "options": [
+          "Also students opting out",
+          "Only enthusiastic volunteers",
+          "Only senior administrators"
+        ],
+        "why": "The assessment would include nonparticipants."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why request staff workload estimates?",
+        "answer": "Expansion might affect other services.",
+        "options": [
+          "Expansion might affect other services.",
+          "Workload directly measures student confidence.",
+          "Staff were not needed for mentoring."
+        ],
+        "why": "The panel considered opportunity costs."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What mistaken interpretation did advocates make?",
+        "answer": "Caution meant the merits were being overlooked.",
+        "options": [
+          "Caution meant the merits were being overlooked.",
+          "The panel had ordered universal participation.",
+          "The panel had published definitive results."
+        ],
+        "why": "They interpreted caution as a failure of recognition."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Which assumption does the reviewer challenge?",
+        "answer": "Volunteer outcomes represent every student.",
+        "options": [
+          "Volunteer outcomes represent every student.",
+          "Students can report confidence.",
+          "Mentoring requires staff."
+        ],
+        "why": "Self-selection limits generalization."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Which approach best describes the chair's reasoning?",
+        "answer": "Match policy commitments to evidential strength.",
+        "options": [
+          "Match policy commitments to evidential strength.",
+          "Withhold all action until certainty exists.",
+          "Treat every favorable result as conclusive."
+        ],
+        "why": "The chair supported proportionate commitments."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What evidence would most directly strengthen a universal mandate?",
+        "answer": "Independent comparisons across varied student groups",
+        "options": [
+          "Independent comparisons across varied student groups",
+          "More testimonials from the same volunteers",
+          "A more enthusiastic description of the initiative"
+        ],
+        "why": "Broader verification addresses the existing limitation."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The panel regarded a promising hypothesis as sufficient for a compulsory policy.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "It distinguished these levels of evidence."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The chair considered uncertainty compatible with continued activity.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "The voluntary extension was recommended."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"provisionally\" mean here?",
+        "answer": "Temporarily, pending further evidence",
+        "options": [
+          "Temporarily, pending further evidence",
+          "Permanently without review",
+          "Reluctantly without explanation"
+        ],
+        "why": "Acceptance was conditional on verification."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"substantiated\" mean?",
+        "answer": "Supported by sufficient evidence",
+        "options": [
+          "Supported by sufficient evidence",
+          "Expressed with confidence",
+          "Popular among advocates"
+        ],
+        "why": "The conclusion needs adequate evidence."
+      }
+    ]
+  },
+  "73": {
+    "passage": "A group of researchers revisited an earlier study suggesting that brief interruptions substantially reduced performance on complex tasks. The original experiment involved employees from a single technology company. Its participants worked in similar environments and had comparable professional experience. The replication recruited workers from several industries, including occupations in which interruptions were routine. The researchers retained the original task structure but collected additional information about familiarity with multitasking. The overall effect persisted, although its magnitude was smaller than the initial estimate. In some occupational groups, the difference between uninterrupted and interrupted conditions was modest. The team did not interpret this as a straightforward refutation of the original study. A narrower sample might have captured a genuine effect specific to particular working circumstances. Conversely, combining groups could conceal meaningful differences among them. The report therefore presented both the pooled result and separate estimates for each occupational group. It also acknowledged that the experiment's artificial setting might not adequately represent actual workplaces. The researchers recommended further investigation into how training and task complexity influence responses to interruptions. Their purpose was not merely to confirm or contradict their predecessors. They sought to identify conditions under which the observed relationship became stronger or weaker. This distinction matters because a reproducible effect need not have a uniform magnitude throughout a population.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "What did the original study investigate?",
+        "answer": "Interruptions and complex-task performance",
+        "options": [
+          "Interruptions and complex-task performance",
+          "Employee salaries and education",
+          "Workplace attendance and transport"
+        ],
+        "why": "The study concerned task performance."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What limited the original sample?",
+        "answer": "It came from one technology company.",
+        "options": [
+          "It came from one technology company.",
+          "It covered numerous occupations equally.",
+          "It consisted of unrelated laboratory tasks."
+        ],
+        "why": "The original employees had similar backgrounds."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How was the replication broadened?",
+        "answer": "Workers from several industries participated.",
+        "options": [
+          "Workers from several industries participated.",
+          "The experiment removed all workers.",
+          "Only the original company was studied again."
+        ],
+        "why": "Diverse occupations were included."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did researchers retain?",
+        "answer": "The original task structure",
+        "options": [
+          "The original task structure",
+          "The original participant list",
+          "Only the original conclusion"
+        ],
+        "why": "The design retained its task structure."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What additional factor did they record?",
+        "answer": "Familiarity with multitasking",
+        "options": [
+          "Familiarity with multitasking",
+          "Household income only",
+          "Predictions of future technology"
+        ],
+        "why": "They considered experience handling simultaneous tasks."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What changed in the result?",
+        "answer": "The effect remained but was smaller.",
+        "options": [
+          "The effect remained but was smaller.",
+          "The effect disappeared entirely.",
+          "The effect became identical across groups."
+        ],
+        "why": "The effect persisted at reduced magnitude."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why was the result not a straightforward refutation?",
+        "answer": "The initial effect might be context-specific.",
+        "options": [
+          "The initial effect might be context-specific.",
+          "The first study contained no data.",
+          "The replication reproduced the exact estimate."
+        ],
+        "why": "A genuine effect may vary by work context."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What might a pooled estimate conceal?",
+        "answer": "Differences between occupational groups",
+        "options": [
+          "Differences between occupational groups",
+          "Only the researchers' names",
+          "Whether interruptions occurred"
+        ],
+        "why": "Group-level variation can disappear in an aggregate."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What limitation remained in the replication?",
+        "answer": "An artificial experimental setting",
+        "options": [
+          "An artificial experimental setting",
+          "No participation from workers",
+          "Identical results in all occupations"
+        ],
+        "why": "Real workplaces may be different."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Which assumption does the report reject?",
+        "answer": "A reproducible effect must have identical magnitude everywhere.",
+        "options": [
+          "A reproducible effect must have identical magnitude everywhere.",
+          "An effect can vary with context.",
+          "Training may influence outcomes."
+        ],
+        "why": "Reproducibility does not require uniform size."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why report separate group estimates?",
+        "answer": "To expose potentially meaningful variation",
+        "options": [
+          "To expose potentially meaningful variation",
+          "To remove all uncertainty",
+          "To guarantee the largest possible effect"
+        ],
+        "why": "Group estimates provide more detail than the aggregate."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What would be a logical follow-up?",
+        "answer": "Compare interruptions across different task complexities.",
+        "options": [
+          "Compare interruptions across different task complexities.",
+          "Assume all occupational groups respond identically.",
+          "Repeat only the original conclusion."
+        ],
+        "why": "The report suggests investigating conditions."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The replication included occupations accustomed to interruptions.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "They recruited workers in such occupations."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The researchers treated the smaller effect as proof that the original effect never existed.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "They explicitly avoided straightforward refutation."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"magnitude\" mean?",
+        "answer": "Size or strength of an effect",
+        "options": [
+          "Size or strength of an effect",
+          "Certainty that an effect exists",
+          "The number of researchers"
+        ],
+        "why": "The effect was smaller, not absent."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"pooled\" mean here?",
+        "answer": "Combined across groups",
+        "options": [
+          "Combined across groups",
+          "Exclusively drawn from one group",
+          "Discarded as unreliable"
+        ],
+        "why": "The pooled estimate combines outcomes."
+      }
+    ]
+  },
+  "74": {
+    "passage": "In the fictional novel The Quiet Archive, a librarian discovers that an important manuscript has vanished from a locked cabinet. She recounts her efforts to recover it while gradually revealing her complicated relationship with its author. Readers initially assume that the narrative will culminate in the identification of a culprit. Yet several clues remain unexplained, and the final chapter offers no definitive solution. Instead, it revisits an earlier conversation whose significance appears to change in light of subsequent revelations. The librarian had once expressed resentment toward the author, although she consistently describes herself as impartial. Her account also omits details that other characters remember clearly. These discrepancies invite readers to examine the narrator's motives without necessarily concluding that she stole the manuscript. One interpretation treats the disappearance as a metaphor for the instability of personal memory. Another emphasizes the narrator's desire to control how the author is remembered. Both interpretations draw on details within the text, but neither resolves every uncertainty. The novel's ambiguity consequently serves a function beyond withholding information. It shifts attention from the missing object to the act of narration itself. Readers must distinguish between what the narrator claims, what other characters report, and what can actually be established. The absence of closure becomes central to the novel's exploration of perspective.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "What initiates the narrative?",
+        "answer": "A manuscript disappears.",
+        "options": [
+          "A manuscript disappears.",
+          "A librarian publishes her own novel.",
+          "An author confesses to a crime."
+        ],
+        "why": "The missing manuscript launches the story."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What resolution do readers initially expect?",
+        "answer": "Identification of a culprit",
+        "options": [
+          "Identification of a culprit",
+          "An explanation of library architecture",
+          "A new narrator in every chapter"
+        ],
+        "why": "The apparent mystery sets that expectation."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What does the final chapter revisit?",
+        "answer": "An earlier conversation",
+        "options": [
+          "An earlier conversation",
+          "The cabinet's purchase receipt",
+          "An unrelated historical event"
+        ],
+        "why": "The prior conversation gains new significance."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What conflicts with the librarian's claimed impartiality?",
+        "answer": "Her earlier resentment toward the author",
+        "options": [
+          "Her earlier resentment toward the author",
+          "Her ability to identify every clue",
+          "Her consistent admiration"
+        ],
+        "why": "Resentment complicates her self-presentation."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What do the omissions invite readers to examine?",
+        "answer": "Her motives",
+        "options": [
+          "Her motives",
+          "The author's spelling",
+          "Rules for storing books"
+        ],
+        "why": "The omissions raise questions about narration."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What is not established about the librarian?",
+        "answer": "That she stole the manuscript",
+        "options": [
+          "That she stole the manuscript",
+          "That she knew the author",
+          "That she recounts the events"
+        ],
+        "why": "The passage cautions against assuming guilt."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What does one interpretation emphasize?",
+        "answer": "Instability of personal memory",
+        "options": [
+          "Instability of personal memory",
+          "A definitive forensic explanation",
+          "An entirely objective narrator"
+        ],
+        "why": "The disappearance can represent memory."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What does another interpretation emphasize?",
+        "answer": "Control over the author's reputation",
+        "options": [
+          "Control over the author's reputation",
+          "The author's financial success",
+          "A purely accidental loss"
+        ],
+        "why": "It concerns how the author is remembered."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How do the interpretations relate?",
+        "answer": "Both have textual support but neither explains everything.",
+        "options": [
+          "Both have textual support but neither explains everything.",
+          "One has no textual support whatsoever.",
+          "Both conclusively solve the mystery."
+        ],
+        "why": "Each leaves uncertainties."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What purpose does ambiguity serve?",
+        "answer": "It directs attention toward how the story is told.",
+        "options": [
+          "It directs attention toward how the story is told.",
+          "It proves every character is dishonest.",
+          "It removes the need for evidence."
+        ],
+        "why": "The focus shifts to narration."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What is the most defensible assessment of the narrator?",
+        "answer": "Her reliability merits scrutiny, but guilt remains unproven.",
+        "options": [
+          "Her reliability merits scrutiny, but guilt remains unproven.",
+          "Her motives are completely transparent.",
+          "Every omission establishes deliberate deception."
+        ],
+        "why": "Inconsistency supports scrutiny, not certainty."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why is lack of closure appropriate to the novel's theme?",
+        "answer": "It leaves readers confronting competing perspectives.",
+        "options": [
+          "It leaves readers confronting competing perspectives.",
+          "It establishes an entirely factual solution.",
+          "It makes the central theme irrelevant."
+        ],
+        "why": "The unresolved mystery mirrors uncertain perspective."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The novel explicitly identifies the culprit.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "It provides no definitive solution."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Subsequent revelations change the significance of earlier material.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "The final chapter revisits a conversation differently."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"culminate\" mean?",
+        "answer": "Reach a final or decisive point",
+        "options": [
+          "Reach a final or decisive point",
+          "Begin without explanation",
+          "Temporarily pause"
+        ],
+        "why": "Readers expect the narrative to reach a solution."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"impartial\" mean?",
+        "answer": "Not favoring one side",
+        "options": [
+          "Not favoring one side",
+          "Unable to remember facts",
+          "Secretly hostile"
+        ],
+        "why": "The librarian claims neutrality."
+      }
+    ]
+  },
+  "75": {
+    "passage": "A municipal council considered subsidizing home insulation to reduce energy consumption among households with limited incomes. Its initial proposal offered reimbursement after homeowners submitted invoices for completed work. A small pilot was introduced before a citywide expansion. Participation was lower than anticipated, despite considerable interest during public consultations. Interviews revealed that some eligible households could not afford the initial payment required by the reimbursement model. Others found the documentation process difficult to navigate. Contractors also reported spending considerable time verifying eligibility and correcting incomplete applications. The council recognized that these administrative costs had been underestimated. Moreover, assessing the scheme solely by the number of successful applications would overlook people deterred by its design. Officials proposed providing eligible households with direct vouchers and simplifying the application procedure. They also introduced assistance for applicants who lacked internet access. However, the council retained independent checks to reduce the risk of inappropriate claims. The revised model would be tested before wider implementation, using measures of participation, energy savings, administrative effort, and accessibility. Some critics argued that the redesign showed the scheme had failed. The council instead distinguished the policy's underlying objective from the mechanism chosen to achieve it. The pilot had exposed barriers that a larger rollout might have reproduced at greater cost.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "What was the policy's objective?",
+        "answer": "Reduce household energy consumption",
+        "options": [
+          "Reduce household energy consumption",
+          "Increase household invoices",
+          "Replace all existing heating systems"
+        ],
+        "why": "Its subsidy supported insulation."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How did the initial subsidy operate?",
+        "answer": "Reimbursed expenditure after completed work",
+        "options": [
+          "Reimbursed expenditure after completed work",
+          "Provided direct vouchers immediately",
+          "Paid every applicant without conditions"
+        ],
+        "why": "Homeowners initially had to submit invoices."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What surprised officials during the pilot?",
+        "answer": "Participation was lower than expected.",
+        "options": [
+          "Participation was lower than expected.",
+          "Every household submitted documentation.",
+          "Energy consumption had already disappeared."
+        ],
+        "why": "Interest did not translate into participation."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What financial barrier affected eligible households?",
+        "answer": "They could not afford the initial payment.",
+        "options": [
+          "They could not afford the initial payment.",
+          "Reimbursement was provided before payment.",
+          "They were all ineligible."
+        ],
+        "why": "The upfront cost was an obstacle."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What burden did contractors report?",
+        "answer": "Verifying eligibility and correcting applications",
+        "options": [
+          "Verifying eligibility and correcting applications",
+          "Producing energy at home",
+          "Reducing the number of invoices"
+        ],
+        "why": "Administration consumed time."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why was the policy redesigned?",
+        "answer": "Overlooked costs and access barriers emerged.",
+        "options": [
+          "Overlooked costs and access barriers emerged.",
+          "The underlying goal had become impossible.",
+          "The pilot had proven every claim fraudulent."
+        ],
+        "why": "The pilot revealed practical weaknesses."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did officials propose instead of reimbursement?",
+        "answer": "Direct vouchers",
+        "options": [
+          "Direct vouchers",
+          "Higher upfront payments",
+          "Compulsory online applications"
+        ],
+        "why": "Vouchers could address initial costs."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Which additional support was introduced?",
+        "answer": "Assistance for people without internet access",
+        "options": [
+          "Assistance for people without internet access",
+          "An exclusive online-only process",
+          "Removal of all eligibility criteria"
+        ],
+        "why": "Officials aimed to improve accessibility."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why retain independent checks?",
+        "answer": "Reduce inappropriate claims",
+        "options": [
+          "Reduce inappropriate claims",
+          "Make the application impossible",
+          "Prevent households from participating"
+        ],
+        "why": "Checks protect against improper claims."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What would application totals alone fail to capture?",
+        "answer": "People deterred by the process",
+        "options": [
+          "People deterred by the process",
+          "Successful applications",
+          "Administrative records"
+        ],
+        "why": "Nonparticipants may be invisible in such totals."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What distinction counters the critics' argument?",
+        "answer": "An implementation flaw does not invalidate the objective.",
+        "options": [
+          "An implementation flaw does not invalidate the objective.",
+          "A good objective guarantees effective implementation.",
+          "Every pilot must immediately expand."
+        ],
+        "why": "The council distinguished mechanism and goal."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What is the most defensible next evaluation?",
+        "answer": "Assess outcomes, accessibility, and administrative effort.",
+        "options": [
+          "Assess outcomes, accessibility, and administrative effort.",
+          "Count only submitted invoices.",
+          "Assume wider adoption based on interest."
+        ],
+        "why": "The revised evaluation uses multiple measures."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The direct voucher model had already been implemented citywide.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "It was proposed for further testing."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The pilot revealed costs originally underestimated.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "Administrative effort had been overlooked."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"deterred\" mean?",
+        "answer": "Discouraged from taking action",
+        "options": [
+          "Discouraged from taking action",
+          "Approved without examination",
+          "Reimbursed automatically"
+        ],
+        "why": "The design discouraged potential applicants."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"mechanism\" mean here?",
+        "answer": "Method by which a policy operates",
+        "options": [
+          "Method by which a policy operates",
+          "The policy's ultimate objective",
+          "A piece of insulation equipment"
+        ],
+        "why": "It refers to how the subsidy is delivered."
+      }
+    ]
+  },
+  "76": {
+    "passage": "Representatives of two companies were negotiating a partnership involving the exchange of technical expertise and access to new markets. Most terms had been settled, but a clause concerning ownership of improvements remained contentious. One delegation believed the clause provided inadequate protection for its existing intellectual property. The other feared that excessively restrictive ownership terms would discourage joint development. During a public industry event, a journalist asked both delegations whether the partnership was in jeopardy. Each spokesperson acknowledged that discussions were continuing without criticizing the other company's position. In private, however, the negotiators addressed the unresolved issue directly and examined several alternative formulations. They distinguished between improvements derived from preexisting technology and those developed jointly. This distinction enabled them to propose different ownership arrangements for each category. A tentative agreement emerged, subject to legal review by both companies. One participant later explained that avoiding public criticism had not required concealing the disagreement from relevant decision-makers. Rather, it had reduced the pressure on both sides to defend fixed positions publicly. The companies issued a carefully worded statement describing progress without announcing a finalized contract. The negotiation illustrates how discretion can preserve rapport while substantive discussion continues. Diplomatic language, in this context, was most valuable because it created room for genuine problem-solving rather than replacing it.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "What issue remained unresolved?",
+        "answer": "Ownership of improvements",
+        "options": [
+          "Ownership of improvements",
+          "Location of the industry event",
+          "Whether to exchange expertise at all"
+        ],
+        "why": "The ownership clause was contentious."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What worried the first delegation?",
+        "answer": "Inadequate protection of existing intellectual property",
+        "options": [
+          "Inadequate protection of existing intellectual property",
+          "Lack of public criticism",
+          "Excessive access to all markets"
+        ],
+        "why": "It wanted to protect existing technology."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What worried the other delegation?",
+        "answer": "Restrictions might discourage joint development.",
+        "options": [
+          "Restrictions might discourage joint development.",
+          "No one had proposed restrictions.",
+          "Legal review would always be unnecessary."
+        ],
+        "why": "It feared incentives would be weakened."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How did spokespeople respond publicly?",
+        "answer": "Acknowledged continuing talks without criticizing the other side",
+        "options": [
+          "Acknowledged continuing talks without criticizing the other side",
+          "Announced that the partnership was final",
+          "Published accusations against each other"
+        ],
+        "why": "They avoided public criticism."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What happened in private?",
+        "answer": "The unresolved issue was addressed directly.",
+        "options": [
+          "The unresolved issue was addressed directly.",
+          "The negotiators ignored the clause.",
+          "Every earlier term was abandoned."
+        ],
+        "why": "They explored alternative formulations."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Which distinction unlocked progress?",
+        "answer": "Improvements from existing technology versus joint development",
+        "options": [
+          "Improvements from existing technology versus joint development",
+          "Public comments versus all legal documents",
+          "Markets with and without shareholders"
+        ],
+        "why": "They distinguished categories of improvements."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What condition remained before final agreement?",
+        "answer": "Legal review by both companies",
+        "options": [
+          "Legal review by both companies",
+          "Public approval from all journalists",
+          "Ending the partnership"
+        ],
+        "why": "The tentative terms required review."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did the eventual public statement convey?",
+        "answer": "Progress without declaring a finalized contract",
+        "options": [
+          "Progress without declaring a finalized contract",
+          "A legally completed agreement",
+          "That no discussion had occurred"
+        ],
+        "why": "It accurately described ongoing progress."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What preserved rapport?",
+        "answer": "Avoiding public criticism while discussing substance privately",
+        "options": [
+          "Avoiding public criticism while discussing substance privately",
+          "Refusing to raise ownership concerns",
+          "Agreeing to every initial demand"
+        ],
+        "why": "Discretion reduced public confrontation."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why might public accusations obstruct compromise?",
+        "answer": "They can pressure parties to defend announced positions.",
+        "options": [
+          "They can pressure parties to defend announced positions.",
+          "They necessarily settle legal questions.",
+          "They make private evidence irrelevant."
+        ],
+        "why": "Public commitments may reduce flexibility."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Which interpretation of discretion is supported?",
+        "answer": "It can be compatible with honest substantive disagreement.",
+        "options": [
+          "It can be compatible with honest substantive disagreement.",
+          "It always requires withholding issues internally.",
+          "It means avoiding every difficult question."
+        ],
+        "why": "The concern was openly addressed by relevant parties."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What makes the diplomatic language valuable here?",
+        "answer": "It enables real negotiation rather than substituting for it.",
+        "options": [
+          "It enables real negotiation rather than substituting for it.",
+          "It disguises a finalized contract as a failure.",
+          "It guarantees agreement regardless of interests."
+        ],
+        "why": "Private problem-solving followed careful public language."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The companies had completed legal review before announcing progress.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "The tentative agreement remained subject to review."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The negotiators differentiated two kinds of technical improvement.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "This distinction enabled alternative ownership arrangements."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"contentious\" mean?",
+        "answer": "Likely to cause disagreement",
+        "options": [
+          "Likely to cause disagreement",
+          "Already accepted by everyone",
+          "Unrelated to the discussion"
+        ],
+        "why": "The clause remained disputed."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"rapport\" mean?",
+        "answer": "A relationship characterized by mutual understanding",
+        "options": [
+          "A relationship characterized by mutual understanding",
+          "A legally binding promise",
+          "A formal ownership category"
+        ],
+        "why": "Discretion preserved cooperative relations."
+      }
+    ]
+  },
+  "77": {
+    "passage": "The management team of a publishing company was at odds over whether to invest in digital subscriptions or printed magazines. Several executives believed that digital expansion was the only way to remain competitive. Others argued that loyal print subscribers formed the backbone of the business. Initially, each group cherry-picked figures that appeared to strengthen its own argument. Meetings increasingly became a tug of war rather than an examination of the company's circumstances. A newly appointed director suggested taking a step back and testing the assumptions behind both positions. She asked the marketing department to examine reader preferences across different age groups and subscription histories. The results revealed considerable overlap: many readers valued the convenience of digital access but still purchased particular printed editions. The team realized that its either-or framing had obscured an opportunity to combine the formats. It proposed a flexible subscription allowing readers to choose a combination of digital content and selected print issues. The director emphasized that the organization should not put all its eggs in one basket before testing demand. The disagreement had initially seemed like an obstacle to progress. In hindsight, however, it became a turning point because it exposed unexamined assumptions. The team had not simply split the difference; it had reframed the problem to accommodate evidence that neither initial position adequately explained.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "What issue divided the team?",
+        "answer": "Investment in digital versus printed publications",
+        "options": [
+          "Investment in digital versus printed publications",
+          "Whether to stop publishing entirely",
+          "Which director should leave"
+        ],
+        "why": "The team debated formats."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did print advocates emphasize?",
+        "answer": "Loyal subscribers",
+        "options": [
+          "Loyal subscribers",
+          "The impossibility of digital access",
+          "A lack of all readership"
+        ],
+        "why": "Print subscribers were seen as central."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How did executives initially handle evidence?",
+        "answer": "Selected figures favoring their positions",
+        "options": [
+          "Selected figures favoring their positions",
+          "Examined every opposing figure equally",
+          "Refused to use any numerical information"
+        ],
+        "why": "They cherry-picked supportive figures."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What was the director's first intervention?",
+        "answer": "Question assumptions underlying both positions",
+        "options": [
+          "Question assumptions underlying both positions",
+          "Choose print without analysis",
+          "Ban discussion of subscriptions"
+        ],
+        "why": "She suggested stepping back."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did marketing research reveal?",
+        "answer": "Many readers valued both formats.",
+        "options": [
+          "Many readers valued both formats.",
+          "Every age group rejected print.",
+          "All digital readers disliked magazines."
+        ],
+        "why": "Preferences overlapped."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What opportunity had the either-or framing obscured?",
+        "answer": "Offering a combination of formats",
+        "options": [
+          "Offering a combination of formats",
+          "Replacing subscriptions with unrelated products",
+          "Improving only one format"
+        ],
+        "why": "The company could combine formats."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What product was proposed?",
+        "answer": "A flexible mixed subscription",
+        "options": [
+          "A flexible mixed subscription",
+          "A compulsory print-only plan",
+          "A single fixed digital edition"
+        ],
+        "why": "Readers could choose a combination."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did the director advise before committing resources?",
+        "answer": "Test demand and avoid overdependence",
+        "options": [
+          "Test demand and avoid overdependence",
+          "Invest everything immediately",
+          "Ignore customer preferences"
+        ],
+        "why": "She warned against putting all eggs in one basket."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why was the disagreement eventually useful?",
+        "answer": "It challenged unexamined assumptions.",
+        "options": [
+          "It challenged unexamined assumptions.",
+          "It established one group's permanent superiority.",
+          "It prevented reader research."
+        ],
+        "why": "The conflict exposed underlying assumptions."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What makes the final proposal different from splitting the difference?",
+        "answer": "It reflects newly revealed overlapping preferences.",
+        "options": [
+          "It reflects newly revealed overlapping preferences.",
+          "It simply halves both groups' budgets.",
+          "It abandons evidence in favor of compromise."
+        ],
+        "why": "The proposal reformulates the underlying problem."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Which behavior most hindered the initial meetings?",
+        "answer": "Selective attention to supporting evidence",
+        "options": [
+          "Selective attention to supporting evidence",
+          "Reviewing assumptions jointly",
+          "Examining reader preferences"
+        ],
+        "why": "Each group selected convenient figures."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Which statement best captures the lesson?",
+        "answer": "Reframing a dispute may reveal alternatives hidden by opposing positions.",
+        "options": [
+          "Reframing a dispute may reveal alternatives hidden by opposing positions.",
+          "Business disagreements always require an equal division.",
+          "A loyal customer base prevents innovation."
+        ],
+        "why": "The team discovered a previously neglected option."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The new research showed that preferences fell into entirely separate categories.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "There was considerable overlap."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The disagreement prompted a reconsideration of assumptions.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "It became a turning point."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"cherry-picked\" mean here?",
+        "answer": "Selected evidence selectively to favor a position",
+        "options": [
+          "Selected evidence selectively to favor a position",
+          "Collected all evidence without preference",
+          "Discarded numerical evidence entirely"
+        ],
+        "why": "Executives chose supportive figures."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"put all its eggs in one basket\" mean?",
+        "answer": "Concentrate resources in a single risky option",
+        "options": [
+          "Concentrate resources in a single risky option",
+          "Offer customers more flexible choices",
+          "Test several possibilities independently"
+        ],
+        "why": "The director warned against relying on one option."
+      }
+    ]
+  },
+  "78": {
+    "passage": "A postgraduate student was writing a literature review on the relationship between workplace flexibility and employee retention. Her first draft summarized each study separately, in the order in which she had read it. Although the summaries accurately described individual findings, the review offered little insight into relationships among them. Her supervisor recommended organizing the material around recurring themes and discrepancies rather than individual authors. The student constructed a comparison showing the study populations, research designs, and definitions of flexibility. She discovered that some researchers examined control over working hours, while others focused on location. Several studies reported lower employee turnover, but their findings were not directly comparable because the interventions differed. Instead of averaging incompatible results, she discussed the conditions associated with the different outcomes. She also considered whether participants who remained with their employers differed from those who left before completing follow-up surveys. This limitation complicated the interpretation of positive findings. The revised review synthesized evidence around mechanisms such as autonomy, coordination, and predictability. It acknowledged conflicting findings and narrowed its conclusion to contexts supported by the available research. The supervisor noted that synthesis did not require forcing all evidence into a single coherent story. Its value lay in making relationships and disagreements explicit. By relating findings critically, the student developed an argument that individual summaries alone could not provide.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "What was the review's subject?",
+        "answer": "Workplace flexibility and employee retention",
+        "options": [
+          "Workplace flexibility and employee retention",
+          "Employee uniforms and advertising",
+          "University admissions and study habits"
+        ],
+        "why": "It examined flexibility and retention."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How was the first draft organized?",
+        "answer": "Separate summaries in reading order",
+        "options": [
+          "Separate summaries in reading order",
+          "Recurring mechanisms and disagreements",
+          "Random numerical estimates"
+        ],
+        "why": "The draft followed individual studies."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What was missing from the summaries?",
+        "answer": "Relationships among findings",
+        "options": [
+          "Relationships among findings",
+          "Accurate descriptions of each study",
+          "Names of the studies"
+        ],
+        "why": "They provided little synthesis."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How did the supervisor recommend reorganizing?",
+        "answer": "By themes and discrepancies",
+        "options": [
+          "By themes and discrepancies",
+          "By alphabetical order alone",
+          "By study publication length"
+        ],
+        "why": "The supervisor favored thematic organization."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did the comparison reveal about flexibility?",
+        "answer": "It had different operational definitions.",
+        "options": [
+          "It had different operational definitions.",
+          "It was measured identically everywhere.",
+          "It referred exclusively to salary"
+        ],
+        "why": "Some studies examined hours, others location."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why were some turnover findings not directly comparable?",
+        "answer": "Their interventions differed.",
+        "options": [
+          "Their interventions differed.",
+          "All had identical populations.",
+          "The studies reported no outcomes."
+        ],
+        "why": "Different kinds of flexibility limited comparability."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did the student avoid doing?",
+        "answer": "Averaging incompatible results",
+        "options": [
+          "Averaging incompatible results",
+          "Discussing differing conditions",
+          "Examining research designs"
+        ],
+        "why": "An aggregate could misrepresent unlike interventions."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What additional limitation did she consider?",
+        "answer": "Differences between remaining employees and those who left",
+        "options": [
+          "Differences between remaining employees and those who left",
+          "Only whether studies had titles",
+          "Whether all authors agreed"
+        ],
+        "why": "Attrition might distort the results."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How did the author handle conflicting evidence?",
+        "answer": "Acknowledged it and narrowed her conclusion",
+        "options": [
+          "Acknowledged it and narrowed her conclusion",
+          "Ignored less favorable findings",
+          "Declared all research invalid"
+        ],
+        "why": "She limited the conclusion's scope."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What makes the revised review a synthesis?",
+        "answer": "It relates findings through themes and mechanisms.",
+        "options": [
+          "It relates findings through themes and mechanisms.",
+          "It contains a longer list of unrelated summaries.",
+          "It claims all studies reached one result."
+        ],
+        "why": "The revision analyzes relationships."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why would a single overall estimate be misleading?",
+        "answer": "Studies may measure distinct kinds of flexibility.",
+        "options": [
+          "Studies may measure distinct kinds of flexibility.",
+          "Every independent result is false.",
+          "Employee retention cannot be studied."
+        ],
+        "why": "Combining incompatible interventions could distort meaning."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What is the supervisor's view of coherent writing?",
+        "answer": "Coherence can encompass explicit disagreement.",
+        "options": [
+          "Coherence can encompass explicit disagreement.",
+          "Coherence requires identical results.",
+          "Coherence means excluding limitations."
+        ],
+        "why": "The supervisor distinguishes synthesis from forced agreement."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The revised review discussed autonomy and predictability.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "They were among its organizing mechanisms."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Every study used the same definition of flexibility.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "They studied different dimensions."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"synthesized\" mean?",
+        "answer": "Combined evidence into an integrated analysis",
+        "options": [
+          "Combined evidence into an integrated analysis",
+          "Copied individual summaries consecutively",
+          "Discarded conflicting research"
+        ],
+        "why": "The author related multiple findings."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"turnover\" mean here?",
+        "answer": "Employees leaving and being replaced",
+        "options": [
+          "Employees leaving and being replaced",
+          "Total company sales",
+          "Rotation of machinery"
+        ],
+        "why": "The passage concerns people leaving employment."
+      }
+    ]
+  },
+  "79": {
+    "passage": "A country had relied for decades on exports of a single agricultural commodity that generated a substantial share of foreign revenue. During periods of high international prices, government receipts increased and businesses expanded rapidly. However, a sustained price decline revealed how dependent the economy had become on conditions it could not control. Export revenue fell even though producers maintained similar output levels. The government faced pressure to reduce expenditure just as workers in affected industries were losing income. Policy advisers proposed promoting additional export sectors rather than attempting to predict commodity prices precisely. The strategy included improving transport infrastructure, supporting vocational training, and helping smaller businesses meet international quality standards. Some critics questioned whether these investments could compensate for lost revenue quickly enough. The advisers conceded that diversification was a gradual process, not an immediate substitute for established exports. They also cautioned against supporting new industries indefinitely without evaluating their commercial prospects. Over subsequent years, exports of processed foods and specialized services expanded, broadening the country's sources of foreign earnings. The original commodity remained economically important, but fluctuations in its price had a less dominant influence on national revenue. The example illustrated that diversification does not eliminate exposure to external shocks. Instead, it can reduce the concentration of risk when different activities respond differently to changing international conditions.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "What had dominated export earnings?",
+        "answer": "A single agricultural commodity",
+        "options": [
+          "A single agricultural commodity",
+          "A wide range of specialized services",
+          "Several equally important industries"
+        ],
+        "why": "Commodity exports generated much foreign revenue."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What happened during high-price periods?",
+        "answer": "Government receipts and businesses expanded.",
+        "options": [
+          "Government receipts and businesses expanded.",
+          "Output permanently fell.",
+          "Foreign earnings became irrelevant."
+        ],
+        "why": "Higher prices boosted income."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What triggered the difficulty?",
+        "answer": "A sustained international price decline",
+        "options": [
+          "A sustained international price decline",
+          "A permanent ban on exports",
+          "A complete collapse in production"
+        ],
+        "why": "The country could not control external prices."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why did revenue fall despite similar output?",
+        "answer": "The commodity's price had fallen.",
+        "options": [
+          "The commodity's price had fallen.",
+          "Producers earned more per item.",
+          "Processing costs had vanished."
+        ],
+        "why": "Similar volume at lower prices yielded less revenue."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What made the fiscal pressure particularly difficult?",
+        "answer": "Workers were losing income when public receipts fell.",
+        "options": [
+          "Workers were losing income when public receipts fell.",
+          "Every worker had received a salary increase.",
+          "All public expenditure had been eliminated."
+        ],
+        "why": "Revenue fell as income pressures intensified."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What strategy did advisers propose?",
+        "answer": "Broaden export sectors",
+        "options": [
+          "Broaden export sectors",
+          "Predict commodity prices with certainty",
+          "Suspend all trade"
+        ],
+        "why": "They recommended diversification."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Which measure supported the strategy?",
+        "answer": "Vocational training and international quality standards",
+        "options": [
+          "Vocational training and international quality standards",
+          "Exclusive production of the same commodity",
+          "Removal of transport infrastructure"
+        ],
+        "why": "The strategy included skills and infrastructure."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did critics question?",
+        "answer": "Whether benefits would arrive quickly enough",
+        "options": [
+          "Whether benefits would arrive quickly enough",
+          "Whether prices had ever changed",
+          "Whether diversification could occur gradually"
+        ],
+        "why": "They were concerned about timing."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What condition did advisers place on supporting new industries?",
+        "answer": "Evaluate their commercial prospects",
+        "options": [
+          "Evaluate their commercial prospects",
+          "Avoid assessing outcomes",
+          "Give permanent assistance regardless of viability"
+        ],
+        "why": "They opposed indefinite support without evaluation."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What reduced vulnerability over time?",
+        "answer": "More varied sources of foreign earnings",
+        "options": [
+          "More varied sources of foreign earnings",
+          "Complete abandonment of the commodity",
+          "Accurate prediction of all price changes"
+        ],
+        "why": "New exports reduced concentration."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why does diversification not eliminate every risk?",
+        "answer": "Multiple sectors can still face external shocks.",
+        "options": [
+          "Multiple sectors can still face external shocks.",
+          "All sectors must respond identically.",
+          "Diversification makes exports impossible."
+        ],
+        "why": "It reduces concentration rather than abolishing exposure."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Which statement fairly evaluates the strategy?",
+        "answer": "It can improve resilience but requires time and assessment.",
+        "options": [
+          "It can improve resilience but requires time and assessment.",
+          "It guarantees immediate replacement of any lost revenue.",
+          "It is unnecessary if output remains stable."
+        ],
+        "why": "The advisers explicitly recognized limitations."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The original commodity remained economically important.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "It retained significance after diversification."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Diversification was presented as an immediate replacement for existing exports.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "It was described as gradual."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"commodity\" mean here?",
+        "answer": "A basic product traded commercially",
+        "options": [
+          "A basic product traded commercially",
+          "A government financial statement",
+          "A specialized consulting service"
+        ],
+        "why": "The country exported an agricultural product."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"concentration of risk\" mean?",
+        "answer": "Dependence on a narrow set of exposures",
+        "options": [
+          "Dependence on a narrow set of exposures",
+          "A guarantee of stable income",
+          "Complete absence of external influences"
+        ],
+        "why": "One commodity dominated vulnerability."
+      }
+    ]
+  },
+  "80": {
+    "passage": "A behavioral research team investigated how unanimous group opinions influenced individual judgments. Participants first completed a series of visual comparison tasks privately. They then repeated similar tasks after hearing answers supposedly supplied by other participants. In one experimental condition, the group answers were deliberately unanimous and occasionally incorrect. In another, the answers varied. Participants were more likely to change their public responses when the displayed group opinion was unanimous. However, the researchers did not assume that changed responses necessarily indicated a genuine alteration of belief. Some individuals might have doubted their own perceptions, whereas others might have wanted to avoid appearing disagreeable. To distinguish these possibilities, a later task allowed participants to respond privately without further group information. Several returned to their original judgments, suggesting that their earlier agreement had been temporary or strategic. Others maintained their revised responses, although the reason for this persistence was not established. The researchers also asked participants how confident they felt, recognizing that self-reports have limitations. Their interpretation distinguished conformity in public behavior from internal acceptance of a belief. The study did not establish that all agreement is motivated by social pressure. Rather, it showed why observable agreement cannot automatically be treated as evidence of shared conviction. Understanding its causes requires attention to the circumstances in which judgments are expressed.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "What did the researchers investigate?",
+        "answer": "Group opinion's influence on individual judgments",
+        "options": [
+          "Group opinion's influence on individual judgments",
+          "How visual equipment is manufactured",
+          "Whether people can learn without testing"
+        ],
+        "why": "The study examined social influence."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How did participants respond initially?",
+        "answer": "Privately, without group opinions",
+        "options": [
+          "Privately, without group opinions",
+          "Only as a unanimous group",
+          "After discussing each answer publicly"
+        ],
+        "why": "The initial task established individual judgments."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What varied between experimental conditions?",
+        "answer": "Whether displayed answers were unanimous",
+        "options": [
+          "Whether displayed answers were unanimous",
+          "Whether visual tasks existed",
+          "Whether participants could see anything"
+        ],
+        "why": "Group answers were unanimous or varied."
+      },
+      {
+        "kind": "detail",
+        "prompt": "When were public answers more likely to change?",
+        "answer": "After unanimous group opinion",
+        "options": [
+          "After unanimous group opinion",
+          "Before hearing group information",
+          "When no group opinion existed"
+        ],
+        "why": "Unanimity increased response changes."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did agreement not necessarily demonstrate?",
+        "answer": "Genuine change of belief",
+        "options": [
+          "Genuine change of belief",
+          "Observable change of public answer",
+          "Exposure to group information"
+        ],
+        "why": "Public behavior and private beliefs can differ."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What two motives did researchers consider?",
+        "answer": "Doubt about perception and desire to avoid disagreement",
+        "options": [
+          "Doubt about perception and desire to avoid disagreement",
+          "Identical commitment to accuracy and no social concern",
+          "Only a desire to earn money"
+        ],
+        "why": "Both cognitive and social factors were plausible."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why introduce a later private task?",
+        "answer": "Help distinguish temporary agreement from internal acceptance",
+        "options": [
+          "Help distinguish temporary agreement from internal acceptance",
+          "Make all public answers disappear",
+          "Expose participants' identities"
+        ],
+        "why": "The private setting removed group pressure."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did several participants do privately?",
+        "answer": "Returned to original judgments",
+        "options": [
+          "Returned to original judgments",
+          "Maintained every changed response",
+          "Stopped making any judgments"
+        ],
+        "why": "Some earlier agreement was temporary."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What remained uncertain about persistent changed answers?",
+        "answer": "Why participants maintained them",
+        "options": [
+          "Why participants maintained them",
+          "Whether any participants maintained them",
+          "Whether visual tasks occurred"
+        ],
+        "why": "The reason for persistence was not established."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why collect confidence ratings cautiously?",
+        "answer": "Self-reports have limitations.",
+        "options": [
+          "Self-reports have limitations.",
+          "Confidence always proves truth.",
+          "Confidence has no possible relevance."
+        ],
+        "why": "Researchers acknowledged limits in subjective measures."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What inference is most warranted?",
+        "answer": "Public unanimity may conceal different private beliefs.",
+        "options": [
+          "Public unanimity may conceal different private beliefs.",
+          "Public unanimity proves identical beliefs.",
+          "Every public agreement must be insincere."
+        ],
+        "why": "The data support possible divergence."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What additional evidence could clarify motivations?",
+        "answer": "Responses across private and public contexts",
+        "options": [
+          "Responses across private and public contexts",
+          "Only the total number of public agreements",
+          "A louder presentation of group opinions"
+        ],
+        "why": "Contextual comparisons help distinguish mechanisms."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Some group answers were deliberately incorrect.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "The experiment included occasional incorrect answers."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The study demonstrated that all agreement results from social pressure.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "The authors rejected this universal conclusion."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"conformity\" mean?",
+        "answer": "Adjusting behavior to match group expectations",
+        "options": [
+          "Adjusting behavior to match group expectations",
+          "Expressing an entirely independent view",
+          "Repeating an experiment with no changes"
+        ],
+        "why": "The participants aligned public responses with the group."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"conviction\" mean here?",
+        "answer": "Firm personal belief",
+        "options": [
+          "Firm personal belief",
+          "A legal judgment",
+          "The visual appearance of a task"
+        ],
+        "why": "Shared conviction means genuine shared belief."
+      }
+    ]
+  },
+  "81": {
+    "passage": "The fictional story The Brass Key begins with an adult woman standing before a locked door in an abandoned family house. She has returned after years away, intending to sell the property. The opening scene focuses on the key in her hand, but it offers no explanation for her hesitation. The narrative then moves backward to describe an apparently ordinary summer from her childhood. Small details recur: the sound of rain on the roof, a missing notebook, and her brother's habit of hiding objects. These details initially appear incidental rather than crucial to the plot. Only near the end does the reader discover that the siblings once used the locked room as a private refuge. Their relationship deteriorated after a misunderstanding concerning the missing notebook. The room therefore represents not merely a physical location but a period of trust that the woman fears revisiting. When the narrative returns to the opening scene, her hesitation acquires a different meaning. The reader understands that selling the house involves confronting an unresolved relationship rather than simply disposing of property. The story does not explain whether the siblings will reconcile. Instead, the woman opens the door and finds the room almost empty. By delaying contextual information, the writer creates suspense while allowing familiar images to accumulate emotional significance. The structure encourages readers to reinterpret earlier scenes rather than merely discover what happens next.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "What does the opening scene depict?",
+        "answer": "A woman facing a locked door",
+        "options": [
+          "A woman facing a locked door",
+          "A child discovering a notebook",
+          "A family signing a contract"
+        ],
+        "why": "The adult woman hesitates at the door."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why has she returned to the house?",
+        "answer": "She intends to sell it.",
+        "options": [
+          "She intends to sell it.",
+          "She has decided to rent it to her brother.",
+          "She wants to rebuild it immediately."
+        ],
+        "why": "She returns to sell the property."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What crucial information is withheld initially?",
+        "answer": "The reason for her hesitation",
+        "options": [
+          "The reason for her hesitation",
+          "The existence of a key",
+          "Whether the house is abandoned"
+        ],
+        "why": "The scene offers no explanation of her hesitation."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How does the narrative move after the opening?",
+        "answer": "Back to a childhood summer",
+        "options": [
+          "Back to a childhood summer",
+          "Forward to the completed sale",
+          "To an unrelated character's adulthood"
+        ],
+        "why": "It uses a flashback."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Which recurring object becomes significant?",
+        "answer": "A missing notebook",
+        "options": [
+          "A missing notebook",
+          "A broken bicycle",
+          "A new automobile"
+        ],
+        "why": "The notebook was involved in a misunderstanding."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What was the locked room originally used for?",
+        "answer": "A private refuge shared by siblings",
+        "options": [
+          "A private refuge shared by siblings",
+          "A storage area for sale documents",
+          "A room for strangers"
+        ],
+        "why": "It represented an earlier shared refuge."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What damaged the siblings' relationship?",
+        "answer": "A misunderstanding about the notebook",
+        "options": [
+          "A misunderstanding about the notebook",
+          "An argument over the current sale",
+          "An unexplained missing key"
+        ],
+        "why": "The childhood misunderstanding harmed trust."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What does the room symbolize?",
+        "answer": "A lost period of trust",
+        "options": [
+          "A lost period of trust",
+          "Only the house's financial value",
+          "A completed reconciliation"
+        ],
+        "why": "Its meaning extends beyond location."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What remains unresolved at the ending?",
+        "answer": "Whether reconciliation will occur",
+        "options": [
+          "Whether reconciliation will occur",
+          "Whether the woman opens the door",
+          "Whether the room is empty"
+        ],
+        "why": "The future relationship remains uncertain."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How does the return to the opening change its meaning?",
+        "answer": "It reveals emotional stakes beneath an apparent property decision.",
+        "options": [
+          "It reveals emotional stakes beneath an apparent property decision.",
+          "It makes the initial key irrelevant.",
+          "It proves the woman never intended to sell."
+        ],
+        "why": "Earlier hesitation gains emotional context."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How is suspense principally created?",
+        "answer": "By delaying information explaining the scene",
+        "options": [
+          "By delaying information explaining the scene",
+          "By identifying every motive immediately",
+          "By describing unrelated physical danger"
+        ],
+        "why": "The delayed context gives rise to questions."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Which technique best characterizes the story?",
+        "answer": "Nonlinear narration that prompts reinterpretation",
+        "options": [
+          "Nonlinear narration that prompts reinterpretation",
+          "Chronological narration with no withheld information",
+          "A technical report arranged by topic"
+        ],
+        "why": "The flashback changes readers' understanding."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The opening explains exactly why the woman hesitates.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "That explanation comes later."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Familiar images gain significance as context is revealed.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "Details acquire new emotional meaning."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"incidental\" mean?",
+        "answer": "Seemingly minor or not central",
+        "options": [
+          "Seemingly minor or not central",
+          "Definitely essential from the outset",
+          "Entirely absent from the text"
+        ],
+        "why": "At first, the recurring details appear minor."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"reconcile\" mean in this passage?",
+        "answer": "Restore a damaged relationship",
+        "options": [
+          "Restore a damaged relationship",
+          "Calculate the price of the property",
+          "Dispose of a building"
+        ],
+        "why": "The ending leaves the siblings' future relationship open."
+      }
+    ]
+  },
+  "82": {
+    "passage": "A small electronics retailer received a consignment accompanied by an invoice that listed a higher quantity than had actually arrived. The purchasing officer drafted a formal complaint to the supplier, attaching the signed delivery record and a copy of the invoice. Rather than alleging deliberate dishonesty, she described the discrepancy precisely and requested clarification within three working days. She also stated that the disputed portion of the payment would be reviewed once the documentation had been reconciled. The supplier's account manager initially suspected an error in the retailer's stock system. However, she checked the warehouse dispatch records before responding and found that two cartons had not been loaded. Her reply acknowledged the discrepancy, apologized for the inconvenience, and promised a corrected invoice by Friday. It also explained that the missing items could be sent separately if the retailer confirmed that it still required them. The message avoided attributing blame to individuals before the internal investigation was complete. Nevertheless, it specified what action would be taken and when. The purchasing officer appreciated the distinction between an explanation and an excuse. She replied, confirming the revised quantity and requesting that any subsequent delivery be invoiced separately. The exchange demonstrates how formal correspondence can maintain a professional relationship without obscuring responsibilities. Precision, neutral language, verifiable evidence, and clear commitments enabled both parties to resolve the matter efficiently.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "What caused the complaint?",
+        "answer": "The invoice overstated delivered quantity.",
+        "options": [
+          "The invoice overstated delivered quantity.",
+          "Payment had been made twice.",
+          "The delivery contained more items than ordered."
+        ],
+        "why": "The invoice included items not received."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What evidence accompanied the complaint?",
+        "answer": "Delivery record and invoice",
+        "options": [
+          "Delivery record and invoice",
+          "A photograph unrelated to the order",
+          "A new product catalog"
+        ],
+        "why": "The officer attached relevant documentation."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did the officer avoid alleging?",
+        "answer": "Deliberate dishonesty",
+        "options": [
+          "Deliberate dishonesty",
+          "An inconsistency in quantity",
+          "That clarification was needed"
+        ],
+        "why": "She described the discrepancy neutrally."
+      },
+      {
+        "kind": "detail",
+        "prompt": "When did she request clarification?",
+        "answer": "Within three working days",
+        "options": [
+          "Within three working days",
+          "By the end of the year",
+          "Only after a further order"
+        ],
+        "why": "She specified a response interval."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did the account manager initially suspect?",
+        "answer": "A stock-system error at the retailer",
+        "options": [
+          "A stock-system error at the retailer",
+          "A mistake in every previous invoice",
+          "A stolen payment"
+        ],
+        "why": "She suspected the retailer's system."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did warehouse records reveal?",
+        "answer": "Two cartons had not been loaded.",
+        "options": [
+          "Two cartons had not been loaded.",
+          "The invoiced quantity was actually delivered.",
+          "The retailer had refused every carton."
+        ],
+        "why": "Records demonstrated a dispatch omission."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did the reply promise?",
+        "answer": "A corrected invoice by Friday",
+        "options": [
+          "A corrected invoice by Friday",
+          "Immediate dispatch without confirmation",
+          "A permanent discount on every purchase"
+        ],
+        "why": "It specified the correction and deadline."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What condition applied to sending missing items?",
+        "answer": "The retailer must confirm it still needed them.",
+        "options": [
+          "The retailer must confirm it still needed them.",
+          "The retailer must withdraw the complaint.",
+          "The investigation must blame an individual."
+        ],
+        "why": "A separate delivery depended on confirmation."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did the purchasing officer request subsequently?",
+        "answer": "Separate invoicing of any later delivery",
+        "options": [
+          "Separate invoicing of any later delivery",
+          "No invoice for any future delivery",
+          "Payment for the original incorrect quantity"
+        ],
+        "why": "She wanted clear billing for separate deliveries."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why was the supplier's reply more than an excuse?",
+        "answer": "It accepted the issue and specified corrective action.",
+        "options": [
+          "It accepted the issue and specified corrective action.",
+          "It assigned blame immediately without evidence.",
+          "It avoided making any commitment."
+        ],
+        "why": "Acknowledgment was paired with action and timing."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Which feature made the original complaint effective?",
+        "answer": "A specific, documented claim without premature accusation",
+        "options": [
+          "A specific, documented claim without premature accusation",
+          "Hostile language and generalized criticism",
+          "Withholding the relevant delivery record"
+        ],
+        "why": "Precision enabled investigation."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Which principle best captures the exchange?",
+        "answer": "Professional tone can coexist with clear accountability.",
+        "options": [
+          "Professional tone can coexist with clear accountability.",
+          "Politeness requires avoiding precise demands.",
+          "Clear responsibilities damage every supplier relationship."
+        ],
+        "why": "The correspondence maintained both clarity and rapport."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The supplier conclusively blamed an individual in its reply.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "It avoided attributing individual blame before investigation."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The purchasing officer wanted later deliveries invoiced separately.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "Her reply explicitly requested separate invoicing."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"discrepancy\" mean?",
+        "answer": "A difference between figures that should match",
+        "options": [
+          "A difference between figures that should match",
+          "An additional shipment agreed in advance",
+          "A formal expression of gratitude"
+        ],
+        "why": "The received and invoiced quantities differed."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"reconciled\" mean here?",
+        "answer": "Checked and brought into agreement",
+        "options": [
+          "Checked and brought into agreement",
+          "Destroyed to avoid future discussion",
+          "Accepted without comparison"
+        ],
+        "why": "The documentation needed to agree."
+      }
+    ]
+  },
+  "83": {
+    "passage": "A city newspaper published an editorial supporting a proposal to introduce a public bicycle-sharing network. The author argued that convenient short-distance transport could reduce dependence on private cars in congested central areas. Nevertheless, the editorial acknowledged that the scheme's financial viability depended on maintenance costs, demand, and the locations of docking stations. It cited an earlier municipal survey indicating substantial interest but warned that stated intentions do not always predict actual behavior. To address the objection that the network might disproportionately serve wealthier neighborhoods, the author recommended including less affluent districts in the pilot. She also suggested publishing utilization data and evaluating the scheme after one year. Her recommendation was narrower than the campaign's original demand for immediate citywide installation. Some supporters criticized the editorial for conceding too much uncertainty to opponents. The author argued that ignoring reasonable objections would weaken rather than strengthen the case. She explained the risks and proposed ways to examine them. This allowed her to defend initial investment without claiming that every outcome was predictable. The editorial distinguished its underlying commitment to more accessible transport from confidence in a particular implementation. Readers were invited to support a limited, evaluable proposal. The argument's credibility derived not from claiming certainty, but from acknowledging limitations while showing how the reform could be tested and improved.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "What reform did the editorial support?",
+        "answer": "A public bicycle-sharing network",
+        "options": [
+          "A public bicycle-sharing network",
+          "Closing all public transport",
+          "Citywide private parking expansion"
+        ],
+        "why": "It supported shared bicycles."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What benefit did the author propose?",
+        "answer": "Less reliance on cars for short journeys",
+        "options": [
+          "Less reliance on cars for short journeys",
+          "A guaranteed end to congestion",
+          "More dependence on private vehicles"
+        ],
+        "why": "Convenient alternative transport might reduce car use."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Which uncertainty did she concede?",
+        "answer": "The scheme's financial viability",
+        "options": [
+          "The scheme's financial viability",
+          "Whether the city had roads",
+          "Whether short journeys existed"
+        ],
+        "why": "Maintenance and demand affected costs."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why interpret the survey cautiously?",
+        "answer": "Stated intentions may differ from actual behavior.",
+        "options": [
+          "Stated intentions may differ from actual behavior.",
+          "Every respondent had used the new system.",
+          "Surveys cannot measure any attitudes."
+        ],
+        "why": "Interest does not guarantee use."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What equity objection was addressed?",
+        "answer": "Wealthier neighborhoods might benefit disproportionately.",
+        "options": [
+          "Wealthier neighborhoods might benefit disproportionately.",
+          "The network would necessarily serve every district equally.",
+          "No low-income residents used transport."
+        ],
+        "why": "The editorial recognized geographic inequality."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How did the author address this objection?",
+        "answer": "Include less affluent districts in the pilot.",
+        "options": [
+          "Include less affluent districts in the pilot.",
+          "Remove those districts from consideration.",
+          "Assume demand would be identical."
+        ],
+        "why": "She proposed wider test locations."
+      },
+      {
+        "kind": "detail",
+        "prompt": "When would the scheme be evaluated?",
+        "answer": "After one year",
+        "options": [
+          "After one year",
+          "Before any pilot began",
+          "After an indefinite period"
+        ],
+        "why": "The author gave a one-year evaluation point."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How did her recommendation differ from the campaign's demand?",
+        "answer": "It supported a limited pilot rather than immediate citywide installation.",
+        "options": [
+          "It supported a limited pilot rather than immediate citywide installation.",
+          "It rejected bicycle-sharing completely.",
+          "It promised a larger immediate rollout."
+        ],
+        "why": "Her proposal was narrower."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why did some supporters criticize her?",
+        "answer": "They thought she conceded too much uncertainty.",
+        "options": [
+          "They thought she conceded too much uncertainty.",
+          "She had provided no supporting argument.",
+          "She demanded private car ownership."
+        ],
+        "why": "They objected to her concessions."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What increased the argument's credibility?",
+        "answer": "Acknowledgment of objections plus a testable proposal",
+        "options": [
+          "Acknowledgment of objections plus a testable proposal",
+          "Claims that costs were guaranteed",
+          "Exclusive reliance on favorable survey responses"
+        ],
+        "why": "The author addressed limitations constructively."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What distinction is important to her position?",
+        "answer": "Commitment to a goal versus confidence in a specific mechanism",
+        "options": [
+          "Commitment to a goal versus confidence in a specific mechanism",
+          "Survey results versus completely irrelevant topics",
+          "Private transport versus every public vehicle"
+        ],
+        "why": "She supported accessibility without claiming one design was certain."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Which sentence best describes her persuasive strategy?",
+        "answer": "Qualify the claim and address concerns through evaluation.",
+        "options": [
+          "Qualify the claim and address concerns through evaluation.",
+          "Eliminate opposing evidence from consideration.",
+          "Repeat the initial campaign demand unchanged."
+        ],
+        "why": "She advocated cautiously while proposing a practical test."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The author treated survey interest as a guarantee of sustained use.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "She warned about intentions and behavior."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The author favored publishing utilization data.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "Transparency was part of the recommendation."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"viability\" mean?",
+        "answer": "Ability to remain workable over time",
+        "options": [
+          "Ability to remain workable over time",
+          "Popularity at one meeting",
+          "A certainty of profit"
+        ],
+        "why": "It concerns whether the scheme can function financially."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"conceded\" mean?",
+        "answer": "Acknowledged a point that limits one's own position",
+        "options": [
+          "Acknowledged a point that limits one's own position",
+          "Denied the existence of opposing arguments",
+          "Promised a specific return"
+        ],
+        "why": "The author admitted uncertainty."
+      }
+    ]
+  },
+  "84": {
+    "passage": "A graduate student was preparing a report about urban development and the availability of affordable housing. Her first draft contained relevant evidence but required readers to infer the logical relationship between consecutive sentences. Several paragraphs repeated the same description of increasing demand rather than developing its implications. A peer reviewer suggested revising the structure before correcting individual grammatical errors. The student identified the central claim of each paragraph and examined whether every sentence contributed to it. She replaced unnecessarily repeated noun phrases with clear references, taking care that pronouns had identifiable antecedents. She also introduced connectors distinguishing causes, consequences, contrasts, and qualifications. In one passage, she replaced a vague expression of contrast with a concessive clause acknowledging a limitation. This allowed her to preserve a counterpoint without undermining the paragraph's principal claim. Elsewhere, she divided an overloaded sentence into two sentences linked by an explicit reference to the previous finding. The revised report retained its factual detail while becoming considerably easier to follow. However, her reviewer warned that adding connectors indiscriminately could make weak reasoning appear superficially coherent. A connector must express an actual relationship between ideas rather than manufacture one. The student therefore checked whether each revised transition matched the evidence and argument. She learned that grammatical sophistication involves selecting structures that clarify meaning, not merely producing longer sentences or more elaborate expressions.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "What was the report about?",
+        "answer": "Urban development and affordable housing",
+        "options": [
+          "Urban development and affordable housing",
+          "Rural farming methods",
+          "Language acquisition in children"
+        ],
+        "why": "It concerned urban housing."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What difficulty did readers face initially?",
+        "answer": "Logical connections were left implicit.",
+        "options": [
+          "Logical connections were left implicit.",
+          "There was no relevant evidence.",
+          "Every paragraph contained an identical conclusion."
+        ],
+        "why": "Readers had to infer relationships."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did several paragraphs repeat?",
+        "answer": "Descriptions of increasing demand",
+        "options": [
+          "Descriptions of increasing demand",
+          "Different interpretations of costs",
+          "Every supporting source"
+        ],
+        "why": "They repeated demand without developing implications."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did the peer reviewer prioritize?",
+        "answer": "Structure before individual grammar corrections",
+        "options": [
+          "Structure before individual grammar corrections",
+          "More complicated vocabulary before organization",
+          "Removing all evidence"
+        ],
+        "why": "The reviewer suggested structural revision first."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How did the student evaluate each sentence?",
+        "answer": "Checked its contribution to the paragraph claim",
+        "options": [
+          "Checked its contribution to the paragraph claim",
+          "Counted only syllables",
+          "Replaced it irrespective of meaning"
+        ],
+        "why": "Each paragraph's purpose guided revision."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What precaution did she take with pronouns?",
+        "answer": "Ensure identifiable antecedents",
+        "options": [
+          "Ensure identifiable antecedents",
+          "Use pronouns without references",
+          "Avoid every pronoun"
+        ],
+        "why": "References needed to remain clear."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What relationships did connectors express?",
+        "answer": "Causes, consequences, contrasts, and qualifications",
+        "options": [
+          "Causes, consequences, contrasts, and qualifications",
+          "Only chronological order",
+          "Only unrelated examples"
+        ],
+        "why": "Connectors clarified different logical functions."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did the concessive clause enable?",
+        "answer": "Acknowledge a limitation while preserving the main claim",
+        "options": [
+          "Acknowledge a limitation while preserving the main claim",
+          "Remove a counterpoint completely",
+          "Present an unsupported causal claim"
+        ],
+        "why": "It integrated a qualification."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How did she improve an overloaded sentence?",
+        "answer": "Divided it and linked the two sentences clearly",
+        "options": [
+          "Divided it and linked the two sentences clearly",
+          "Added further unrelated details",
+          "Removed the underlying finding"
+        ],
+        "why": "She retained information through explicit reference."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did the reviewer caution against?",
+        "answer": "Connectors suggesting relationships that do not exist",
+        "options": [
+          "Connectors suggesting relationships that do not exist",
+          "Acknowledging limitations",
+          "Writing two connected sentences"
+        ],
+        "why": "Surface cohesion can mask weak reasoning."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What actually improved cohesion?",
+        "answer": "Clear references and meaningful transitions",
+        "options": [
+          "Clear references and meaningful transitions",
+          "Repeated phrases and longer sentences",
+          "Grammatical complexity without purpose"
+        ],
+        "why": "Revisions made relationships explicit."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Which conclusion follows?",
+        "answer": "Grammatical sophistication should serve meaning.",
+        "options": [
+          "Grammatical sophistication should serve meaning.",
+          "Longer sentences are invariably superior.",
+          "Connectors alone establish logical validity."
+        ],
+        "why": "Structures should clarify genuine relationships."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The revised report preserved factual detail.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "Clarity improved without losing information."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The reviewer recommended adding connectors regardless of meaning.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "Connectors had to reflect actual relationships."
+      },
+      {
+        "kind": "word",
+        "prompt": "What is an \"antecedent\"?",
+        "answer": "The word or phrase a pronoun refers to",
+        "options": [
+          "The word or phrase a pronoun refers to",
+          "A word that always follows a pronoun",
+          "A connector that indicates contrast"
+        ],
+        "why": "The student ensured clear pronoun references."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"concessive\" mean here?",
+        "answer": "Acknowledging a point despite a contrasting main claim",
+        "options": [
+          "Acknowledging a point despite a contrasting main claim",
+          "Expressing only an unconditional cause",
+          "Repeating an identical conclusion"
+        ],
+        "why": "The clause admitted a limitation while retaining the argument."
+      }
+    ]
+  },
+  "85": {
+    "passage": "At a university debate, one speaker proposed that all organizations become more productive when employees work entirely from home. She cited several studies concerning employees whose duties could be completed independently using digital tools. Her opponent presented a documented example of a team whose work depended on shared physical equipment. In this setting, exclusive remote work had created significant delays and coordination difficulties. The example challenged the word all, which made the original proposition universal. The opponent did not claim that remote work was generally ineffective, nor did he question the validity of every cited study. Instead, he showed that the evidence did not warrant a conclusion applying to every organization. The first speaker acknowledged the counterexample and narrowed her proposition to roles that could be performed independently with suitable infrastructure. This adjustment encouraged a more substantive discussion of the conditions under which remote arrangements were beneficial. Other participants raised questions about how productivity should be measured and whether short-term improvements persisted over time. The debate moderator praised the speakers for distinguishing a logical challenge from a personal attack. She noted that a single genuine exception can undermine a universal assertion without establishing the opposite universal assertion. The exchange demonstrated how revising a claim in response to evidence can strengthen an argument. Intellectual flexibility need not be interpreted as defeat.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "What was the original claim?",
+        "answer": "All organizations become more productive with fully remote work.",
+        "options": [
+          "All organizations become more productive with fully remote work.",
+          "Some independent roles may benefit from remote work.",
+          "Remote work never improves productivity."
+        ],
+        "why": "The first claim was universal."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What type of employees featured in supporting studies?",
+        "answer": "Employees working independently with digital tools",
+        "options": [
+          "Employees working independently with digital tools",
+          "Employees requiring physical equipment exclusively",
+          "Employees who could not work remotely"
+        ],
+        "why": "The evidence concerned particular roles."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What counterexample was presented?",
+        "answer": "A team requiring shared physical equipment",
+        "options": [
+          "A team requiring shared physical equipment",
+          "An unrelated decline in sales",
+          "A company whose every task was independent"
+        ],
+        "why": "The example showed difficulties with remote work."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What word made the claim vulnerable to a single exception?",
+        "answer": "All",
+        "options": [
+          "All",
+          "More",
+          "Productive"
+        ],
+        "why": "The universal quantifier all requires every case."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did the opponent avoid claiming?",
+        "answer": "That remote work was generally ineffective",
+        "options": [
+          "That remote work was generally ineffective",
+          "That the original claim was universal",
+          "That at least one exception existed"
+        ],
+        "why": "He did not assert the opposite generalization."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why was the claim narrowed?",
+        "answer": "A documented exception challenged its universality.",
+        "options": [
+          "A documented exception challenged its universality.",
+          "Every supporting study was disproven.",
+          "No organizations could work remotely."
+        ],
+        "why": "The original scope exceeded evidence."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What revised scope did the speaker adopt?",
+        "answer": "Independent roles with suitable infrastructure",
+        "options": [
+          "Independent roles with suitable infrastructure",
+          "All physical-equipment roles",
+          "Only organizations that had no employees"
+        ],
+        "why": "She qualified the relevant conditions."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What further question did participants raise?",
+        "answer": "Whether gains persisted over time",
+        "options": [
+          "Whether gains persisted over time",
+          "Whether the speakers had computers",
+          "Whether the moderator approved every example"
+        ],
+        "why": "They questioned measurement and persistence."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What distinction did the moderator praise?",
+        "answer": "Logical challenge versus personal attack",
+        "options": [
+          "Logical challenge versus personal attack",
+          "Strong emotions versus accurate dates",
+          "Universal claims versus unrelated opinions"
+        ],
+        "why": "The exchange focused on the proposition."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What does one valid counterexample establish?",
+        "answer": "The universal claim has at least one exception.",
+        "options": [
+          "The universal claim has at least one exception.",
+          "The opposite universal claim is true.",
+          "All supporting evidence is invalid."
+        ],
+        "why": "It refutes universality, not every favorable case."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why might the revised claim be stronger?",
+        "answer": "Its scope is more consistent with evidence.",
+        "options": [
+          "Its scope is more consistent with evidence.",
+          "It is more absolute.",
+          "It cannot be subjected to evaluation."
+        ],
+        "why": "Qualification improves defensibility."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What attitude toward debate does the passage endorse?",
+        "answer": "Revise claims when evidence warrants it.",
+        "options": [
+          "Revise claims when evidence warrants it.",
+          "Never acknowledge a counterexample.",
+          "Interpret every revision as defeat."
+        ],
+        "why": "The final lines support intellectual flexibility."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The opponent argued that remote work never improves productivity.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "He explicitly avoided that opposite assertion."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The revised debate considered conditions of effectiveness.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "Narrowing the claim opened discussion of conditions."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"warrant\" mean here?",
+        "answer": "Justify or provide sufficient basis for",
+        "options": [
+          "Justify or provide sufficient basis for",
+          "Require a formal signature",
+          "Prevent any conclusion"
+        ],
+        "why": "The evidence did not justify universality."
+      },
+      {
+        "kind": "word",
+        "prompt": "What is a \"counterexample\"?",
+        "answer": "An instance contradicting a general assertion",
+        "options": [
+          "An instance contradicting a general assertion",
+          "A repetition of supporting evidence",
+          "A personal criticism of the speaker"
+        ],
+        "why": "The example challenges the claim applying to all."
+      }
+    ]
+  },
+  "86": {
+    "passage": "A research committee was reviewing a proposal to evaluate a new educational service using student performance records. The project's designers argued that analyzing existing data could identify students who might benefit from additional support. They also proposed publishing findings that could assist other institutions. However, the committee discovered that the original records had been collected for routine educational administration, not the proposed research. Students had not been informed that their information might be used for this new purpose. The designers emphasized the potential public benefit and suggested removing names from the dataset. The committee acknowledged these benefits but considered whether removing direct identifiers was sufficient to respect participants' autonomy. Detailed combinations of characteristics might still allow individuals to be recognized within small groups. Moreover, students could reasonably have different preferences about participation even if the research had minimal practical risk. The committee requested a revised procedure explaining the purpose of the study, offering meaningful choice, and limiting the information collected. It also asked the researchers to describe how access would be controlled and results presented without exposing individuals. The designers argued that these safeguards could make the study more difficult to conduct. The committee recognized the additional effort but maintained that the end did not automatically justify the means. Its decision showed that beneficial objectives must be pursued through procedures that respect affected individuals.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "What data did the proposed study use?",
+        "answer": "Student performance records",
+        "options": [
+          "Student performance records",
+          "Public weather records",
+          "Anonymous transport counts"
+        ],
+        "why": "It proposed using educational records."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What potential benefit did designers identify?",
+        "answer": "Identifying students who might need support",
+        "options": [
+          "Identifying students who might need support",
+          "Eliminating every student record",
+          "Publishing individual students' names"
+        ],
+        "why": "Analysis could inform educational support."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why were the records originally collected?",
+        "answer": "Routine educational administration",
+        "options": [
+          "Routine educational administration",
+          "For this exact proposed study",
+          "For a voluntary public exhibition"
+        ],
+        "why": "The original purpose was administration."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What information had students not received?",
+        "answer": "That their data might be used for the new research",
+        "options": [
+          "That their data might be used for the new research",
+          "Their school results",
+          "That their records existed"
+        ],
+        "why": "The research purpose had not been communicated."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What initial safeguard did designers suggest?",
+        "answer": "Remove names from the dataset",
+        "options": [
+          "Remove names from the dataset",
+          "Publish every individual record",
+          "Collect more identifying details"
+        ],
+        "why": "They suggested removing direct identifiers."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why might that safeguard be insufficient?",
+        "answer": "Combined characteristics could still reveal identities.",
+        "options": [
+          "Combined characteristics could still reveal identities.",
+          "Removing names prevents every form of analysis.",
+          "Every student had requested publication."
+        ],
+        "why": "Small-group details can permit recognition."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What value did the committee emphasize?",
+        "answer": "Individual autonomy",
+        "options": [
+          "Individual autonomy",
+          "Maximum collection of information",
+          "Administrative convenience alone"
+        ],
+        "why": "Students' ability to choose mattered."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did the revised procedure need to offer?",
+        "answer": "Meaningful choice and purpose information",
+        "options": [
+          "Meaningful choice and purpose information",
+          "Automatic compulsory participation",
+          "Public access to all records"
+        ],
+        "why": "The committee required an informed process."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What other issue did the committee request details on?",
+        "answer": "Access controls and safe presentation",
+        "options": [
+          "Access controls and safe presentation",
+          "Researchers' personal preferences",
+          "A guarantee of favorable results"
+        ],
+        "why": "It wanted safeguards around use and disclosure."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why were beneficial aims not sufficient?",
+        "answer": "They did not settle how individuals ought to be treated.",
+        "options": [
+          "They did not settle how individuals ought to be treated.",
+          "Research was necessarily harmful.",
+          "Benefits cannot be considered in ethics."
+        ],
+        "why": "The committee considered both goals and procedures."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What does the committee's response imply about difficulty?",
+        "answer": "Additional effort may be justified to respect people.",
+        "options": [
+          "Additional effort may be justified to respect people.",
+          "Convenience always outweighs autonomy.",
+          "Procedural safeguards must make research impossible."
+        ],
+        "why": "The committee acknowledged burdens while retaining safeguards."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Which ethical principle best reflects its decision?",
+        "answer": "Pursue benefits through processes respecting affected people.",
+        "options": [
+          "Pursue benefits through processes respecting affected people.",
+          "Accept any method if the intended outcome is good.",
+          "Reject all research involving students."
+        ],
+        "why": "The objective did not automatically justify the means."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The committee considered removing names potentially insufficient.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "Other characteristics might reveal identity."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The committee rejected the educational objective itself.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "It requested a revised process, not abandonment of the goal."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"autonomy\" mean?",
+        "answer": "Ability to make one's own informed choices",
+        "options": [
+          "Ability to make one's own informed choices",
+          "Authority automatically held over another person",
+          "Concealment of all research information"
+        ],
+        "why": "The committee sought to respect individual choices."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"safeguards\" mean?",
+        "answer": "Measures that protect against harm or misuse",
+        "options": [
+          "Measures that protect against harm or misuse",
+          "Research findings with guaranteed benefits",
+          "Unrelated administrative documents"
+        ],
+        "why": "The revised process included protective measures."
+      }
+    ]
+  },
+  "87": {
+    "passage": "An engineering team developed a prototype intended to recover waste heat from industrial machinery. Initial laboratory tests indicated that the device could transfer heat efficiently under carefully controlled conditions. Encouraged by these findings, the team arranged a pilot installation in a manufacturing workshop. The prototype initially performed as expected, but efficiency declined when it operated continuously under heavier workloads. Engineers discovered that small variations in temperature caused components to expand unevenly over extended periods. The laboratory tests had not been long enough to reveal this pattern. One investor interpreted the failure as evidence that the underlying concept was commercially unviable. The engineers argued that the pilot had exposed a design limitation rather than conclusively disproving the principle. They replaced several components with materials better suited to fluctuating temperatures and introduced a monitoring system. The revised design underwent extended testing before another installation was attempted. Its performance improved, but the team also recognized that maintenance requirements could affect the device's economic value. Engineers therefore assessed reliability and servicing costs alongside thermal efficiency. They postponed commercial deployment until these factors had been investigated adequately. The project demonstrated that a successful laboratory result is not synonymous with readiness for widespread use. Innovation entails translating a promising principle into a robust system that can function under varied real-world conditions. Failure at an intermediate stage can provide valuable information about what that translation requires.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "What was the prototype intended to recover?",
+        "answer": "Waste heat from industrial machinery",
+        "options": [
+          "Waste heat from industrial machinery",
+          "Unused electricity from households",
+          "Water from agricultural soil"
+        ],
+        "why": "It transferred waste heat."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Where did the first tests take place?",
+        "answer": "Under controlled laboratory conditions",
+        "options": [
+          "Under controlled laboratory conditions",
+          "In numerous factories simultaneously",
+          "In outdoor weather stations"
+        ],
+        "why": "Laboratory conditions were controlled."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What prompted the workshop pilot?",
+        "answer": "Encouraging initial findings",
+        "options": [
+          "Encouraging initial findings",
+          "A complete failure in every laboratory test",
+          "A demand to eliminate testing"
+        ],
+        "why": "Promising performance justified a limited installation."
+      },
+      {
+        "kind": "detail",
+        "prompt": "When did efficiency decline?",
+        "answer": "During continuous operation at heavier workloads",
+        "options": [
+          "During continuous operation at heavier workloads",
+          "Before the device had ever operated",
+          "Only during brief laboratory tests"
+        ],
+        "why": "Extended heavier use exposed the problem."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What caused the newly identified difficulty?",
+        "answer": "Uneven expansion of components at variable temperatures",
+        "options": [
+          "Uneven expansion of components at variable temperatures",
+          "An immediate loss of every heat source",
+          "The workshop's lighting requirements"
+        ],
+        "why": "Temperature changes caused expansion differences."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why had earlier tests missed the pattern?",
+        "answer": "They were not sufficiently long.",
+        "options": [
+          "They were not sufficiently long.",
+          "They measured production volume only.",
+          "They lacked any prototype."
+        ],
+        "why": "The pattern emerged over time."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How did the investor interpret the failure?",
+        "answer": "The underlying concept might be commercially unviable.",
+        "options": [
+          "The underlying concept might be commercially unviable.",
+          "The device was already ready for sale.",
+          "The team had proven every design decision."
+        ],
+        "why": "The investor questioned the concept's viability."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How did the engineers respond?",
+        "answer": "Distinguished a design limitation from failure of the principle",
+        "options": [
+          "Distinguished a design limitation from failure of the principle",
+          "Accepted that further tests were useless",
+          "Ignored the observed temperature variation"
+        ],
+        "why": "They treated the result as a design problem."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why was the design revised?",
+        "answer": "To withstand fluctuating temperatures and sustained workloads",
+        "options": [
+          "To withstand fluctuating temperatures and sustained workloads",
+          "To remove evidence of the failure",
+          "To claim unchanged laboratory results"
+        ],
+        "why": "Material changes addressed real-use limitations."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What additional factors did engineers examine?",
+        "answer": "Reliability and servicing costs",
+        "options": [
+          "Reliability and servicing costs",
+          "Marketing language alone",
+          "The number of laboratory windows"
+        ],
+        "why": "Commercial usefulness involves more than efficiency."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why postpone deployment despite improved efficiency?",
+        "answer": "Other operational and economic uncertainties remained.",
+        "options": [
+          "Other operational and economic uncertainties remained.",
+          "The concept was definitively disproven.",
+          "Laboratory tests no longer mattered."
+        ],
+        "why": "Maintenance and reliability still needed assessment."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Which conclusion best reflects the project?",
+        "answer": "Real-world performance requires validation beyond initial demonstrations.",
+        "options": [
+          "Real-world performance requires validation beyond initial demonstrations.",
+          "A successful laboratory test guarantees commercial readiness.",
+          "A pilot failure always disproves an underlying principle."
+        ],
+        "why": "The passage emphasizes translation and verification."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The engineers assessed maintenance requirements.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "They considered servicing costs and reliability."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The revised design was deployed commercially without additional testing.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "Extended testing preceded another installation."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"deployment\" mean here?",
+        "answer": "Putting a technology into practical use",
+        "options": [
+          "Putting a technology into practical use",
+          "Removing all equipment from a laboratory",
+          "Writing a theoretical description"
+        ],
+        "why": "Commercial deployment means practical rollout."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"robust\" mean?",
+        "answer": "Able to function reliably despite changing conditions",
+        "options": [
+          "Able to function reliably despite changing conditions",
+          "Optimized only for one ideal situation",
+          "Expensive regardless of performance"
+        ],
+        "why": "The goal was reliability in varied conditions."
+      }
+    ]
+  },
+  "88": {
+    "passage": "A diaspora community had organized an annual spring festival for several decades after its members settled in a new country. In its earlier form, the celebration closely resembled gatherings remembered from the community's region of origin. Older organizers regarded the traditional songs, shared meal, and opening ceremony as essential elements of continuity. Younger participants valued these practices but worried that newcomers and children born abroad struggled to understand their significance. They proposed adding bilingual explanations, collaborative workshops, and recordings of elders describing their memories. Some older members feared that these additions would transform the festival into a performance rather than a meaningful community gathering. The organizers therefore discussed which elements represented the festival's core identity and which arrangements could change without undermining it. They retained the opening ceremony and shared meal while inviting younger members to coordinate new participatory activities. Children interviewed relatives about the festival and created displays connecting family stories with traditional symbols. Attendance increased among families who had previously felt uncertain about participating. Nevertheless, the organizers recognized that participation numbers alone could not measure the cultural significance of the event. They continued gathering perspectives across generations. The experience suggested that cultural continuity does not necessarily depend on reproducing every historical arrangement unchanged. Adaptation can sustain a tradition when it enables members to understand, practice, and transmit its central meanings.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "Who organized the festival?",
+        "answer": "A diaspora community",
+        "options": [
+          "A diaspora community",
+          "A group of temporary tourists",
+          "A national sports association"
+        ],
+        "why": "A settled community continued its celebration abroad."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did the earlier festival resemble?",
+        "answer": "Gatherings in the region of origin",
+        "options": [
+          "Gatherings in the region of origin",
+          "An unrelated commercial exhibition",
+          "A modern sports tournament"
+        ],
+        "why": "It closely followed remembered celebrations."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Which practices did older organizers value?",
+        "answer": "Songs, a shared meal, and opening ceremony",
+        "options": [
+          "Songs, a shared meal, and opening ceremony",
+          "Only attendance statistics",
+          "New online advertisements"
+        ],
+        "why": "These represented continuity."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What concerned younger participants?",
+        "answer": "Some people struggled to understand the traditions' meaning.",
+        "options": [
+          "Some people struggled to understand the traditions' meaning.",
+          "Every child rejected cultural participation.",
+          "All elders wished to cancel the festival."
+        ],
+        "why": "They worried about understanding and inclusion."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What additions did younger members propose?",
+        "answer": "Bilingual explanations and workshops",
+        "options": [
+          "Bilingual explanations and workshops",
+          "Eliminating every traditional practice",
+          "Replacing the gathering with an advertisement"
+        ],
+        "why": "Their proposal supported participation and understanding."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did some older members fear?",
+        "answer": "The festival could become a performance instead of meaningful gathering.",
+        "options": [
+          "The festival could become a performance instead of meaningful gathering.",
+          "No child would ever hear traditional songs.",
+          "The community would immediately relocate."
+        ],
+        "why": "They worried about preserving significance."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How did organizers approach this disagreement?",
+        "answer": "Distinguished core practices from adaptable arrangements",
+        "options": [
+          "Distinguished core practices from adaptable arrangements",
+          "Allowed one age group to decide alone",
+          "Rejected all changes without discussion"
+        ],
+        "why": "They identified what mattered most."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did the community retain?",
+        "answer": "The opening ceremony and shared meal",
+        "options": [
+          "The opening ceremony and shared meal",
+          "Every historical arrangement unchanged",
+          "Only the new workshops"
+        ],
+        "why": "The central rituals remained."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did children contribute?",
+        "answer": "Displays connecting family memories to cultural symbols",
+        "options": [
+          "Displays connecting family memories to cultural symbols",
+          "A decision to cancel the opening ceremony",
+          "A survey excluding family stories"
+        ],
+        "why": "Their interviews connected generations."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why were attendance figures insufficient?",
+        "answer": "Participation counts do not fully capture cultural significance.",
+        "options": [
+          "Participation counts do not fully capture cultural significance.",
+          "Attendance had not increased.",
+          "Numbers could not be collected."
+        ],
+        "why": "Meaning and lived experience require broader assessment."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How did adaptation support continuity?",
+        "answer": "It helped members understand and transmit central meanings.",
+        "options": [
+          "It helped members understand and transmit central meanings.",
+          "It removed every connection to the past.",
+          "It made the original rituals irrelevant."
+        ],
+        "why": "Inclusion can strengthen meaningful transmission."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Which interpretation best reflects the passage?",
+        "answer": "Tradition can remain meaningful while some practices evolve.",
+        "options": [
+          "Tradition can remain meaningful while some practices evolve.",
+          "Authenticity demands every practice remain unchanged.",
+          "Cultural preservation requires eliminating older perspectives."
+        ],
+        "why": "The community balanced continuity and adaptation."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The organizers consulted perspectives across generations.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "They continued collecting viewpoints."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The festival abandoned its core rituals to attract more participants.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "It retained the ceremony and meal."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"diaspora\" mean?",
+        "answer": "A community living away from its region of origin",
+        "options": [
+          "A community living away from its region of origin",
+          "A group attending a single festival for the first time",
+          "A historical ritual performed in isolation"
+        ],
+        "why": "The community settled in another country."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"transmit\" mean here?",
+        "answer": "Pass knowledge or traditions to others",
+        "options": [
+          "Pass knowledge or traditions to others",
+          "Send only an electronic signal",
+          "Replace a cultural belief with an unrelated one"
+        ],
+        "why": "It refers to sharing traditions across generations."
+      }
+    ]
+  },
+  "89": {
+    "passage": "A photograph circulated widely online alongside a caption claiming that it depicted a recent demonstration in a European city. The image showed a large crowd, but the caption offered no source or date. Several users shared it because it seemed to confirm their expectations about a current political dispute. A journalist investigating the claim examined earlier online appearances of the photograph. She located a higher-resolution version in the archive of a local news organization, published several years before the alleged event. Its original caption identified a cultural festival held in a different city. The journalist compared distinctive features of the buildings and street signs to confirm that both images depicted the same location. The photograph itself had not been digitally altered; the misleading element was the context assigned to it. Her newsroom published a correction displaying the accurate date and explaining how the original source had been identified. It avoided repeating the false claim without qualification, since repetition could reinforce the misleading association. Some readers asked whether an authentic photograph should be considered misinformation. The journalist explained that authenticity of an image and accuracy of a claim made about it are separate questions. The example illustrated why assessing visual evidence requires examining its provenance and context, not merely determining whether the pixels have been manipulated.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "What did the misleading caption claim?",
+        "answer": "A recent demonstration in a European city",
+        "options": [
+          "A recent demonstration in a European city",
+          "A accurately dated cultural festival",
+          "An image created by an artist"
+        ],
+        "why": "It presented the crowd as a recent demonstration."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why did some users share the image?",
+        "answer": "It confirmed their expectations about a dispute.",
+        "options": [
+          "It confirmed their expectations about a dispute.",
+          "They first verified the full original archive.",
+          "They recognized it as a different festival."
+        ],
+        "why": "Expectations encouraged sharing."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What information was absent from the caption?",
+        "answer": "A source and date",
+        "options": [
+          "A source and date",
+          "The existence of a crowd",
+          "The fact that it was a photograph"
+        ],
+        "why": "The caption contained neither provenance nor date."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did the journalist search?",
+        "answer": "Earlier appearances of the photograph",
+        "options": [
+          "Earlier appearances of the photograph",
+          "Only comments supporting the new caption",
+          "Unrelated images of demonstrations"
+        ],
+        "why": "She traced the photograph backward."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did the original archive show?",
+        "answer": "A cultural festival years earlier in another city",
+        "options": [
+          "A cultural festival years earlier in another city",
+          "The same recent demonstration",
+          "An image never published before"
+        ],
+        "why": "The archived context contradicted the caption."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How did she check that the locations matched?",
+        "answer": "Compared buildings and street signs",
+        "options": [
+          "Compared buildings and street signs",
+          "Trusted the viral poster's opinion",
+          "Viewed only the newest caption"
+        ],
+        "why": "Visible features corroborated the source match."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Was the photograph itself altered?",
+        "answer": "No; the attached context was misleading.",
+        "options": [
+          "No; the attached context was misleading.",
+          "Yes; the crowd had been digitally invented.",
+          "Yes; the original location had been erased."
+        ],
+        "why": "The pixels were not manipulated."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How was the misleading caption exposed?",
+        "answer": "Tracing and verifying the original source",
+        "options": [
+          "Tracing and verifying the original source",
+          "Counting the number of shares",
+          "Assuming the most recent caption was true"
+        ],
+        "why": "The source and contextual comparison established the mismatch."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did the newsroom's correction explain?",
+        "answer": "The accurate date and verification process",
+        "options": [
+          "The accurate date and verification process",
+          "Only the popularity of the image",
+          "The journalist's unrelated personal views"
+        ],
+        "why": "It explained the true context and its evidence."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why avoid unqualified repetition of the false claim?",
+        "answer": "It could strengthen the misleading association.",
+        "options": [
+          "It could strengthen the misleading association.",
+          "It would make the archive inaccessible.",
+          "It would establish the claim as historically true."
+        ],
+        "why": "Repetition might reinforce the inaccurate link."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Which distinction is central to the passage?",
+        "answer": "Image authenticity versus contextual claim accuracy",
+        "options": [
+          "Image authenticity versus contextual claim accuracy",
+          "Photograph resolution versus camera price",
+          "Political disagreement versus every form of visual analysis"
+        ],
+        "why": "A real photo may accompany a false claim."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Which broader conclusion is warranted?",
+        "answer": "Visual evidence must be interpreted in verified context.",
+        "options": [
+          "Visual evidence must be interpreted in verified context.",
+          "Authentic images automatically establish every accompanying claim.",
+          "All online photographs are necessarily fabricated."
+        ],
+        "why": "Provenance and context matter independently of manipulation."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The original image appeared several years before the alleged event.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "The archive established an earlier publication."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The investigation depended on discovering digital alteration.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "The photo was genuine but miscaptioned."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"provenance\" mean?",
+        "answer": "Origin and documented history of material",
+        "options": [
+          "Origin and documented history of material",
+          "Number of viewers who shared material",
+          "Visual attractiveness of an image"
+        ],
+        "why": "Tracing provenance identifies an image's source."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"qualification\" mean in the correction context?",
+        "answer": "Clarification limiting or contesting a claim",
+        "options": [
+          "Clarification limiting or contesting a claim",
+          "A professional certificate only",
+          "An endorsement without reservation"
+        ],
+        "why": "The false claim needed explicit contextual correction."
+      }
+    ]
+  },
+  "90": {
+    "passage": "A national service company had grown rapidly, but its decision-making procedures remained designed for a much smaller organization. Local teams were required to obtain approval from headquarters for many routine requests. Managers at headquarters often lacked detailed knowledge of local circumstances, which delayed decisions and frustrated customers. The chief executive proposed delegating defined responsibilities to regional teams while retaining common organizational goals. Together with regional managers, she established thresholds for decisions that could be made locally and situations requiring escalation. Shared reporting standards enabled headquarters to monitor service quality and resource use without approving each routine matter. The company also provided training to help regional staff exercise their new authority consistently. After several months, customer response times improved because employees could resolve ordinary issues immediately. However, the leadership team discovered that some regions interpreted a particular service standard differently. Rather than reversing the entire delegation policy, it clarified the standard and introduced regular discussions among regional managers. The approach aimed to learn from variation while preserving consistency where it mattered. Senior managers retained responsibility for strategic investment and organization-wide priorities. The chief executive concluded that decentralization was not synonymous with organizational fragmentation. Local discretion could improve responsiveness when supported by a common framework, clear accountability, and reliable communication. The challenge was to distinguish decisions benefiting from local knowledge from those requiring coordinated judgment.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "What organizational change created the problem?",
+        "answer": "Rapid growth while approval procedures remained centralized",
+        "options": [
+          "Rapid growth while approval procedures remained centralized",
+          "A substantial decline in all service requests",
+          "Complete elimination of local teams"
+        ],
+        "why": "The existing system no longer matched the company's scale."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why were headquarters approvals slow?",
+        "answer": "Limited knowledge of local circumstances",
+        "options": [
+          "Limited knowledge of local circumstances",
+          "Regional managers refused to submit any requests",
+          "Customers had no routine problems"
+        ],
+        "why": "Decision-makers lacked local detail."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did the chief executive propose?",
+        "answer": "Delegate defined responsibilities while preserving common goals",
+        "options": [
+          "Delegate defined responsibilities while preserving common goals",
+          "Allow every team to ignore corporate goals",
+          "Centralize every minor decision further"
+        ],
+        "why": "The proposal combined local authority and shared goals."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How did leaders distinguish local from central decisions?",
+        "answer": "Established thresholds and escalation conditions",
+        "options": [
+          "Established thresholds and escalation conditions",
+          "Used no specified criteria",
+          "Assigned every issue to headquarters"
+        ],
+        "why": "They defined boundaries of authority."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What made continued monitoring possible?",
+        "answer": "Shared reporting standards",
+        "options": [
+          "Shared reporting standards",
+          "Eliminating communication",
+          "Relying on customers to manage company records"
+        ],
+        "why": "Reporting supported organizational oversight."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What support did local staff receive?",
+        "answer": "Training in exercising new authority",
+        "options": [
+          "Training in exercising new authority",
+          "Removal of every responsibility",
+          "Permission to abandon service standards"
+        ],
+        "why": "Training promoted consistency."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why did response times improve?",
+        "answer": "Teams could resolve routine matters without awaiting approval.",
+        "options": [
+          "Teams could resolve routine matters without awaiting approval.",
+          "Headquarters processed more identical requests manually.",
+          "Customers stopped asking questions."
+        ],
+        "why": "Local authority reduced delay."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What difficulty appeared after delegation?",
+        "answer": "Regions interpreted a service standard differently.",
+        "options": [
+          "Regions interpreted a service standard differently.",
+          "Every service standard became perfectly uniform.",
+          "All strategic investment stopped."
+        ],
+        "why": "Some inconsistency remained."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How did managers address this variation?",
+        "answer": "Clarified the standard and organized regular discussions",
+        "options": [
+          "Clarified the standard and organized regular discussions",
+          "Abolished all local decision-making",
+          "Ignored every inconsistency"
+        ],
+        "why": "They adjusted the common framework."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Which decisions remained with senior managers?",
+        "answer": "Strategic investments and organization-wide priorities",
+        "options": [
+          "Strategic investments and organization-wide priorities",
+          "Every ordinary customer request",
+          "All regional administrative details"
+        ],
+        "why": "Strategic responsibilities remained central."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What distinguishes decentralization from fragmentation here?",
+        "answer": "Local discretion operates within shared goals and accountability.",
+        "options": [
+          "Local discretion operates within shared goals and accountability.",
+          "Every local unit has unrelated objectives.",
+          "Central oversight becomes impossible."
+        ],
+        "why": "Delegation retains coordination."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What principle should guide delegation?",
+        "answer": "Assign decisions according to local knowledge and coordination needs.",
+        "options": [
+          "Assign decisions according to local knowledge and coordination needs.",
+          "Move every decision to the lowest level regardless of impact.",
+          "Require approval for insignificant matters."
+        ],
+        "why": "The arrangement balances decision types."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The company reversed its entire delegation policy when inconsistency emerged.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "It clarified the standard instead."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "Headquarters retained some strategic responsibilities.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "Organization-wide priorities remained centralized."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"escalation\" mean here?",
+        "answer": "Referring a decision to a higher authority",
+        "options": [
+          "Referring a decision to a higher authority",
+          "Increasing the number of customer complaints",
+          "Eliminating all reporting"
+        ],
+        "why": "Some issues required a higher-level decision."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"fragmentation\" mean?",
+        "answer": "Breaking into disconnected parts",
+        "options": [
+          "Breaking into disconnected parts",
+          "Delegating within a shared framework",
+          "Combining service standards"
+        ],
+        "why": "The CEO distinguished isolated units from coordinated delegation."
+      }
+    ]
+  },
+  "91": {
+    "passage": "A transport analyst investigated why passenger numbers had fallen on a bus route despite a recent improvement in service frequency. The transport authority initially attributed the decline to an increase in fares. A neighborhood association argued instead that major roadworks had made several stops inconvenient to reach. The analyst decided to compare both explanations using the same criteria. She examined when the decline began, whether similar routes had experienced comparable changes, and which groups of passengers were most affected. Fare increases had occurred across the network, but several routes had maintained stable passenger numbers. Meanwhile, the largest decline on the affected route began after access to two stops was disrupted. This pattern supported the roadworks explanation but did not eliminate a contribution from fares. Survey responses indicated that some passengers had changed travel habits because of cost, while others mentioned difficulties reaching stops. However, the surveys did not include people who had stopped traveling entirely. The analyst provisionally concluded that reduced accessibility appeared to be an important factor. However, the relative influence of costs remained uncertain. She recommended collecting data after the roadworks ended and contacting former passengers through an independent survey. Her report rejected the assumption that competing explanations must be mutually exclusive. Critical analysis involves assessing how well each account explains available observations and identifying missing evidence. It also requires willingness to revise conclusions when further information becomes available.",
+    "questions": [
+      {
+        "kind": "detail",
+        "prompt": "What unexpected outcome prompted the analysis?",
+        "answer": "Fewer passengers despite more frequent service",
+        "options": [
+          "Fewer passengers despite more frequent service",
+          "Higher fares despite lower fuel prices",
+          "Stable passenger numbers on every route"
+        ],
+        "why": "The route lost passengers after frequency improved."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What explanation did the authority favor?",
+        "answer": "Increased fares",
+        "options": [
+          "Increased fares",
+          "Reduced access from roadworks",
+          "An absence of any passenger data"
+        ],
+        "why": "The authority attributed losses to fares."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What alternative did the association propose?",
+        "answer": "Roadworks made some stops harder to reach.",
+        "options": [
+          "Roadworks made some stops harder to reach.",
+          "More passengers preferred the affected route.",
+          "Service frequency had declined."
+        ],
+        "why": "It emphasized physical accessibility."
+      },
+      {
+        "kind": "detail",
+        "prompt": "How did the analyst compare explanations?",
+        "answer": "Applied the same evidential criteria to each",
+        "options": [
+          "Applied the same evidential criteria to each",
+          "Accepted the authority's view without checking",
+          "Compared only supporters' opinions"
+        ],
+        "why": "She examined timing, other routes, and affected groups."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What network-wide observation complicated the fare explanation?",
+        "answer": "Some routes retained stable passenger numbers despite higher fares.",
+        "options": [
+          "Some routes retained stable passenger numbers despite higher fares.",
+          "Every route experienced an identical decline.",
+          "Fares had never increased."
+        ],
+        "why": "The broad change did not produce uniform outcomes."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What pattern supported the roadworks explanation?",
+        "answer": "The sharpest decline followed disruption near two stops.",
+        "options": [
+          "The sharpest decline followed disruption near two stops.",
+          "The decline ended before roadworks began.",
+          "No stops were affected."
+        ],
+        "why": "The timing corresponded to access disruption."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Did this pattern eliminate the possibility of a fare effect?",
+        "answer": "No; costs might still contribute.",
+        "options": [
+          "No; costs might still contribute.",
+          "Yes; fares were proven irrelevant.",
+          "Yes; roadworks explained every passenger decision."
+        ],
+        "why": "Multiple factors could operate together."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What did respondents report?",
+        "answer": "Both financial and access-related reasons",
+        "options": [
+          "Both financial and access-related reasons",
+          "Only appreciation of roadworks",
+          "Identical travel habits after the changes"
+        ],
+        "why": "Reported motives varied."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Who was missing from existing surveys?",
+        "answer": "People who stopped traveling entirely",
+        "options": [
+          "People who stopped traveling entirely",
+          "All current bus passengers",
+          "Every person affected by roadworks"
+        ],
+        "why": "The existing survey omitted former riders."
+      },
+      {
+        "kind": "detail",
+        "prompt": "Why was the conclusion provisional?",
+        "answer": "Available evidence did not establish the relative contributions fully.",
+        "options": [
+          "Available evidence did not establish the relative contributions fully.",
+          "Neither explanation had any evidence.",
+          "The analyst refused to examine observations."
+        ],
+        "why": "Accessibility seemed important, but costs remained uncertain."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What further evidence did she recommend?",
+        "answer": "Post-roadworks data and independent surveys of former passengers",
+        "options": [
+          "Post-roadworks data and independent surveys of former passengers",
+          "Only repeating the existing survey with current riders",
+          "Raising fares immediately to test every theory"
+        ],
+        "why": "New data would address timing and sampling limitations."
+      },
+      {
+        "kind": "detail",
+        "prompt": "What assumption did the report reject?",
+        "answer": "Competing explanations must exclude one another.",
+        "options": [
+          "Competing explanations must exclude one another.",
+          "Explanations can both contribute to a result.",
+          "New evidence can alter conclusions."
+        ],
+        "why": "There may be several causes."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The analyst identified evidence supporting both explanations.",
+        "answer": "True",
+        "options": [
+          "True",
+          "False"
+        ],
+        "why": "Survey responses supported cost and access factors."
+      },
+      {
+        "kind": "truefalse",
+        "prompt": "The existing survey included people who had completely stopped traveling.",
+        "answer": "False",
+        "options": [
+          "False",
+          "True"
+        ],
+        "why": "It omitted them."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"mutually exclusive\" mean?",
+        "answer": "Unable to be true or apply simultaneously",
+        "options": [
+          "Unable to be true or apply simultaneously",
+          "Equally supported by every observation",
+          "Identical in wording and meaning"
+        ],
+        "why": "The explanations need not exclude one another."
+      },
+      {
+        "kind": "word",
+        "prompt": "What does \"relative influence\" mean?",
+        "answer": "The comparative contribution of different factors",
+        "options": [
+          "The comparative contribution of different factors",
+          "The simple existence of a factor",
+          "A numerical prediction guaranteed to be correct"
+        ],
+        "why": "The analyst had not established each factor's contribution."
+      }
+    ]
+  }
+}
