@@ -1,0 +1,17 @@
+/* Active speech uses both a high-contrast fill and a distinctive border. */
+#dialog260 .dialog-turn260.speaking261 {
+  background:#4b3920;
+  color:#fff3ce;
+  border-color:#f7cc66;
+  box-shadow:inset 4px 0 0 #f7cc66,0 0 0 1px #f7cc66;
+}
+#dialog260 .dialog-turn260.speaking261 .dialog-name260 {color:#ffe39a}
+#dialog260 .dialog-turn260.speaking261 .dialog-translation260 {color:#f7e7bd;border-color:#b39b62}
+body.light #dialog260 .dialog-turn260.speaking261 {
+  background:#fff0bb;
+  color:#30243d;
+  border-color:#b98013;
+  box-shadow:inset 4px 0 0 #d49b26,0 0 0 1px #b98013;
+}
+body.light #dialog260 .dialog-turn260.speaking261 .dialog-name260 {color:#66430b}
+body.light #dialog260 .dialog-turn260.speaking261 .dialog-translation260 {color:#664b20;border-color:#dfc37a}
