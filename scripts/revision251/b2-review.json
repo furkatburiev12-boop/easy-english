@@ -1,0 +1,1280 @@
+{
+  "ipa": {
+    "accessibility": "əkˌsesəˈbɪləti",
+    "accountability": "əˌkaʊntəˈbɪləti",
+    "accuracy": "ˈækjərəsi",
+    "adaptation": "ˌædæpˈteɪʃən",
+    "advocacy": "ˈædvəkəsi",
+    "algorithm": "ˈælɡərɪðəm",
+    "allegation": "ˌælɪˈɡeɪʃən",
+    "alliance": "əˈlaɪəns",
+    "anecdote": "ˈænɪkdəʊt",
+    "appeal": "əˈpiːl",
+    "aspiration": "ˌæspəˈreɪʃən",
+    "asset": "ˈæset",
+    "assumption": "əˈsʌmpʃən",
+    "bargaining": "ˈbɑːɡɪnɪŋ",
+    "barrier": "ˈbæriə",
+    "bias": "ˈbaɪəs",
+    "bilateral": "baɪˈlætərəl",
+    "binding": "ˈbaɪndɪŋ",
+    "budget": "ˈbʌdʒɪt",
+    "ceasefire": "ˈsiːsfaɪə",
+    "claim": "kleɪm",
+    "coherence": "kəʊˈhɪərəns",
+    "competency": "ˈkɒmpɪtənsi",
+    "compromise": "ˈkɒmprəmaɪz",
+    "concession": "kənˈseʃən",
+    "conflict": "ˈkɒnflɪkt",
+    "consensus": "kənˈsensəs",
+    "consent": "kənˈsent",
+    "contractual": "kənˈtræktʃuəl",
+    "contradiction": "ˌkɒntrəˈdɪkʃən",
+    "coping": "ˈkəʊpɪŋ",
+    "correction": "kəˈrekʃən",
+    "correlation": "ˌkɒrəˈleɪʃən",
+    "correspondent": "ˌkɒrəˈspɒndənt",
+    "corroborate": "kəˈrɒbəreɪt",
+    "counterargument": "ˈkaʊntərɑːɡjəmənt",
+    "counteroffer": "ˈkaʊntərɒfə",
+    "coverage": "ˈkʌvərɪdʒ",
+    "credential": "krɪˈdenʃəl",
+    "credibility": "ˌkredəˈbɪləti",
+    "currency": "ˈkʌrənsi",
+    "dataset": "ˈdeɪtəset",
+    "deadlock": "ˈdedlɒk",
+    "defendant": "dɪˈfendənt",
+    "deficit": "ˈdefɪsɪt",
+    "delegate": "ˈdelɪɡeɪt",
+    "delegation": "ˌdelɪˈɡeɪʃən",
+    "delivery": "dɪˈlɪvəri",
+    "demand": "dɪˈmɑːnd",
+    "discrimination": "dɪˌskrɪmɪˈneɪʃən",
+    "distribution": "ˌdɪstrɪˈbjuːʃən",
+    "domestic": "dəˈmestɪk",
+    "editorial": "ˌedɪˈtɔːriəl",
+    "empathy": "ˈempəθi",
+    "emphasis": "ˈemfəsɪs",
+    "empowerment": "ɪmˈpaʊəmənt",
+    "enforce": "ɪnˈfɔːs",
+    "envoy": "ˈenvɔɪ",
+    "equity": "ˈekwəti",
+    "ethics": "ˈeθɪks",
+    "evaluate": "ɪˈvæljueɪt",
+    "evidence": "ˈevɪdəns",
+    "exclusion": "ɪkˈskluːʒən",
+    "expenditure": "ɪkˈspendɪtʃə",
+    "fallacy": "ˈfæləsi",
+    "feedback": "ˈfiːdbæk",
+    "findings": "ˈfaɪndɪŋz",
+    "forecast": "ˈfɔːkɑːst",
+    "franchise": "ˈfræntʃaɪz",
+    "gesture": "ˈdʒestʃə",
+    "habitual": "həˈbɪtʃuəl",
+    "incentive": "ɪnˈsentɪv",
+    "inference": "ˈɪnfərəns",
+    "integration": "ˌɪntɪˈɡreɪʃən",
+    "interdependence": "ˌɪntədɪˈpendəns",
+    "jurisdiction": "ˌdʒʊərɪsˈdɪkʃən",
+    "legislation": "ˌledʒɪsˈleɪʃən",
+    "leverage": "ˈliːvərɪdʒ",
+    "mediator": "ˈmiːdieɪtə",
+    "mentor": "ˈmentɔː",
+    "mentorship": "ˈmentɔːʃɪp",
+    "methodology": "ˌmeθəˈdɒlədʒi",
+    "migration": "maɪˈɡreɪʃən",
+    "multinational": "ˌmʌltiˈnæʃənəl",
+    "mutual": "ˈmjuːtʃuəl",
+    "networking": "ˈnetwɜːkɪŋ",
+    "objective": "əbˈdʒektɪv",
+    "paradox": "ˈpærədɒks",
+    "paraphrase": "ˈpærəfreɪz",
+    "perception": "pəˈsepʃən",
+    "poverty": "ˈpɒvəti",
+    "prediction": "prɪˈdɪkʃən",
+    "premise": "ˈpremɪs",
+    "principle": "ˈprɪnsəpəl",
+    "prioritize": "praɪˈɒrətaɪz",
+    "privacy": "ˈprɪvəsi",
+    "procurement": "prəˈkjʊəmənt",
+    "promotion": "prəˈməʊʃən",
+    "ratify": "ˈrætɪfaɪ",
+    "rationality": "ˌræʃəˈnæləti",
+    "reasoning": "ˈriːzənɪŋ",
+    "recession": "rɪˈseʃən",
+    "recruitment": "rɪˈkruːtmənt",
+    "rehearse": "rɪˈhɜːs",
+    "reliable": "rɪlˈaɪəbəl",
+    "renewable": "rɪˈnjuːəbəl",
+    "replicate": "ˈreplɪkeɪt",
+    "replication": "ˌreplɪˈkeɪʃən",
+    "reproducibility": "ˌriːprədjuːsəˈbɪləti",
+    "reserve": "rɪˈzɜːv",
+    "resilience": "rɪˈzɪliəns",
+    "resilient": "rɪˈzɪliənt",
+    "revenue": "ˈrevənjuː",
+    "rhetoric": "ˈretərɪk",
+    "sample": "ˈsɑːmpəl",
+    "sampling": "ˈsɑːmplɪŋ",
+    "sanction": "ˈsæŋkʃən",
+    "scrutiny": "ˈskruːtɪni",
+    "settlement": "ˈsetəlmənt",
+    "shipment": "ˈʃɪpmənt",
+    "skepticism": "ˈskeptɪsɪzəm",
+    "solvency": "ˈsɒlvənsi",
+    "source": "sɔːs",
+    "sovereignty": "ˈsɒvrənti",
+    "subsidiary": "səbˈsɪdiəri",
+    "subsidy": "ˈsʌbsɪdi",
+    "substantiate": "səbˈstænʃieɪt",
+    "synthetic": "sɪnˈθetɪk",
+    "target": "ˈtɑːɡɪt",
+    "tariff": "ˈtærɪf",
+    "terms": "tɜːmz",
+    "testimony": "ˈtestɪməni",
+    "thesis": "ˈθiːsɪs",
+    "training": "ˈtreɪnɪŋ",
+    "transferable": "trænsˈfɜːrəbəl",
+    "transition": "trænˈzɪʃən",
+    "transparency": "trænsˈpærənsi",
+    "treaty": "ˈtriːti",
+    "trigger": "ˈtrɪɡə",
+    "turnover": "ˈtɜːnəʊvə",
+    "validity": "vəˈlɪdəti",
+    "variable": "ˈveəriəbəl",
+    "verdict": "ˈvɜːdɪkt",
+    "verification": "ˌverɪfɪˈkeɪʃən",
+    "verify": "ˈverɪfaɪ",
+    "virtue": "ˈvɜːtʃuː",
+    "welfare": "ˈwelfeə",
+    "negotiator": "nɪˈɡəʊʃieɪtə",
+    "negotiate": "nɪˈɡəʊʃieɪt",
+    "negotiable": "nɪˈɡəʊʃiəbəl",
+    "negotiation": "nɪˌɡəʊʃiˈeɪʃən",
+    "consultation": "ˌkɒnsəlˈteɪʃən",
+    "amendment": "əˈmendmənt",
+    "inflation": "ɪnˈfleɪʃən",
+    "economist": "ɪˈkɒnəmɪst",
+    "economics": "ˌiːkəˈnɒmɪks",
+    "macroeconomics": "ˌmækrəʊiːkəˈnɒmɪks",
+    "microeconomics": "ˌmaɪkrəʊiːkəˈnɒmɪks",
+    "stagnation": "stæɡˈneɪʃən",
+    "deflation": "diːˈfleɪʃən",
+    "hypothesis": "haɪˈpɒθəsɪs",
+    "surveillance": "səˈveɪləns",
+    "automate": "ˈɔːtəmeɪt",
+    "disclosure": "dɪsˈkləʊʒə",
+    "dispute": "dɪˈspjuːt",
+    "mediation": "ˌmiːdiˈeɪʃən",
+    "diplomat": "ˈdɪpləmæt",
+    "ambassador": "æmˈbæsədə",
+    "consulate": "ˈkɒnsjələt",
+    "cognition": "kɒɡˈnɪʃən",
+    "citation": "saɪˈteɪʃən",
+    "conclusion": "kənˈkluːʒən",
+    "cohesion": "kəʊˈhiːʒən",
+    "misleading": "ˌmɪsˈliːdɪŋ",
+    "mitigation": "ˌmɪtɪˈɡeɪʃən",
+    "emission": "ɪˈmɪʃən",
+    "initiative": "ɪˈnɪʃətɪv",
+    "autonomy": "ɔːˈtɒnəmi",
+    "compliance": "kəmˈplaɪəns",
+    "logistics": "ləˈdʒɪstɪks",
+    "outsourcing": "ˈaʊtsɔːsɪŋ",
+    "liability": "ˌlaɪəˈbɪləti",
+    "impartial": "ɪmˈpɑːʃəl",
+    "litigation": "ˌlɪtɪˈɡeɪʃən",
+    "inequality": "ˌɪnɪˈkwɒləti",
+    "trade-off": "ˈtreɪdɒf",
+    "oversight": "ˈəʊvəsaɪt",
+    "automation": "ˌɔːtəˈmeɪʃən",
+    "determinism": "dɪˈtɜːmɪnɪzəm",
+    "epistemology": "ɪˌpɪstɪˈmɒlədʒi",
+    "metaphysics": "ˌmetəˈfɪzɪks",
+    "ontology": "ɒnˈtɒlədʒi",
+    "aesthetics": "iːsˈθetɪks",
+    "existentialism": "ˌeɡzɪˈstenʃəlɪzəm",
+    "rationalism": "ˈræʃənəlɪzəm",
+    "empiricism": "ɪmˈpɪrɪsɪzəm",
+    "liquidity": "lɪˈkwɪdəti",
+    "diversify": "daɪˈvɜːsɪfaɪ",
+    "audience": "ˈɔːdiəns",
+    "persuasive": "pəˈsweɪsɪv",
+    "articulate": "ɑːˈtɪkjəleɪt",
+    "articulation": "ɑːˌtɪkjəˈleɪʃən",
+    "persuasion": "pəˈsweɪʒən",
+    "inclusion": "ɪnˈkluːʒən",
+    "marginalization": "ˌmɑːdʒɪnəlaɪˈzeɪʃən",
+    "portfolio": "pɔːtˈfəʊliəʊ",
+    "causation": "kɔːˈzeɪʃən",
+    "alternative": "ɔːlˈtɜːnətɪv"
+  },
+  "translations": {
+    "52:compromise": [
+      "созиш, гузашт ба манфиати тарафайн",
+      "компромисс"
+    ],
+    "52:concession": [
+      "гузашт, имтиёзи додашуда",
+      "уступка"
+    ],
+    "52:leverage": [
+      "фишанги таъсиррасонӣ, бартарии музокиротӣ",
+      "рычаг влияния, преимущество"
+    ],
+    "53:revenue": [
+      "даромад, маблағи умумии воридшуда",
+      "выручка, доход"
+    ],
+    "53:deficit": [
+      "каср, камбуди маблағ",
+      "дефицит"
+    ],
+    "53:expenditure": [
+      "хароҷот, масраф",
+      "расходы, затраты"
+    ],
+    "54:sample": [
+      "намуна, гурӯҳи интихобшудаи таҳқиқот",
+      "образец, выборка"
+    ],
+    "54:bias": [
+      "ғараз, тамоюли яктарафа",
+      "предвзятость, систематическое смещение"
+    ],
+    "54:validity": [
+      "эътиборнокӣ, дурустии ченкунӣ",
+      "валидность, обоснованность"
+    ],
+    "55:consent": [
+      "ризоият, розигии огоҳона",
+      "согласие"
+    ],
+    "55:accountability": [
+      "ҳисоботдиҳӣ, масъулият барои амалҳо",
+      "подотчётность, ответственность"
+    ],
+    "55:transparency": [
+      "шаффофият, ошкорбаёнӣ",
+      "прозрачность"
+    ],
+    "56:sanction": [
+      "таҳрим, ҷазои расмӣ",
+      "санкция"
+    ],
+    "56:sovereignty": [
+      "соҳибихтиёрӣ",
+      "суверенитет"
+    ],
+    "56:ratify": [
+      "тасдиқи расмӣ кардан (созишнома)",
+      "ратифицировать"
+    ],
+    "57:resilience": [
+      "тобоварии равонӣ, қобилияти барқароршавӣ",
+      "психологическая устойчивость"
+    ],
+    "57:perception": [
+      "идрок, дарк",
+      "восприятие"
+    ],
+    "57:trigger": [
+      "ангезанда, омиле, ки вокунишро ба вуҷуд меорад",
+      "триггер, пусковой фактор"
+    ],
+    "58:thesis": [
+      "тезис, ақидаи асосӣ",
+      "тезис, основное положение"
+    ],
+    "58:coherence": [
+      "пайвастагӣ ва мантиқии матн",
+      "связность, логичность"
+    ],
+    "58:citation": [
+      "истинод ба манбаъ",
+      "ссылка на источник, цитирование"
+    ],
+    "59:allegation": [
+      "иддао, айбдоркунии ҳанӯз исботнашуда",
+      "утверждение, неподтверждённое обвинение"
+    ],
+    "59:credibility": [
+      "эътимоднокӣ, қобили бовар будан",
+      "достоверность, доверие"
+    ],
+    "59:misleading": [
+      "гумроҳкунанда, иштибоҳовар",
+      "вводящий в заблуждение"
+    ],
+    "60:mitigation": [
+      "коҳиш додани таъсир ё шиддати тағйирёбии иқлим",
+      "смягчение последствий, снижение воздействия"
+    ],
+    "60:adaptation": [
+      "мутобиқшавӣ",
+      "адаптация"
+    ],
+    "60:emission": [
+      "партови газ, хориҷшавӣ",
+      "выброс, эмиссия"
+    ],
+    "61:delegate": [
+      "вогузор кардани вазифа ё ваколат",
+      "делегировать"
+    ],
+    "61:feedback": [
+      "фикру мулоҳиза, вокуниш",
+      "обратная связь"
+    ],
+    "61:empowerment": [
+      "додани ваколат ва имкони мустақилона амал кардан",
+      "расширение полномочий"
+    ],
+    "62:tariff": [
+      "боҷи гумрукӣ, тарифи гумрукӣ",
+      "таможенная пошлина, тариф"
+    ],
+    "62:procurement": [
+      "хариди ташкилӣ, таъминот",
+      "закупки, снабжение"
+    ],
+    "62:turnover": [
+      "гардиши молиявӣ, ҳаҷми фурӯш",
+      "оборот, объём продаж"
+    ],
+    "63:verdict": [
+      "ҳукми ҳайати ҳакамон, қарори суд",
+      "вердикт"
+    ],
+    "63:liability": [
+      "ҷавобгарии ҳуқуқӣ",
+      "юридическая ответственность"
+    ],
+    "63:appeal": [
+      "шикояти апеллятсионӣ",
+      "апелляция"
+    ],
+    "64:outsourcing": [
+      "вогузории кор ба ташкилоти беруна",
+      "аутсорсинг, передача работ подрядчику"
+    ],
+    "64:trade-off": [
+      "созиши байни манфиату камбудиҳо",
+      "компромисс между преимуществами и потерями"
+    ],
+    "64:multinational": [
+      "сермиллат, фаромиллӣ",
+      "многонациональный, транснациональный"
+    ],
+    "65:inference": [
+      "хулосабарорӣ (дар асоси модели омӯзонида)",
+      "логический вывод, инференс"
+    ],
+    "65:oversight": [
+      "назорат, назоратбарӣ",
+      "надзор, контроль"
+    ],
+    "65:synthetic": [
+      "сунъӣ, бо роҳи сунъӣ сохташуда",
+      "синтетический, искусственно созданный"
+    ],
+    "66:premise": [
+      "муқаддимаи мантиқӣ, пешфарз",
+      "логическая посылка"
+    ],
+    "66:skepticism": [
+      "шаккокӣ, рӯҳияи интиқодӣ",
+      "скептицизм"
+    ],
+    "66:virtue": [
+      "фазилат, хислати неки ахлоқӣ",
+      "добродетель"
+    ],
+    "67:asset": [
+      "дороиҳо, дороии арзишманд",
+      "актив, имущество"
+    ],
+    "67:liability": [
+      "уҳдадории молиявӣ, қарз",
+      "обязательство, пассив"
+    ],
+    "67:liquidity": [
+      "пардохтпазирӣ, қобилияти зуд ба пул табдил ёфтан",
+      "ликвидность"
+    ],
+    "68:delivery": [
+      "тарзи баён ва иҷрои суханронӣ",
+      "манера подачи речи"
+    ],
+    "68:anecdote": [
+      "ҳикояи кӯтоҳи воқеӣ",
+      "короткий занимательный рассказ"
+    ],
+    "68:articulate": [
+      "равшан баён кардан, бурро сухан гуфтан",
+      "ясно выражать, чётко произносить"
+    ],
+    "69:accessibility": [
+      "дастрасӣ, дастрас будан",
+      "доступность"
+    ],
+    "69:equity": [
+      "адолат ва баробарии одилона",
+      "справедливость, равноправие"
+    ],
+    "69:advocacy": [
+      "ҳимоят аз ҳуқуқ ё манфиат",
+      "защита интересов, адвокация"
+    ],
+    "70:credential": [
+      "ҳуҷҷати тасдиқкунандаи тахассус",
+      "документ, подтверждающий квалификацию"
+    ],
+    "70:competency": [
+      "маҳорат ва салоҳияти касбӣ",
+      "компетенция"
+    ],
+    "70:transferable": [
+      "дар соҳаи дигар низ истифодашаванда",
+      "переносимый, применимый в другой сфере"
+    ],
+    "71:inference": [
+      "хулосаи мантиқӣ аз далелҳо",
+      "умозаключение, логический вывод"
+    ],
+    "71:correlation": [
+      "ҳамбастагӣ, алоқамандии оморӣ",
+      "корреляция"
+    ],
+    "71:causation": [
+      "робитаи сабабу натиҷа",
+      "причинно-следственная связь"
+    ]
+  },
+  "examples": {
+    "52:leverage": [
+      [
+        "A large order gave the buyer more leverage.",
+        "Фармоиши калон ба харидор бартарии бештар дар музокирот дод.",
+        "Крупный заказ дал покупателю больше рычагов влияния."
+      ],
+      [
+        "They used their experience as leverage in the negotiations.",
+        "Онҳо таҷрибаашонро ҳамчун воситаи таъсир дар музокирот истифода бурданд.",
+        "Они использовали свой опыт как рычаг влияния на переговорах."
+      ]
+    ],
+    "52:concession": [
+      [
+        "The supplier made a concession on the delivery date.",
+        "Таъминкунанда дар масъалаи санаи таҳвил гузашт кард.",
+        "Поставщик пошёл на уступку по сроку доставки."
+      ],
+      [
+        "Both parties made concessions to reach an agreement.",
+        "Ҳар ду тараф барои ба созиш расидан гузашт карданд.",
+        "Обе стороны пошли на уступки, чтобы достичь соглашения."
+      ]
+    ],
+    "53:revenue": [
+      [
+        "The business increased its revenue last year.",
+        "Корхона соли гузашта даромадашро зиёд кард.",
+        "Компания увеличила выручку в прошлом году."
+      ],
+      [
+        "Revenue is not the same as profit.",
+        "Даромад бо фоида як чиз нест.",
+        "Выручка — не то же самое, что прибыль."
+      ]
+    ],
+    "53:expenditure": [
+      [
+        "The company reduced unnecessary expenditure.",
+        "Ширкат хароҷоти нолозимро коҳиш дод.",
+        "Компания сократила ненужные расходы."
+      ],
+      [
+        "The report compares revenue with total expenditure.",
+        "Гузориш даромадро бо хароҷоти умумӣ муқоиса мекунад.",
+        "В отчёте сравниваются доходы и общие расходы."
+      ]
+    ],
+    "54:sample": [
+      [
+        "The study used a sample of fifty students.",
+        "Дар таҳқиқот гурӯҳи интихобшудаи панҷоҳ донишҷӯ иштирок кард.",
+        "В исследовании использовалась выборка из пятидесяти студентов."
+      ],
+      [
+        "A larger sample could improve the study.",
+        "Гурӯҳи интихобшудаи калонтар метавонад таҳқиқотро беҳтар кунад.",
+        "Более крупная выборка могла бы улучшить исследование."
+      ]
+    ],
+    "54:bias": [
+      [
+        "The researchers tried to reduce bias in their study.",
+        "Муҳаққиқон кӯшиш карданд тамоюли яктарафаро дар таҳқиқот кам кунанд.",
+        "Исследователи старались уменьшить систематическое смещение в исследовании."
+      ],
+      [
+        "Personal bias can influence how evidence is interpreted.",
+        "Ғарази шахсӣ метавонад ба тарзи тафсири далелҳо таъсир расонад.",
+        "Личная предвзятость может влиять на интерпретацию доказательств."
+      ]
+    ],
+    "55:accountability": [
+      [
+        "Clear rules improve accountability for automated decisions.",
+        "Қоидаҳои равшан ҳисоботдиҳиро барои қарорҳои худкор беҳтар мекунанд.",
+        "Чёткие правила повышают подотчётность за автоматизированные решения."
+      ],
+      [
+        "The company introduced measures to strengthen accountability.",
+        "Ширкат барои тақвияти ҳисоботдиҳӣ чораҳо ҷорӣ кард.",
+        "Компания ввела меры для усиления подотчётности."
+      ]
+    ],
+    "55:consent": [
+      [
+        "The app asks for consent before collecting location data.",
+        "Барнома пеш аз ҷамъоварии маълумоти ҷойгиршавӣ розигӣ мепурсад.",
+        "Приложение запрашивает согласие перед сбором данных о местоположении."
+      ],
+      [
+        "Users can withdraw their consent.",
+        "Корбарон метавонанд розигии худро бозпас гиранд.",
+        "Пользователи могут отозвать своё согласие."
+      ]
+    ],
+    "56:ratify": [
+      [
+        "Both countries agreed to ratify the treaty.",
+        "Ҳар ду кишвар розӣ шуданд шартномаро расман тасдиқ кунанд.",
+        "Обе страны согласились ратифицировать договор."
+      ],
+      [
+        "The parliament voted to ratify the agreement.",
+        "Парлумон барои тасдиқи расмии созишнома овоз дод.",
+        "Парламент проголосовал за ратификацию соглашения."
+      ]
+    ],
+    "56:mediator": [
+      [
+        "A mediator helped the two sides communicate.",
+        "Миёнарав ба ҳар ду тараф барои муошират ёрӣ расонд.",
+        "Посредник помог двум сторонам наладить общение."
+      ],
+      [
+        "Both parties accepted an independent mediator.",
+        "Ҳар ду тараф миёнарави мустақилро қабул карданд.",
+        "Обе стороны согласились на независимого посредника."
+      ]
+    ],
+    "57:resilience": [
+      [
+        "Supportive friendships can help build resilience.",
+        "Дӯстии дастгиркунанда метавонад тобоварии равониро тақвият диҳад.",
+        "Дружеская поддержка может помочь развить психологическую устойчивость."
+      ],
+      [
+        "She showed resilience after a difficult setback.",
+        "Ӯ пас аз нокомии душвор тобоварӣ нишон дод.",
+        "Она проявила стойкость после серьёзной неудачи."
+      ]
+    ],
+    "57:perception": [
+      [
+        "Our past experiences influence our perception of events.",
+        "Таҷрибаҳои гузаштаи мо ба дарки воқеаҳо таъсир мерасонанд.",
+        "Наш прошлый опыт влияет на восприятие событий."
+      ],
+      [
+        "The same situation may create a different perception in each person.",
+        "Ҳамон вазъият метавонад дар ҳар шахс дарки гуногун ба вуҷуд оварад.",
+        "Одна и та же ситуация может восприниматься разными людьми по-разному."
+      ]
+    ],
+    "58:citation": [
+      [
+        "Add a citation when you use a published source.",
+        "Ҳангоми истифодаи манбаи нашршуда истинод илова кунед.",
+        "Добавляйте ссылку, когда используете опубликованный источник."
+      ],
+      [
+        "The reader checked the citation in the bibliography.",
+        "Хонанда истинодро дар рӯйхати манбаъҳо санҷид.",
+        "Читатель проверил ссылку в списке литературы."
+      ]
+    ],
+    "58:thesis": [
+      [
+        "The introduction presents the essay's main thesis.",
+        "Муқаддима тезиси асосии иншоро баён мекунад.",
+        "Во введении изложен основной тезис эссе."
+      ],
+      [
+        "Each paragraph should support the thesis.",
+        "Ҳар сархат бояд тезиси асосиро дастгирӣ кунад.",
+        "Каждый абзац должен подкреплять основной тезис."
+      ]
+    ],
+    "59:allegation": [
+      [
+        "The journalist checked the allegation before publishing it.",
+        "Рӯзноманигор пеш аз нашр иддаоро санҷид.",
+        "Журналист проверил утверждение перед публикацией."
+      ],
+      [
+        "The allegation remains unproven.",
+        "Иддао то ҳол исбот нашудааст.",
+        "Обвинение остаётся недоказанным."
+      ]
+    ],
+    "59:correction": [
+      [
+        "The newspaper published a correction the next day.",
+        "Рӯзнома рӯзи дигар ислоҳи хаторо нашр кард.",
+        "На следующий день газета опубликовала исправление."
+      ],
+      [
+        "The correction explained why the original figure was wrong.",
+        "Дар ислоҳ шарҳ дода шуд, ки чаро рақами қаблӣ нодуруст буд.",
+        "В исправлении объяснялось, почему первоначальная цифра была неверной."
+      ]
+    ],
+    "60:mitigation": [
+      [
+        "Climate mitigation aims to reduce greenhouse gas emissions.",
+        "Коҳиш додани тағйирёбии иқлим ба кам кардани партови газҳои гулхонаӣ равона шудааст.",
+        "Смягчение изменения климата направлено на сокращение выбросов парниковых газов."
+      ],
+      [
+        "The plan includes several measures for climate mitigation.",
+        "Нақша чанд чораро барои коҳиш додани тағйирёбии иқлим дар бар мегирад.",
+        "План включает несколько мер по смягчению изменения климата."
+      ]
+    ],
+    "60:adaptation": [
+      [
+        "Climate adaptation helps communities respond to changing weather.",
+        "Мутобиқшавӣ ба иқлим ба ҷомеаҳо барои вокуниш ба тағйирёбии обу ҳаво ёрӣ медиҳад.",
+        "Адаптация к климату помогает сообществам реагировать на изменение погоды."
+      ],
+      [
+        "The city included flood protection in its adaptation plan.",
+        "Шаҳр ҳифз аз обхезиро ба нақшаи мутобиқшавӣ дохил кард.",
+        "Город включил защиту от наводнений в план адаптации."
+      ]
+    ],
+    "61:delegate": [
+      [
+        "A good manager knows when to delegate tasks.",
+        "Мудири хуб медонад, ки кай вазифаҳоро вогузор кунад.",
+        "Хороший руководитель знает, когда делегировать задачи."
+      ],
+      [
+        "She delegated responsibility for the event to her team.",
+        "Ӯ масъулияти чорабиниро ба дастааш вогузор кард.",
+        "Она делегировала ответственность за мероприятие своей команде."
+      ]
+    ],
+    "61:feedback": [
+      [
+        "The manager invited feedback from every team member.",
+        "Мудир аз ҳар узви даста фикру мулоҳиза пурсид.",
+        "Руководитель предложил каждому члену команды дать обратную связь."
+      ],
+      [
+        "Constructive feedback can help a team work better.",
+        "Фикру мулоҳизаи созанда метавонад ба беҳтар шудани кори даста ёрӣ диҳад.",
+        "Конструктивная обратная связь помогает улучшить работу команды."
+      ]
+    ],
+    "62:turnover": [
+      [
+        "The retailer's annual turnover increased by ten percent.",
+        "Гардиши солонаи фурӯши чаканафурӯш даҳ дарсад зиёд шуд.",
+        "Годовой оборот розничной компании вырос на десять процентов."
+      ],
+      [
+        "The report compares turnover and operating costs.",
+        "Гузориш гардиши молиявӣ ва хароҷоти амалиётиро муқоиса мекунад.",
+        "В отчёте сравниваются оборот и операционные расходы."
+      ]
+    ],
+    "62:procurement": [
+      [
+        "The procurement team compared three suppliers.",
+        "Гурӯҳи харид се таъминкунандаро муқоиса кард.",
+        "Отдел закупок сравнил трёх поставщиков."
+      ],
+      [
+        "The company reviewed its procurement process.",
+        "Ширкат раванди хариди худро бозбинӣ кард.",
+        "Компания пересмотрела процесс закупок."
+      ]
+    ],
+    "63:liability": [
+      [
+        "The contract defines each party's liability.",
+        "Шартнома ҷавобгарии ҳар як тарафро муайян мекунад.",
+        "Договор определяет ответственность каждой стороны."
+      ],
+      [
+        "The court considered liability for the damage.",
+        "Суд масъалаи ҷавобгариро барои зарар баррасӣ кард.",
+        "Суд рассмотрел вопрос ответственности за ущерб."
+      ]
+    ],
+    "63:appeal": [
+      [
+        "The defendant decided to file an appeal.",
+        "Ҷавобгар қарор дод шикояти апеллятсионӣ пешниҳод кунад.",
+        "Ответчик решил подать апелляцию."
+      ],
+      [
+        "The appeal was considered by a higher court.",
+        "Шикоятро суди болоӣ баррасӣ кард.",
+        "Апелляцию рассмотрел вышестоящий суд."
+      ]
+    ],
+    "64:trade-off": [
+      [
+        "There is a trade-off between lower costs and faster delivery.",
+        "Байни хароҷоти камтар ва таҳвили тезтар созиш лозим аст.",
+        "Между более низкими затратами и более быстрой доставкой есть компромисс."
+      ],
+      [
+        "The company considered the trade-off before expanding abroad.",
+        "Ширкат пеш аз тавсеа ба хориҷа манфиату камбудиҳоро баррасӣ кард.",
+        "Компания оценила компромисс перед выходом на зарубежный рынок."
+      ]
+    ],
+    "64:outsourcing": [
+      [
+        "Outsourcing customer support may reduce some expenses.",
+        "Вогузории дастгирии муштариён ба ширкати беруна метавонад баъзе хароҷотро кам кунад.",
+        "Аутсорсинг поддержки клиентов может снизить некоторые расходы."
+      ],
+      [
+        "The business reviewed the risks of outsourcing.",
+        "Корхона хатарҳои вогузори кор ба ширкатҳои берунаро баррасӣ кард.",
+        "Предприятие рассмотрело риски аутсорсинга."
+      ]
+    ],
+    "65:inference": [
+      [
+        "The trained model performs inference on new data.",
+        "Модели омӯзонидашуда аз рӯи додаҳои нав хулосабарорӣ мекунад.",
+        "Обученная модель выполняет инференс на новых данных."
+      ],
+      [
+        "Inference uses the trained model rather than retraining it.",
+        "Ҳангоми хулосабарорӣ модели омӯзонидашуда истифода мешавад, на омӯзиши такрорӣ.",
+        "При инференсе используют обученную модель, а не обучают её заново."
+      ]
+    ],
+    "65:oversight": [
+      [
+        "Human oversight is important when decisions affect people.",
+        "Вақте қарорҳо ба одамон таъсир мерасонанд, назорати инсон муҳим аст.",
+        "Человеческий надзор важен, когда решения затрагивают людей."
+      ],
+      [
+        "The organisation introduced oversight of the automated process.",
+        "Ташкилот назорати раванди худкорро ҷорӣ кард.",
+        "Организация ввела надзор за автоматизированным процессом."
+      ]
+    ],
+    "66:premise": [
+      [
+        "The conclusion depends on whether the premise is true.",
+        "Хулоса аз дуруст будани муқаддимаи мантиқӣ вобаста аст.",
+        "Вывод зависит от истинности посылки."
+      ],
+      [
+        "The student challenged one of the argument's premises.",
+        "Донишҷӯ яке аз пешфарзҳои истидлолро зери шубҳа гузошт.",
+        "Студент поставил под сомнение одну из посылок аргумента."
+      ]
+    ],
+    "66:virtue": [
+      [
+        "Honesty is often considered a virtue.",
+        "Ростқавлӣ аксаран фазилат ҳисобида мешавад.",
+        "Честность часто считается добродетелью."
+      ],
+      [
+        "The discussion explored the meaning of moral virtue.",
+        "Дар муҳокима маънои фазилати ахлоқӣ баррасӣ шуд.",
+        "В ходе обсуждения рассматривалось значение нравственной добродетели."
+      ]
+    ],
+    "67:liability": [
+      [
+        "The loan is a liability on the balance sheet.",
+        "Қарз дар тавозун уҳдадории молиявӣ аст.",
+        "Кредит является обязательством в бухгалтерском балансе."
+      ],
+      [
+        "The business recorded its outstanding liabilities.",
+        "Корхона уҳдадориҳои пардохтнашудаи худро сабт кард.",
+        "Предприятие отразило свои непогашенные обязательства."
+      ]
+    ],
+    "67:asset": [
+      [
+        "The company owns several valuable assets.",
+        "Ширкат чанд дороии арзишманд дорад.",
+        "У компании есть несколько ценных активов."
+      ],
+      [
+        "Cash is listed as an asset on the balance sheet.",
+        "Пули нақд дар тавозун ҳамчун дороӣ нишон дода мешавад.",
+        "Денежные средства отражаются в балансе как актив."
+      ]
+    ],
+    "68:delivery": [
+      [
+        "Her clear delivery helped the audience follow the talk.",
+        "Тарзи равшани баёни ӯ ба шунавандагон барои фаҳмидани суханронӣ ёрӣ дод.",
+        "Её ясная подача помогла аудитории следить за выступлением."
+      ],
+      [
+        "He practised his delivery before the presentation.",
+        "Ӯ пеш аз муаррифӣ тарзи баёни суханро машқ кард.",
+        "Он отрепетировал подачу перед презентацией."
+      ]
+    ],
+    "68:anecdote": [
+      [
+        "She began her speech with a short anecdote.",
+        "Ӯ суханрониашро бо ҳикояи кӯтоҳи воқеӣ оғоз кард.",
+        "Она начала выступление с короткой занимательной истории."
+      ],
+      [
+        "The anecdote illustrated her main point.",
+        "Ҳикояи кӯтоҳ фикри асосии ӯро равшан кард.",
+        "История проиллюстрировала её основную мысль."
+      ]
+    ],
+    "69:equity": [
+      [
+        "The project aims to improve equity in access to education.",
+        "Лоиҳа барои одилона кардани дастрасӣ ба таҳсил равона шудааст.",
+        "Проект направлен на обеспечение справедливого доступа к образованию."
+      ],
+      [
+        "Equity may require different forms of support for different needs.",
+        "Адолат метавонад шаклҳои гуногуни дастгириро барои ниёзҳои гуногун талаб кунад.",
+        "Справедливость может требовать разных форм поддержки для разных потребностей."
+      ]
+    ],
+    "69:accessibility": [
+      [
+        "The centre improved accessibility for wheelchair users.",
+        "Марказ дастрасиро барои истифодабарандагони аробаи маъюбӣ беҳтар кард.",
+        "Центр повысил доступность для людей, пользующихся инвалидными колясками."
+      ],
+      [
+        "Online lessons can improve accessibility for remote learners.",
+        "Дарсҳои онлайн метавонанд дастрасиро барои омӯзандагони дурдаст беҳтар кунанд.",
+        "Онлайн-уроки могут повысить доступность для учащихся из отдалённых районов."
+      ]
+    ],
+    "70:credential": [
+      [
+        "The employer checked her teaching credentials.",
+        "Корфармо ҳуҷҷатҳои тасдиқкунандаи тахассуси омӯзгории ӯро санҷид.",
+        "Работодатель проверил документы, подтверждающие её педагогическую квалификацию."
+      ],
+      [
+        "She earned a professional credential after completing the course.",
+        "Ӯ пас аз хатми курс ҳуҷҷати тасдиқкунандаи тахассуси касбӣ гирифт.",
+        "Она получила профессиональный сертификат после окончания курса."
+      ]
+    ],
+    "70:transferable": [
+      [
+        "Communication is a transferable skill.",
+        "Муошират маҳоратест, ки дар соҳаҳои дигар низ истифода мешавад.",
+        "Коммуникация — навык, применимый в разных сферах."
+      ],
+      [
+        "He identified transferable skills from his previous job.",
+        "Ӯ маҳоратҳои кори пешинаашро, ки дар касби дигар истифода мешаванд, муайян кард.",
+        "Он определил навыки с прежней работы, применимые в другой профессии."
+      ]
+    ],
+    "71:inference": [
+      [
+        "The reader made an inference from the available evidence.",
+        "Хонанда аз далелҳои дастрас хулосаи мантиқӣ баровард.",
+        "Читатель сделал умозаключение на основе имеющихся доказательств."
+      ],
+      [
+        "A valid inference must follow from its premises.",
+        "Хулосаи дуруст бояд аз муқаддимаҳои мантиқӣ барояд.",
+        "Обоснованный вывод должен следовать из своих посылок."
+      ]
+    ],
+    "71:correlation": [
+      [
+        "The graph shows a correlation, not necessarily causation.",
+        "График ҳамбастагиро нишон медиҳад, на ҳатман робитаи сабабу натиҷаро.",
+        "График показывает корреляцию, но не обязательно причинную связь."
+      ],
+      [
+        "Researchers examined the correlation between two variables.",
+        "Муҳаққиқон ҳамбастагии байни ду тағйирёбандаро таҳқиқ карданд.",
+        "Исследователи изучили корреляцию между двумя переменными."
+      ]
+    ]
+  },
+  "grammar": [
+    [
+      "Provided that / as long as — conditional conjunctions. They introduce a condition that must be met for the outcome: Provided that both parties agree, we can sign. Negative: We won't sign unless both parties agree. Question: Can we proceed if all the terms are acceptable? In future conditions, normally use the present tense in the condition clause.",
+      "Provided that / as long as — пайвандакҳои шартӣ: ба шарте ки. Provided that both parties agree, we can sign. Инкорӣ: We won't sign unless both parties agree. Саволӣ: Can we proceed if all the terms are acceptable? Дар қисми шарт барои оянда одатан замони ҳозира истифода мешавад.",
+      "Provided that / as long as — условные союзы: при условии, что. Provided that both parties agree, we can sign. Отрицание: We won't sign unless both parties agree. Вопрос: Can we proceed if all the terms are acceptable? В придаточном будущего условия обычно используется настоящее время."
+    ],
+    [
+      "Passive Reporting — subject + be + reporting verb + infinitive. Active: Analysts expect prices to rise. Passive: Prices are expected to rise. Negative: Prices aren't expected to fall. Question: Are prices expected to rise? Yes, they are. Use to be for current states and to have + participle for earlier events.",
+      "Passive Reporting — хабардиҳӣ бо тарзи маҷҳул. Subject + be + феъли хабардиҳии шакли сеюм + масдар. Маълум: Analysts expect prices to rise. Маҷҳул: Prices are expected to rise. Инкорӣ: Prices aren't expected to fall. Саволӣ: Are prices expected to rise? Yes, they are. Барои ҳолати ҳозира to be ва барои воқеаи пештар to have + шакли сеюми феъл.",
+      "Passive Reporting — пассивные конструкции сообщения. Subject + be + третья форма глагола сообщения + инфинитив. Active: Analysts expect prices to rise. Passive: Prices are expected to rise. Отрицание: Prices aren't expected to fall. Вопрос: Are prices expected to rise? Yes, they are. Для текущего состояния to be, для более раннего события to have + причастие."
+    ],
+    [
+      "Past Modal Passive — may/might/could + have been + past participle. The results may have been influenced by bias (a possible earlier event). The results might not have been checked. Could the sample have been contaminated? Compare must have been (strong deduction) and can't have been (deduced impossibility).",
+      "Past Modal Passive — тарзи маҷҳули гузашта бо феъли модалӣ. May/might/could + have been + шакли сеюми феъл. The results may have been influenced by bias (эҳтимоли амали гузашта). The results might not have been checked. Could the sample have been contaminated? Must have been — хулосаи қавӣ; can't have been — хулосаи ғайриимкон будан.",
+      "Past Modal Passive — модальный пассив в прошлом. May/might/could + have been + причастие. The results may have been influenced by bias (возможное прошлое событие). The results might not have been checked. Could the sample have been contaminated? Must have been — сильный вывод; can't have been — вывод о невозможности."
+    ],
+    [
+      "Conditional Inversion with were — formal alternative to if + subject + were. If the system were more transparent, users might trust it. Were the system more transparent, users might trust it. Negative: Were it not for this rule, data might be misused. For ordinary speech, the if-clause is more natural.",
+      "Conditional Inversion with were — чаппагии тартиби калимаҳо дар шарти расмӣ. If the system were more transparent, users might trust it. Were the system more transparent, users might trust it. Инкорӣ: Were it not for this rule, data might be misused. Дар гуфтори оддӣ сохти if табиитар аст.",
+      "Conditional Inversion with were — инверсия в формальном условии. If the system were more transparent, users might trust it. Were the system more transparent, users might trust it. Отрицание: Were it not for this rule, data might be misused. В обычной речи конструкция с if естественнее."
+    ],
+    [
+      "Passive Reporting + Perfect Infinitive — report an event earlier than the reporting time. The agreement is believed to have reduced tensions. The agreement is not believed to have solved every issue. Is it believed to have helped? Compare is believed to reduce (general/current) and is believed to have reduced (earlier).",
+      "Passive Reporting + Perfect Infinitive — хабардиҳии маҷҳул дар бораи амали пештар. The agreement is believed to have reduced tensions. The agreement is not believed to have solved every issue. Is it believed to have helped? Муқоиса: is believed to reduce (ҳолати умумӣ ё ҳозира), is believed to have reduced (амали пештар).",
+      "Passive Reporting + Perfect Infinitive — пассивное сообщение о более раннем событии. The agreement is believed to have reduced tensions. The agreement is not believed to have solved every issue. Is it believed to have helped? Сравните is believed to reduce (общее/текущее) и is believed to have reduced (раннее)."
+    ],
+    [
+      "What-cleft — a structure that emphasizes one part of a statement. Ordinary: Our response matters most. Emphatic: What matters most is our response. What I need is a little support. Negative: What I don't want is more pressure. Use what + clause + be + emphasized information.",
+      "What-cleft — сохт барои таъкид кардани қисми ҷумла. Оддӣ: Our response matters most. Бо таъкид: What matters most is our response. What I need is a little support. Инкорӣ: What I don't want is more pressure. What + ҷумлаи пайрав + be + маълумоти таъкидшаванда.",
+      "What-cleft — конструкция для смыслового выделения части высказывания. Обычное: Our response matters most. С выделением: What matters most is our response. What I need is a little support. Отрицание: What I don't want is more pressure. What + придаточное + be + выделяемая информация."
+    ],
+    [
+      "Although / even though — concession. Although the evidence is limited, the claim deserves attention. Even though we disagree, we can discuss it. Do not add but to the same although construction. Contrast: Despite the limited evidence, the claim deserves attention. Despite takes a noun or -ing, although takes a clause.",
+      "Although / even though — ҷумлаи пайрави хилоф (бо вуҷуди он ки). Although the evidence is limited, the claim deserves attention. Even though we disagree, we can discuss it. Дар ҳамин сохт but илова накунед. Муқоиса: Despite the limited evidence, the claim deserves attention. Пас аз despite исм ё -ing, пас аз although ҷумла меояд.",
+      "Although / even though — уступительные придаточные. Although the evidence is limited, the claim deserves attention. Even though we disagree, we can discuss it. Не добавляйте but в ту же конструкцию с although. Сравните: Despite the limited evidence, the claim deserves attention. Despite + существительное/-ing, although + придаточное."
+    ],
+    [
+      "Deny + perfect gerund — deny having + past participle emphasizes a prior action. The journalist denied having invented the quotation. Deny + -ing is also possible: She denied inventing it. Question: Did she deny having written it? Yes, she did. Avoid deny to do.",
+      "Deny + perfect gerund — deny having + шакли сеюми феъл амали пештарро инкор мекунад. The journalist denied having invented the quotation. Deny + -ing ҳам мумкин аст: She denied inventing it. Саволӣ: Did she deny having written it? Yes, she did. Deny to do нодуруст аст.",
+      "Deny + perfect gerund — deny having + причастие подчёркивает отрицание более раннего действия. The journalist denied having invented the quotation. Deny + -ing также возможно: She denied inventing it. Вопрос: Did she deny having written it? Yes, she did. Deny to do неверно."
+    ],
+    [
+      "Inverted Third Conditional — imagined alternative to a past event. If the city had invested earlier, costs might have been lower. Formal: Had the city invested earlier, costs might have been lower. Negative: Had it not invested, the costs would have risen. Result: would/could/might have + past participle.",
+      "Third Conditional бо чаппагии тартиби калимаҳо — шарти ғайривоқеии гузашта. If the city had invested earlier, costs might have been lower. Расмӣ: Had the city invested earlier, costs might have been lower. Инкорӣ: Had it not invested, the costs would have risen. Натиҷа: would/could/might have + шакли сеюми феъл.",
+      "Inverted Third Conditional — нереальное условие в прошлом. If the city had invested earlier, costs might have been lower. Формально: Had the city invested earlier, costs might have been lower. Отрицание: Had it not invested, the costs would have risen. Результат: would/could/might have + причастие."
+    ],
+    [
+      "Not only ... but also — addition with emphasis. Ordinary: She not only delegated tasks but also offered support. Fronted: Not only did she delegate tasks, but she also offered support. Invert auxiliary and subject only when not only fronts the clause. With be: Not only was she supportive, but she was also decisive.",
+      "Not only ... but also — на танҳо ... балки инчунин. Оддӣ: She not only delegated tasks but also offered support. Бо таъкид дар аввал: Not only did she delegate tasks, but she also offered support. Танҳо ҳангоми дар аввали ҷумла омадани not only феъли ёридиҳанда пеш аз мубтадо меояд. Бо be: Not only was she supportive, but she was also decisive.",
+      "Not only ... but also — не только ... но и. Обычно: She not only delegated tasks but also offered support. При вынесении в начало: Not only did she delegate tasks, but she also offered support. Инверсия только при вынесении not only в начало придаточного. С be: Not only was she supportive, but she was also decisive."
+    ],
+    [
+      "Third Conditional — past condition and unreal past result. If we had checked the regulations, we would have avoided the delay. Formal: Had we checked the regulations, we would have avoided the delay. Negative: If we hadn't checked, we might have made a mistake. Question: What would have happened if we had waited?",
+      "Third Conditional — ҷумлаи шартии навъи сеюм: шарт ва натиҷаи ғайривоқеии гузашта. If we had checked the regulations, we would have avoided the delay. Расмӣ: Had we checked the regulations, we would have avoided the delay. Инкорӣ: If we hadn't checked, we might have made a mistake. Саволӣ: What would have happened if we had waited?",
+      "Third Conditional — условное предложение третьего типа: нереальное условие и результат в прошлом. If we had checked the regulations, we would have avoided the delay. Формально: Had we checked the regulations, we would have avoided the delay. Отрицание: If we hadn't checked, we might have made a mistake. Вопрос: What would have happened if we had waited?"
+    ],
+    [
+      "Perfect gerund after deny — refer to an earlier alleged action. The witness denied having seen the document. Compare The witness admitted having seen it. Negative form: He admitted not having read it. Question: Did the witness deny having signed the form? The perfect gerund is having + past participle.",
+      "Perfect gerund баъд аз deny — амали пештар, ки инкор мешавад. The witness denied having seen the document. Муқоиса: The witness admitted having seen it. Шакли инкорӣ: He admitted not having read it. Саволӣ: Did the witness deny having signed the form? Having + шакли сеюми феъл.",
+      "Perfect gerund после deny — отсылка к более раннему предполагаемому действию. The witness denied having seen the document. Сравните The witness admitted having seen it. Отрицательная форма: He admitted not having read it. Вопрос: Did the witness deny having signed the form? Having + причастие."
+    ],
+    [
+      "While / whereas — contrasting facts. While global trade creates opportunities, it can also increase inequality. Some firms benefit, whereas others face higher costs. Use a full clause after while/whereas. While may also mean during the time that: I read while I waited.",
+      "While / whereas — муқоисаи далелҳои гуногун. While global trade creates opportunities, it can also increase inequality. Some firms benefit, whereas others face higher costs. Пас аз while/whereas ҷумлаи пурра меояд. While инчунин маънои ҳангоми иҷрои амалро дорад: I read while I waited.",
+      "While / whereas — противопоставление фактов. While global trade creates opportunities, it can also increase inequality. Some firms benefit, whereas others face higher costs. После while/whereas употребляется придаточное. While также значит «в то время как»: I read while I waited."
+    ],
+    [
+      "Passive Infinitive — to be + past participle. The model needs to be evaluated before deployment. The output does not need to be rewritten. Question: Does the system need to be updated? Yes, it does. Compare need to evaluate (subject performs action) with need to be evaluated (subject receives action).",
+      "Passive Infinitive — масдари тарзи маҷҳул: to be + шакли сеюми феъл. The model needs to be evaluated before deployment. The output does not need to be rewritten. Саволӣ: Does the system need to be updated? Yes, it does. Муқоиса: need to evaluate (амалро иҷро кардан), need to be evaluated (мавриди амал қарор гирифтан).",
+      "Passive Infinitive — страдательный инфинитив: to be + причастие. The model needs to be evaluated before deployment. The output does not need to be rewritten. Вопрос: Does the system need to be updated? Yes, it does. Compare need to evaluate (действующий субъект) and need to be evaluated (объект действия)."
+    ],
+    [
+      "Mandative Subjunctive — formal recommendation or necessity. It is essential that every claim be examined. They recommended that he examine the evidence. Negative: It is vital that he not ignore it. Use the base verb for all subjects. British English also often uses should + base verb: It is essential that it should be examined.",
+      "Mandative Subjunctive — шакли расмии тавсия ё зарурат. It is essential that every claim be examined. They recommended that he examine the evidence. Инкорӣ: It is vital that he not ignore it. Барои ҳамаи шахсҳо феъли асосӣ истифода мешавад. Дар англисии бритониёӣ should + феъли асосӣ низ маъмул аст.",
+      "Mandative Subjunctive — формальное сослагательное наклонение для рекомендации или необходимости. It is essential that every claim be examined. They recommended that he examine the evidence. Отрицание: It is vital that he not ignore it. Начальная форма для всех лиц. В британском английском часто употребляется should + глагол."
+    ],
+    [
+      "Future Perfect — action completed by a future time. By the time payment arrives, we will have paid the rent. Negative: We won't have finished by Friday. Question: Will you have completed the budget by Monday? Yes, I will. Form: will have + past participle. Use by + deadline.",
+      "Future Perfect — замони ояндаи анҷомёфта: амал то вақти муайян дар оянда ба анҷом мерасад. By the time payment arrives, we will have paid the rent. Инкорӣ: We won't have finished by Friday. Саволӣ: Will you have completed the budget by Monday? Yes, I will. Will have + шакли сеюми феъл. By + муҳлати ниҳоӣ.",
+      "Future Perfect — будущее совершённое время: действие завершится к определённому моменту. By the time payment arrives, we will have paid the rent. Отрицание: We won't have finished by Friday. Вопрос: Will you have completed the budget by Monday? Yes, I will. Will have + третья форма глагола. By + срок."
+    ],
+    [
+      "Negative-adverb inversion — formal emphasis with rarely, never, seldom. Ordinary: Speakers rarely succeed without preparation. Inverted: Rarely do speakers succeed without preparation. Never have I seen such an audience. Use do/does/did when there is no auxiliary; otherwise invert the existing auxiliary or be.",
+      "Чаппагии тартиби калимаҳо бо rarely, never, seldom — таъкиди расмӣ. Оддӣ: Speakers rarely succeed without preparation. Таъкид: Rarely do speakers succeed without preparation. Never have I seen such an audience. Агар феъли ёридиҳанда набошад, do/does/did истифода кунед; вагарна феъли мавҷударо пеш аз мубтадо гузоред.",
+      "Инверсия после rarely, never, seldom — формальное усиление. Обычно: Speakers rarely succeed without preparation. Инверсия: Rarely do speakers succeed without preparation. Never have I seen such an audience. При отсутствии вспомогательного глагола используйте do/does/did; иначе инвертируйте имеющийся глагол или be."
+    ],
+    [
+      "Despite / in spite of — concession followed by a noun, pronoun or -ing. Despite having limited resources, the group expanded. Despite the cost, they continued. For a clause use although: Although resources were limited, they expanded. Despite the fact that + clause is also correct. No of after despite.",
+      "Despite / in spite of — бо вуҷуди чизе. Пас аз онҳо исм, ҷонишин ё -ing меояд. Despite having limited resources, the group expanded. Despite the cost, they continued. Барои ҷумла although истифода мешавад: Although resources were limited, they expanded. Despite the fact that + ҷумла низ дуруст аст. Пас аз despite of намеояд.",
+      "Despite / in spite of — несмотря на: существительное, местоимение или -ing. Despite having limited resources, the group expanded. Despite the cost, they continued. Для придаточного используйте although: Although resources were limited, they expanded. Despite the fact that + придаточное также верно. После despite не ставится of."
+    ],
+    [
+      "Perfect Participle Clause — having + past participle describes an action earlier than the main one, normally by the same subject. Having completed the course, she applied for a job. Negative: Not having prepared, he felt nervous. Passive: Having been trained, she started work. Make sure the subject of both actions is the same.",
+      "Perfect Participle Clause — ибораи сифати феълӣ бо having + шакли сеюми феъл, амал пеш аз амали асосӣ ва бо ҳамон иҷрокунанда. Having completed the course, she applied for a job. Инкорӣ: Not having prepared, he felt nervous. Маҷҳул: Having been trained, she started work. Иҷрокунандаи ҳар ду амал бояд як шахс бошад.",
+      "Perfect Participle Clause — причастный оборот having + причастие: предшествующее действие того же субъекта. Having completed the course, she applied for a job. Отрицание: Not having prepared, he felt nervous. Пассив: Having been trained, she started work. Убедитесь, что субъект обоих действий один и тот же."
+    ],
+    [
+      "Just because ... does not mean ... — reject an insufficient inference. Just because two events occur together does not mean that one causes the other. Just because a claim is popular doesn't make it true. Compare although for concession. The structure distinguishes a reason or observation from a justified conclusion.",
+      "Just because ... does not mean ... — рад кардани хулосаи беасос. Just because two events occur together does not mean that one causes the other. Just because a claim is popular doesn't make it true. Although барои гузашт истифода мешавад. Ин сохт сабаб ё мушоҳидаро аз хулосаи асоснок ҷудо мекунад.",
+      "Just because ... does not mean ... — отклонение недостаточно обоснованного вывода. Just because two events occur together does not mean that one causes the other. Just because a claim is popular doesn't make it true. Although выражает уступку. Конструкция отделяет наблюдение или причину от обоснованного вывода."
+    ]
+  ],
+  "quiz": [
+    [
+      "We can sign the contract provided that both parties ___ the terms.",
+      "accept",
+      "will accepted",
+      "would accepted"
+    ],
+    [
+      "You may use the room as long as you ___ it clean.",
+      "keep",
+      "kept",
+      "keeping"
+    ],
+    [
+      "Prices are expected ___ next year.",
+      "to rise",
+      "rising",
+      "rise"
+    ],
+    [
+      "The company is believed ___ its forecast yesterday.",
+      "to have revised",
+      "to revise yesterday",
+      "having revised"
+    ],
+    [
+      "The results may ___ influenced by bias.",
+      "have been",
+      "have",
+      "be being"
+    ],
+    [
+      "Could the sample ___ contaminated before the test?",
+      "have been",
+      "having been",
+      "have"
+    ],
+    [
+      "___ the system more transparent, users might trust it.",
+      "Were",
+      "Was it",
+      "If were"
+    ],
+    [
+      "Were it not for the rules, the information ___ be misused.",
+      "might",
+      "might to",
+      "will to"
+    ],
+    [
+      "The agreement is believed ___ tensions last year.",
+      "to have reduced",
+      "to reduce last year",
+      "reducing"
+    ],
+    [
+      "The envoy is said to ___ arrived yesterday.",
+      "have",
+      "be",
+      "having"
+    ],
+    [
+      "What ___ most is how we respond.",
+      "matters",
+      "matter",
+      "are mattering"
+    ],
+    [
+      "What I need ___ more time.",
+      "is",
+      "be",
+      "being"
+    ],
+    [
+      "___ the evidence was limited, the writer made a strong argument.",
+      "Although",
+      "Despite",
+      "In spite of"
+    ],
+    [
+      "Despite ___ evidence, the author presented a cautious conclusion.",
+      "limited",
+      "it was limited",
+      "was limited"
+    ],
+    [
+      "The reporter denied ___ invented the quote.",
+      "having",
+      "to have",
+      "have"
+    ],
+    [
+      "She denied ___ the article.",
+      "writing",
+      "to write",
+      "write"
+    ],
+    [
+      "___ the city invested earlier, costs might have been lower.",
+      "Had",
+      "Has",
+      "Did"
+    ],
+    [
+      "If we had acted earlier, we ___ the damage.",
+      "might have reduced",
+      "might reduce",
+      "might had reduced"
+    ],
+    [
+      "Not only ___ she delegate tasks, but she also offered support.",
+      "did",
+      "does she",
+      "was"
+    ],
+    [
+      "Not only ___ he helpful, but he was also patient.",
+      "was",
+      "did",
+      "has"
+    ],
+    [
+      "Had we checked the rules, we ___ the delay.",
+      "would have avoided",
+      "will avoid",
+      "would avoided"
+    ],
+    [
+      "If the supplier hadn't responded, we would ___ cancelled the order.",
+      "have",
+      "be",
+      "had"
+    ],
+    [
+      "The witness denied ___ seen the document.",
+      "having",
+      "to have",
+      "have"
+    ],
+    [
+      "He admitted not ___ the agreement before signing it.",
+      "having read",
+      "to read",
+      "have read"
+    ],
+    [
+      "While some firms benefited, ___ faced higher costs.",
+      "others",
+      "another firms",
+      "the other firms was"
+    ],
+    [
+      "Some sectors grew, ___ others declined.",
+      "whereas",
+      "despite",
+      "because of"
+    ],
+    [
+      "The report needs ___ checked before publication.",
+      "to be",
+      "being to",
+      "be to"
+    ],
+    [
+      "Does this model need to ___ evaluated?",
+      "be",
+      "been",
+      "being"
+    ],
+    [
+      "It is essential that every claim ___ examined.",
+      "be",
+      "is being",
+      "being"
+    ],
+    [
+      "They recommended that she ___ the evidence again.",
+      "examine",
+      "examines",
+      "examining"
+    ],
+    [
+      "By next June, we ___ the project.",
+      "will have completed",
+      "will completing",
+      "will have complete"
+    ],
+    [
+      "Will you have ___ the budget by Friday?",
+      "finished",
+      "finish",
+      "finishing"
+    ],
+    [
+      "Rarely ___ speakers succeed without preparation.",
+      "do",
+      "are",
+      "they"
+    ],
+    [
+      "Never ___ I heard such a convincing speech before.",
+      "have",
+      "do",
+      "did have"
+    ],
+    [
+      "Despite ___ limited resources, the group continued.",
+      "having",
+      "have",
+      "they had"
+    ],
+    [
+      "___ the high costs, the centre remained open.",
+      "In spite of",
+      "Although",
+      "Even though"
+    ],
+    [
+      "___ completed the course, she applied for a job.",
+      "Having",
+      "Have",
+      "Had"
+    ],
+    [
+      "Having been ___, she was ready to begin work.",
+      "trained",
+      "train",
+      "training"
+    ],
+    [
+      "Just because a claim is popular doesn't ___ it true.",
+      "make",
+      "makes",
+      "making"
+    ],
+    [
+      "Just because two events occur together does not ___ that one causes the other.",
+      "mean",
+      "means",
+      "meaning"
+    ]
+  ]
+}
