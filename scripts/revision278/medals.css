@@ -29,7 +29,7 @@
 .journey180.journey277 .stop180 .platform180.medal278 svg{display:none}
 .journey180.journey277 .stop180 .platform180.medal278{font-size:0}
 .medalArt278{
- position:relative;display:block;width:55px;height:50px;pointer-events:none;z-index:1;
+ position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:block;width:55px;height:50px;pointer-events:none;z-index:1;
  filter:drop-shadow(0 2px 1px #21334170);font-style:normal;line-height:1;
 }
 .medalPiece278{position:absolute;display:block;font-style:normal}
@@ -92,4 +92,4 @@
  box-shadow:inset 0 0 0 2px #fff8dd,0 4px 0 #a18149,0 7px 9px #3b59344d!important;
  background:linear-gradient(145deg,#fffef3,#fff0c8 70%,#f5dfac)!important;
 }
-@media(max-width:355px){.medalArt278{transform:scale(.91);transform-origin:center}.journey180.journey277 .stop180>span{padding-left:11px;padding-right:11px}}
+@media(max-width:355px){.medalArt278{transform:translate(-50%,-50%) scale(.91);transform-origin:center}.journey180.journey277 .stop180>span{padding-left:11px;padding-right:11px}}

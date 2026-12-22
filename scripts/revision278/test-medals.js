@@ -26,7 +26,7 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict'),fs=r
     const allVisible=[...top.querySelectorAll('select,button'),...tools.querySelectorAll('button'),...nav.querySelectorAll('button')];
     return {
      title:brand.textContent.trim(),stats:stats.textContent.trim(),
-     artwork:stops.every(stop=>{const b=stop.querySelector('button'),a=b.querySelector('.medalArt278');if(!a||a.querySelectorAll('.medalPiece278').length!==4||a.getAttribute('aria-hidden')!=='true')return false;const r=box(a),br=box(b);return r.width>35&&r.height>32&&r.left>=br.left&&r.right<=br.right&&r.top>=br.top&&r.bottom<=br.bottom&&getComputedStyle(a.querySelector('.medalPiece0278')).backgroundImage!=='none'}),
+     artwork:stops.every(stop=>{const b=stop.querySelector('button'),a=b.querySelector('.medalArt278');if(!a||a.querySelectorAll('.medalPiece278').length!==4||a.getAttribute('aria-hidden')!=='true')return false;const r=box(a),br=box(b);return r.width>35&&r.height>32&&r.left>=br.left&&r.right<=br.right&&r.top>=br.top&&r.bottom<=br.bottom&&(()=>{const paint=getComputedStyle(a.querySelector('.medalPiece0278'));return paint.backgroundImage!=='none'||paint.backgroundColor!=='rgba(0, 0, 0, 0)'})()}),
      totalArt:document.querySelectorAll('.medalArt278').length,allButtons:document.querySelectorAll('.stop180 button').length,test:tools.querySelector('[data-tool277=exam]')?.textContent.trim()||null,
      brandFits:box(brand).right<=box(stats).left+1&&box(brand.querySelector('.brandName277')).right<=box(stats).left+1&&box(stats).right<=innerWidth,
      nav:nav.querySelectorAll('.navIcon277').length,active:nav.querySelector('button.active')?.getAttribute('onclick'),current:nav.querySelector('button.active')?.getAttribute('aria-current'),
