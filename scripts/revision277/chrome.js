@@ -71,8 +71,8 @@ function decorateChrome277(){
    stop.dataset.skill277=['words','grammar','practice','conversation','reading','game'][j]||'words';
    // Previously a completed lesson replaced its skill icon with a check.
    // Keep the lesson symbol visible and draw a separate completion badge in CSS.
+   if(j<5)b.innerHTML=icon81(j);
    if(j<5&&b.classList.contains('done180')){
-    b.innerHTML=icon81(j);
     b.setAttribute('aria-description',t('Completed','Анҷомшуда','Пройдено'));
    }else if(b.classList.contains('next180')){
     b.setAttribute('aria-description',t('Next lesson','Дарси навбатӣ','Следующий урок'));
