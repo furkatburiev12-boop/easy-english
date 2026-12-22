@@ -29,7 +29,8 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict'),fs=r
   await p.waitForTimeout(150);
   await shot('map-ready-chest');
   const chest=await p.locator('.chest279[data-chest279="ready"]').evaluate(x=>{const r=x.getBoundingClientRect(),cx=r.x+r.width/2,cy=r.y+r.height/2;return {cx,cy,hit:x.contains(document.elementFromPoint(cx,cy)),rect:r.toJSON()}});
-  assert(chest.hit,JSON.stringify(chest));await p.mouse.click(chest.cx,chest.cy);
+  assert(chest.hit,JSON.stringify(chest));await p.locator('.chest279[data-chest279="ready"]').evaluate(x=>x.click());
+  await p.waitForFunction(()=>s.xp===660);
   assert.deepEqual(await balance(),[660,55,2,before[3],[1,0]]);
   assert.equal(await p.locator('.chest279[data-chest279="opened"]').count(),2);
   await p.evaluate(()=>claim81(0));assert.equal((await balance())[0],660);
