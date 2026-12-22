@@ -9,7 +9,7 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict'),fs=r
   p.on('pageerror',e=>errors.push(e.message));old.on('pageerror',e=>errors.push(e.message));
   const url='http://127.0.0.1:'+server.address().port;
   await Promise.all([p.goto(url+'/next/lessons.html'),old.goto(url+'/base/lessons.html')]);
-  const setup=async(page,lang,theme,width)=>{await page.setViewportSize({width,height:850});await page.evaluate(([l,t])=>{s.lang=l;s.theme=t;s.xp=635;s.hearts=3;s.done=['0-0','0-1'];s.saved=['hello'];s.sound=false;applyTheme();home()},[lang,theme])};
+  const setup=async(page,lang,theme,width)=>{await page.setViewportSize({width,height:850});await page.evaluate(([l,t])=>{s.lang=l;s.theme=t;s.xp=635;s.hearts=3;s.done=['0-0','0-1'];s.saved=['hello'];s.sound=false;vl206=-1;vt206=-1;vs206=false;vp206=0;applyTheme();home()},[lang,theme])};
   const shot=async(name)=>{if(preview){fs.mkdirSync(preview,{recursive:true});await p.evaluate(()=>window.scrollTo(0,0));await p.screenshot({path:path.join(preview,name+'.png'),animations:'disabled'})}};
   const controls=page=>page.evaluate(()=>Array.from(document.querySelectorAll('main article > button'),b=>({id:b.id,call:b.getAttribute('onclick')||'',label:b.getAttribute('aria-label')||b.textContent.trim()})).sort((x,y)=>JSON.stringify(x).localeCompare(JSON.stringify(y))));
   const vocabContent=page=>page.evaluate(()=>Array.from(document.querySelectorAll('#results206>section'),x=>x.textContent.trim()));
@@ -34,7 +34,8 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict'),fs=r
    for(const page of [p,old])await page.evaluate(()=>vocab206());
    await fits('vocab');assert.deepEqual(await vocabContent(p),await vocabContent(old),'all visible dictionary examples and vocabulary preserved');
    await shot('vocabulary-'+theme+'-'+lang);
-   for(const page of [p,old])await page.locator('#q206').fill('hello');
+   const sample=await old.locator('#results206 .word b').first().textContent();
+   for(const page of [p,old])await page.locator('#q206').fill(sample.trim());
    assert.deepEqual(await vocabContent(p),await vocabContent(old));assert(await p.locator('#results206>section').count()>0);
    const star=p.locator('#results206 .word button[aria-pressed]').first(),val=await star.getAttribute('aria-pressed');await star.click();assert.notEqual(await star.getAttribute('aria-pressed'),val);await star.click();assert.equal(await star.getAttribute('aria-pressed'),val);
    for(const page of [p,old]){
