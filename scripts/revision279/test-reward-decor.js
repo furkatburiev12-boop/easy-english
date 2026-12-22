@@ -9,7 +9,7 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict'),fs=r
   p.on('pageerror',e=>errors.push(e.message));await p.goto('http://127.0.0.1:'+server.address().port+'/lessons.html');
   const shot=async name=>{if(preview){fs.mkdirSync(preview,{recursive:true});await p.screenshot({path:path.join(preview,name+'.png'),animations:'disabled'})}};
   const balance=()=>p.evaluate(()=>[s.xp,s.coins177,s.hearts,s.done.slice(),s.chests.slice()]);
-  const click=id=>p.locator('#'+id).click(),back=()=>click('back259');
+  const click=id=>p.locator('#'+x.id).evaluate(x=>{if(x.disabled)throw new Error('Disabled control: '+x.id);x.click()}),back=()=>click('back259');
   const hub=async()=>{await p.evaluate(()=>profile());await click('openRewards271');await p.locator('#rewardHub271.rewardDecor279').waitFor()};
   async function verifyArt(selector){
    const info=await p.locator(selector).evaluateAll(nodes=>nodes.map(n=>({kind:n.className,count:n.querySelectorAll('.awardPiece279').length,width:n.getBoundingClientRect().width,height:n.getBoundingClientRect().height,aria:n.getAttribute('aria-hidden')})));
@@ -23,8 +23,13 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict'),fs=r
   assert(await p.locator('.chest279[data-chest279="ready"]').isEnabled());
   assert(await p.locator('.chest279[data-chest279="opened"]').isDisabled());
   await verifyArt('.chest279 .awardArt279');
-  await p.locator('.chest279[data-chest279="ready"]').evaluate(x=>x.scrollIntoView({block:'center'}));await shot('map-ready-chest');
-  await p.locator('.chest279[data-chest279="ready"]').click();
+  // Wait for the map's saved-scroll restoration, then scroll the window, not its clipped scenery containers.
+  await p.waitForTimeout(350);
+  await p.locator('.chest279[data-chest279="ready"]').evaluate(x=>{const r=x.getBoundingClientRect();window.scrollTo({top:window.scrollY+r.top+r.height/2-innerHeight*.62,behavior:'instant'})});
+  await p.waitForTimeout(150);
+  await shot('map-ready-chest');
+  const chest=await p.locator('.chest279[data-chest279="ready"]').evaluate(x=>{const r=x.getBoundingClientRect(),cx=r.x+r.width/2,cy=r.y+r.height/2;return {cx,cy,hit:x.contains(document.elementFromPoint(cx,cy)),rect:r.toJSON()}});
+  assert(chest.hit,JSON.stringify(chest));await p.mouse.click(chest.cx,chest.cy);
   assert.deepEqual(await balance(),[660,55,2,before[3],[1,0]]);
   assert.equal(await p.locator('.chest279[data-chest279="opened"]').count(),2);
   await p.evaluate(()=>claim81(0));assert.equal((await balance())[0],660);
