@@ -9,7 +9,7 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict'),fs=r
   p.on('pageerror',e=>errors.push(e.message));await p.goto('http://127.0.0.1:'+server.address().port+'/lessons.html');
   const shot=async name=>{if(preview){fs.mkdirSync(preview,{recursive:true});await p.screenshot({path:path.join(preview,name+'.png'),animations:'disabled'})}};
   const balance=()=>p.evaluate(()=>[s.xp,s.coins177,s.hearts,s.done.slice(),s.chests.slice()]);
-  const click=id=>p.locator('#'+x.id).evaluate(x=>{if(x.disabled)throw new Error('Disabled control: '+x.id);x.click()}),back=()=>click('back259');
+  const click=id=>p.locator('#'+id).evaluate(x=>{if(x.disabled)throw new Error('Disabled control: '+x.id);x.click()}),back=()=>click('back259');
   const hub=async()=>{await p.evaluate(()=>profile());await click('openRewards271');await p.locator('#rewardHub271.rewardDecor279').waitFor()};
   async function verifyArt(selector){
    const info=await p.locator(selector).evaluateAll(nodes=>nodes.map(n=>({kind:n.className,count:n.querySelectorAll('.awardPiece279').length,width:n.getBoundingClientRect().width,height:n.getBoundingClientRect().height,aria:n.getAttribute('aria-hidden')})));
