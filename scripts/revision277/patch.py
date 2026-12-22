@@ -10,6 +10,8 @@ assert manifest['revision']==276 and hashlib.sha256(raw).hexdigest()==manifest['
 assert len(manifest['packs'])==25
 source=raw.decode()
 changes=[
+ # Finish chrome layout before the existing navigation restores scroll.
+ ('try{v.render()}finally{nesting--}\n    if(restore&&view===v)window.scrollTo(0,v.scroll||0);','try{v.render();decorateChrome277()}finally{nesting--}\n    if(restore&&view===v)window.scrollTo(0,v.scroll||0);'),
  ("save=function(){save177();document.getElementById('stats').textContent='❤️ '+s.hearts+' ⭐ '+s.xp+' 🪙 '+(s.coins177||0)};",(here/'stats.js').read_text()+"\nsave=function(){save177();renderStats277()};"),
  ('function queueDecorate270(){\n if(!decorateQueued270){decorateQueued270=true;queueMicrotask(()=>{enhance270();decorateLesson275();decorateTabs276()})}\n}',(here/'chrome.js').read_text()+'\nfunction queueDecorate270(){\n if(!decorateQueued270){decorateQueued270=true;queueMicrotask(()=>{enhance270();decorateLesson275();decorateTabs276();decorateChrome277()})}\n}'),
  ('</style><header>','</style><style id="chromeStyle277">\n'+(here/'chrome.css').read_text()+'</style><header>')
