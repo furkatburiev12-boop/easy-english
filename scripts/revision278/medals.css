@@ -1,0 +1,95 @@
+/* Sculpted, hand-painted-style treasures for the existing 3D learning road.
+   All dimensions and hit targets remain the same as revision 277. */
+.journey180.journey277 .stop180 .platform180.medal278{
+ border:4px solid #ffe8a3!important;border-radius:27px;
+ box-shadow:inset 0 2px 2px #fff9,inset 0 -4px 6px #35213960,
+  0 3px 0 #e4b75e,0 6px 0 #a96d28,0 9px 0 #ffe298,0 12px 0 #9b692e,0 14px 0 #785025,0 17px 11px #254a365c!important;
+}
+/* Fine line inside the gold rim, softly lit corner studs, and polished enamel. */
+.journey180.journey277 .stop180 .platform180.medal278::before{
+ inset:3px;border:1px solid #fff0bdb0;border-radius:20px;
+ background:
+  radial-gradient(circle at 13% 14%,#fff9c8 0 1.6px,#cd9953 1.9px 2.5px,transparent 2.7px),
+  radial-gradient(circle at 87% 14%,#fff9c8 0 1.6px,#cd9953 1.9px 2.5px,transparent 2.7px),
+  radial-gradient(circle at 13% 86%,#fff2bf 0 1.6px,#b78038 1.9px 2.5px,transparent 2.7px),
+  radial-gradient(circle at 87% 86%,#fff2bf 0 1.6px,#b78038 1.9px 2.5px,transparent 2.7px),
+  radial-gradient(ellipse at 28% 0%,#ffffff38,transparent 49%);z-index:0;
+}
+.journey180.journey277 .stop180 .platform180.medal278.done180::after{
+ /* A visible completion seal that remains separate from the skill. */
+ background:radial-gradient(circle at 32% 22%,#f5ffcc,#89e2a9 40%,#36a56d 95%);
+ color:#145d43;border:2px solid #fff0ab;box-shadow:0 2px 0 #a47631,0 4px 5px #1c65496b;
+ width:28px;height:28px;right:-8px;top:-9px;z-index:3;
+}
+.journey180.journey277 .stop180 .platform180.medal278.next180{
+ outline:3px solid #ffeaa6;outline-offset:3px;
+ box-shadow:inset 0 2px 2px #fff9,inset 0 -4px 5px #30204055,
+  0 3px 0 #e4b75e,0 6px 0 #a96d28,0 9px 0 #ffe298,0 12px 0 #9b692e,0 15px 0 #785025,0 17px 12px #254a3670,0 0 18px 6px #ffe8a75c!important;
+}
+.journey180.journey277 .stop180 .platform180.medal278 svg{display:none}
+.journey180.journey277 .stop180 .platform180.medal278{font-size:0}
+.medalArt278{
+ position:relative;display:block;width:55px;height:50px;pointer-events:none;z-index:1;
+ filter:drop-shadow(0 2px 1px #21334170);font-style:normal;line-height:1;
+}
+.medalPiece278{position:absolute;display:block;font-style:normal}
+/* Vocabulary: three small coloured books, with real-looking page edges. */
+[data-skill277="words"] .medalPiece0278,
+[data-skill277="words"] .medalPiece1278,
+[data-skill277="words"] .medalPiece2278{
+ left:4px;width:46px;height:14px;border:1px solid #77543f;border-radius:5px 3px 3px 5px;
+ box-shadow:0 2px 0 #735b3a99,inset 0 -2px 0 #c3a77f55;
+}
+[data-skill277="words"] .medalPiece0278{top:32px;transform:rotate(-7deg);background:linear-gradient(90deg,#cf745b 0 7px,#fff2d4 7px 39px,#b9684d 39px)}
+[data-skill277="words"] .medalPiece1278{top:20px;left:3px;transform:rotate(6deg);background:linear-gradient(90deg,#d6a551 0 7px,#fff6d8 7px 39px,#b68a45 39px)}
+[data-skill277="words"] .medalPiece2278{top:8px;left:7px;transform:rotate(-11deg);background:linear-gradient(90deg,#72bcae 0 7px,#eaffed 7px 39px,#408e83 39px)}
+[data-skill277="words"] .medalPiece3278{width:9px;height:16px;left:38px;top:7px;background:#ee996c;clip-path:polygon(0 0,100% 0,100% 100%,50% 68%,0 100%);transform:rotate(-11deg)}
+/* Grammar: gold-edged lined notebook and pencil. */
+[data-skill277="grammar"] .medalPiece0278{
+ width:35px;height:43px;left:7px;top:3px;transform:rotate(-9deg);border:2px solid #d0a664;border-radius:5px;
+ background:repeating-linear-gradient(#fff3d4 0 6px,#d8c5a2 7px 8px);box-shadow:0 3px 0 #69469077;
+}
+[data-skill277="grammar"] .medalPiece1278{width:7px;height:42px;left:8px;top:3px;transform:rotate(-9deg);border-radius:3px;background:linear-gradient(90deg,#9b68c8,#ca9bea,#8559b0)}
+[data-skill277="grammar"] .medalPiece2278{width:9px;height:37px;left:37px;top:1px;border:1px solid #b58139;border-radius:3px 3px 1px 1px;background:linear-gradient(90deg,#d89b42,#ffe39b 45%,#e9af53);transform:rotate(25deg)}
+[data-skill277="grammar"] .medalPiece3278{width:9px;height:11px;left:29px;top:35px;background:linear-gradient(#e3bb84 0 60%,#675043 60%);clip-path:polygon(0 0,100% 0,50% 100%);transform:rotate(25deg)}
+/* Practice: a sculpted archery target, star-like gold centre and arrow. */
+[data-skill277="practice"] .medalPiece0278{width:45px;height:45px;left:3px;top:3px;border:2px solid #f3d184;border-radius:50%;background:radial-gradient(circle,#e6b45c 0 7px,#8662bd 8px 12px,#fff3cf 13px 17px,#8ebcda 18px 21px);box-shadow:inset 0 1px #fff9,0 3px 0 #624e9b}
+[data-skill277="practice"] .medalPiece1278{width:31px;height:5px;left:23px;top:17px;border-radius:3px;background:linear-gradient(#fff6be,#e9b763);transform:rotate(-34deg);box-shadow:0 1px #8a662e}
+[data-skill277="practice"] .medalPiece2278{width:13px;height:12px;left:40px;top:4px;background:#ffdc96;clip-path:polygon(0 30%,100% 0,76% 100%,45% 59%);transform:rotate(-6deg)}
+/* Conversation: two friendly speech bubbles, distinct colours. */
+[data-skill277="conversation"] .medalPiece0278,[data-skill277="conversation"] .medalPiece1278{
+ width:37px;height:25px;left:3px;top:6px;border:1px solid #5688ad;border-radius:10px;background:#dff6ff;box-shadow:0 3px 0 #285e8980;
+}
+[data-skill277="conversation"] .medalPiece1278{left:17px;top:24px;background:#ffe0a0;border-color:#bd9253;box-shadow:0 3px 0 #35638e70}
+[data-skill277="conversation"] .medalPiece0278::after,[data-skill277="conversation"] .medalPiece1278::after{content:"";position:absolute;left:9px;bottom:-6px;width:9px;height:7px;background:inherit;clip-path:polygon(0 0,100% 0,0 100%)}
+[data-skill277="conversation"] .medalPiece1278::after{left:auto;right:7px;transform:scaleX(-1)}
+[data-skill277="conversation"] .medalPiece2278,[data-skill277="conversation"] .medalPiece3278{width:23px;height:5px;left:10px;top:15px;background:radial-gradient(circle at 3px,#689ab1 2px,transparent 2.3px),radial-gradient(circle at 11px,#689ab1 2px,transparent 2.3px),radial-gradient(circle at 19px,#689ab1 2px,transparent 2.3px)}
+[data-skill277="conversation"] .medalPiece3278{left:24px;top:34px;background:radial-gradient(circle at 3px,#bd8c46 2px,transparent 2.3px),radial-gradient(circle at 11px,#bd8c46 2px,transparent 2.3px),radial-gradient(circle at 19px,#bd8c46 2px,transparent 2.3px)}
+/* Reading: an open book, paper lines and a scarlet bookmark. */
+[data-skill277="reading"] .medalPiece0278,[data-skill277="reading"] .medalPiece1278{width:25px;height:34px;top:9px;left:3px;border:1px solid #bb915c;border-radius:4px 8px 3px 3px;background:repeating-linear-gradient(#fff1ce 0 6px,#d9c29d 7px 8px);box-shadow:0 3px 0 #8b593f;transform:skewY(10deg)}
+[data-skill277="reading"] .medalPiece1278{left:27px;transform:skewY(-10deg);border-radius:8px 4px 3px 3px;background:repeating-linear-gradient(#fff9df 0 6px,#d8bf90 7px 8px)}
+[data-skill277="reading"] .medalPiece2278{width:3px;height:35px;left:26px;top:10px;background:#a77d4c;border-radius:3px}
+[data-skill277="reading"] .medalPiece3278{width:8px;height:17px;left:41px;top:6px;background:#d46d67;clip-path:polygon(0 0,100% 0,100% 100%,50% 72%,0 100%);transform:rotate(-10deg)}
+/* Word game: raised game controller with colourful buttons. */
+[data-skill277="game"] .medalPiece0278{width:51px;height:34px;left:2px;top:8px;background:linear-gradient(155deg,#f3e5ff,#a494d3 72%,#7969a9);border:2px solid #77669f;border-radius:16px 16px 12px 12px;box-shadow:0 3px 0 #62538e;transform:rotate(-6deg)}
+[data-skill277="game"] .medalPiece1278{width:18px;height:18px;top:16px;left:9px;background:#56477a;clip-path:polygon(35% 0,65% 0,65% 35%,100% 35%,100% 65%,65% 65%,65% 100%,35% 100%,35% 65%,0 65%,0 35%,35% 35%);transform:rotate(-6deg)}
+[data-skill277="game"] .medalPiece2278{width:7px;height:7px;right:13px;top:15px;border-radius:50%;background:#ef859d;box-shadow:-6px 7px #68cdb1,6px 7px #f3d277}
+[data-skill277="game"] .medalPiece3278{width:11px;height:3px;left:22px;top:11px;background:#fdf0cb;border-radius:4px;transform:rotate(-6deg)}
+/* Scroll banners and the skill's little name plaque get delicate gold trim.
+   Labels keep the original words and wrap for Russian/Tajik at narrow widths. */
+.journey180.journey277 .stop180>span{
+ position:relative;
+ background:linear-gradient(150deg,#fffdf0,#fbe4ad 72%,#f3ce80)!important;
+ border:1px solid #d5a753!important;border-bottom:3px solid #ad782c!important;
+ border-radius:12px;box-shadow:inset 0 1px 0 #fff6d2,0 2px 3px #6f4d2945!important;
+ padding:5px 13px;color:var(--badgeInk277);
+}
+.journey180.journey277 .stop180>span::before,.journey180.journey277 .stop180>span::after{
+ content:"";position:absolute;left:4px;top:calc(50% - 2px);width:4px;height:4px;background:#b88a44;border-radius:50%;box-shadow:inset 0 1px #fff1a4;pointer-events:none;
+}
+.journey180.journey277 .stop180>span::after{left:auto;right:4px}
+.journey180.journey277 .topicSign277{
+ box-shadow:inset 0 0 0 2px #fff8dd,0 4px 0 #a18149,0 7px 9px #3b59344d!important;
+ background:linear-gradient(145deg,#fffef3,#fff0c8 70%,#f5dfac)!important;
+}
+@media(max-width:355px){.medalArt278{transform:scale(.91);transform-origin:center}.journey180.journey277 .stop180>span{padding-left:11px;padding-right:11px}}
