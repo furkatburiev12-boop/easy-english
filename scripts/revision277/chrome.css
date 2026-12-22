@@ -1,0 +1,145 @@
+/* The learning map retains its original river, scenery and road coordinates. */
+header{
+ min-height:72px!important;padding:10px clamp(10px,3.2vw,18px)!important;gap:8px!important;
+ background:radial-gradient(ellipse at 1% 0%,#b17aff77,transparent 48%),linear-gradient(128deg,#7845da,#4d25ad 51%,#321973)!important;
+ border-bottom:2px solid #efcb7b!important;box-shadow:0 3px 12px #29144b60!important;
+}
+header b.brand277{
+ display:grid;grid-template-columns:34px minmax(0,1fr);grid-template-rows:auto auto;
+ column-gap:8px;row-gap:2px;align-items:center;min-width:0;line-height:1.05;letter-spacing:-.4px;
+}
+header b.brand277:before{
+ grid-row:1/3;grid-column:1;width:34px;height:38px;border-radius:11px;border:1px solid #e8ccff99;
+ background:linear-gradient(145deg,#b88cff,#7142d3 60%,#5a2db5);box-shadow:0 3px 0 #32156c,inset 0 2px 3px #fff5;
+ font-size:23px;
+}
+.brandName277{grid-column:2;grid-row:1;white-space:nowrap;font-weight:850;font-size:clamp(13px,3.5vw,20px)}
+.brandVersion277{grid-column:2;grid-row:2;color:#f1dcff;white-space:nowrap;font-size:11px;letter-spacing:.01em;font-weight:650}
+header #stats.stats277{
+ display:flex;align-items:center;gap:3px;padding:0!important;flex:0 0 auto;background:none!important;border:0!important;
+ color:#fff!important;line-height:1.05;text-align:center;
+}
+.statChip277{
+ display:inline-flex;align-items:center;justify-content:center;gap:3px;padding:7px 5px;min-height:30px;min-width:33px;
+ background:#38206c9e;border:1px solid #a88be393;border-radius:10px;box-shadow:inset 0 1px 0 #fff2,0 2px 0 #24124d5c;
+ font-size:clamp(10px,3vw,14px);font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap;
+}
+.statChip277 i{font-size:clamp(12px,3.7vw,17px);font-style:normal;line-height:1}
+.stat-heart277{border-color:#eab1c3aa}.stat-xp277{border-color:#efd08caa}.stat-coin277{border-color:#f0d58caa}
+body.world177 .top177.top277{
+ background:linear-gradient(160deg,#5935b1,#3a206f)!important;padding:8px 8px 9px;gap:6px;border-bottom:1px solid #e0bb6b4d;
+}
+body.world177 .top177.top277 select,body.world177 .top177.top277 button{
+ border:1px solid #e9cd9a!important;border-radius:13px!important;background:linear-gradient(155deg,#a56cef,#6b38c0 80%)!important;box-shadow:0 3px 0 #321a67;
+ min-height:40px!important;padding:6px 8px!important;font-size:15px!important;flex:0 0 auto;
+}
+body.world177 .top177.top277 strong{flex:1 1 0;min-width:0;overflow-wrap:anywhere;color:#fff;font-size:clamp(10px,3vw,14px);line-height:1.25;font-weight:750}
+.levelTrack277{display:block;width:100%;height:5px;border-radius:6px;background:#23134d9c;border:1px solid #ac88de44;margin-top:6px;overflow:hidden}
+.levelFill277{display:block;height:100%;background:linear-gradient(90deg,#f3bd55,#ffe6a0);border-radius:4px}
+body.world177 .tools177.tools277{
+ gap:6px;padding:8px 7px 10px;background:linear-gradient(#41237e,#583591);border-bottom:2px solid #e7c178;
+}
+body.world177 .tools177.tools277 button{
+ display:flex;align-items:center;justify-content:center;flex-wrap:wrap;column-gap:4px;row-gap:2px;
+ flex:1 1 0;min-width:0;min-height:41px;margin:0;padding:6px 4px;
+ background:linear-gradient(160deg,#fffaff,#e9ddfa)!important;border:1px solid #f7eafc!important;border-radius:12px;
+ color:#40245e!important;font-size:clamp(9px,2.75vw,12px);line-height:1.18;font-weight:800;box-shadow:0 3px 0 #2b165b6f;overflow-wrap:anywhere;
+}
+.toolIcon277{font-size:16px;font-style:normal;line-height:1;color:#7550bb}
+.toolLabel277{min-width:0;overflow-wrap:anywhere}
+button[data-tool277="heart"] .toolIcon277{color:#d34e85}
+button[data-tool277="motion"] .toolIcon277{color:#aa8032}
+/* Restyled topic plaques, with the actual per-topic completion count. */
+.journey180.journey277 .sign180.topicSign277{
+ display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:6px 8px;
+ width:86%;padding:10px 11px 9px;top:16px;min-height:52px;text-align:left;
+ color:#3f2859;background:linear-gradient(155deg,#fffdef,#fff0c8 82%);border:2px solid #c4a060;
+ border-radius:14px;box-shadow:0 4px 0 #a18149,0 7px 9px #3b59344d;font-size:0;
+}
+.topicName277{font-size:clamp(12px,3.6vw,18px);line-height:1.2;font-weight:850;min-width:0;overflow-wrap:anywhere}
+.topicCount277{font-size:clamp(12px,3.6vw,17px);font-weight:850;line-height:1.25;background:linear-gradient(#f4e2ff,#e4cef8);border:1px solid #d9b8ed;border-radius:8px;color:#55317f;padding:4px 7px;white-space:nowrap}
+.topicMeter277{grid-column:1/-1;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;height:5px}
+.topicMeter277 i{background:#e0cba5;border-radius:4px}
+.topicMeter277 i.filled277{background:linear-gradient(#78ce97,#35a774);box-shadow:inset 0 1px #c7efbb}
+/* Skill enamel: distinct skill colours for available tasks; green always
+   indicates completion. The separate check keeps the actual skill visible. */
+.journey277 .stop180{--badgeHi277:#bca6ff;--badgeMid277:#8b53d7;--badgeDeep277:#522888;--badgeEdge277:#67499c;--badgeInk277:#53357e;gap:11px}
+.journey277 .stop180[data-skill277="words"]{--badgeHi277:#9debdc;--badgeMid277:#38a99c;--badgeDeep277:#236d74;--badgeEdge277:#24847e;--badgeInk277:#20695f}
+.journey277 .stop180[data-skill277="grammar"]{--badgeHi277:#d6b5ff;--badgeMid277:#9255d4;--badgeDeep277:#583097;--badgeEdge277:#8050b2;--badgeInk277:#653d92}
+.journey277 .stop180[data-skill277="practice"]{--badgeHi277:#bdd0ff;--badgeMid277:#637ad9;--badgeDeep277:#394c9c;--badgeEdge277:#5c65b0;--badgeInk277:#41528f}
+.journey277 .stop180[data-skill277="conversation"]{--badgeHi277:#a2e4f6;--badgeMid277:#409fc9;--badgeDeep277:#235c91;--badgeEdge277:#3c83b2;--badgeInk277:#28698d}
+.journey277 .stop180[data-skill277="reading"]{--badgeHi277:#ffe2a3;--badgeMid277:#d89543;--badgeDeep277:#935620;--badgeEdge277:#bb823a;--badgeInk277:#8c5b24}
+.journey277 .stop180[data-skill277="game"]{--badgeHi277:#f7b8d7;--badgeMid277:#cf639b;--badgeDeep277:#864273;--badgeEdge277:#a64f88;--badgeInk277:#864273}
+.journey180.journey277 .stop180 .platform180{
+ position:relative;isolation:isolate;overflow:visible;
+ width:88px;height:76px;min-height:76px;border-radius:29px;border:4px solid #ffe4a2!important;
+ color:#fff9e8;background:radial-gradient(ellipse at 30% 10%,var(--badgeHi277),var(--badgeMid277) 42%,var(--badgeDeep277))!important;
+ box-shadow:inset 0 2px 3px #fff8,inset 0 -3px 4px #2c1c4055,0 5px 0 #c19544,0 9px 0 #f6cc70,0 12px 0 #906024,0 16px 10px #244a3a60!important;
+}
+.journey180.journey277 .stop180 .platform180::before{
+ content:"";position:absolute;inset:4px 5px;border:1px solid #fff6;border-radius:22px;pointer-events:none;
+}
+.journey180.journey277 .stop180 .platform180 svg{
+ width:37px;height:37px;stroke-width:2.25;filter:drop-shadow(0 2px 0 #2537474d);pointer-events:none;
+}
+.journey180.journey277 .stop180 .platform180.done180{
+ background:radial-gradient(ellipse at 27% 9%,#b4f2c0,#4cbb8b 42%,#187d58)!important;
+}
+.journey180.journey277 .stop180 .platform180.done180::after{
+ content:"✓";display:grid;place-items:center;position:absolute;right:-9px;top:-10px;width:27px;height:27px;box-sizing:border-box;
+ border:2px solid #fff0ae;border-radius:50%;background:linear-gradient(#fff0a8,#e9b44e);color:#14684a;
+ font:900 20px/1 system-ui;box-shadow:0 3px 0 #9d702d,0 4px 6px #214d3b55;pointer-events:none;
+}
+.journey180.journey277 .stop180 .platform180.next180{
+ outline:3px solid #ffe4a5;outline-offset:3px;
+}
+.journey180.journey277 .stop180>span{
+ max-width:100%;min-width:0;overflow-wrap:anywhere;line-height:1.22;text-align:center;
+ padding:5px 9px;border-radius:11px;background:linear-gradient(#fffbee,#f8e3b1)!important;
+ border:1px solid var(--badgeEdge277)!important;border-bottom:3px solid var(--badgeEdge277)!important;color:var(--badgeInk277);font-size:clamp(11px,3.15vw,15px);font-weight:850;
+ box-shadow:0 2px 3px #61492445!important;
+}
+.journey180.journey277 .stop180:has(.next180)>span{background:linear-gradient(#fff7d2,#ffdc84)!important;color:#624021}
+.journey180.journey277 .platform180:focus-visible{outline:3px solid #fff;outline-offset:4px}
+/* Bottom dock: original four navigation buttons, with original CSS art. */
+#nav.nav277{
+ gap:5px!important;padding:7px 7px max(8px,env(safe-area-inset-bottom))!important;
+ background:linear-gradient(#fffcff,#e9ddfa)!important;border-top:2px solid #e8c17a!important;box-shadow:0 -4px 15px #38205e22!important;
+}
+#nav.nav277 button{
+ display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;
+ min-width:0;min-height:53px;margin:0!important;padding:5px 2px 6px!important;
+ border:1px solid #e3d4f3!important;border-radius:13px!important;background:linear-gradient(#fff,#f4eafa)!important;
+ color:#4a2c73!important;box-shadow:0 2px 0 #c8b3e1!important;font-size:clamp(9px,2.9vw,13px)!important;line-height:1.05;text-align:center;overflow-wrap:anywhere;
+}
+#nav.nav277 button.active{
+ background:linear-gradient(150deg,#a56df3,#6b34c5 72%,#5426a8)!important;color:white!important;border:1px solid #f5dba3!important;
+ box-shadow:0 3px 0 #4d2189!important;
+}
+#nav.nav277 .navIcon277{position:relative;display:block;width:32px;height:27px;margin:0;flex:0 0 27px;font-size:0!important}
+.navIcon277 .navPiece277{position:absolute;display:block}
+#nav.nav277 button[data-nav277="learn"] .navPiece0277{width:25px;height:17px;left:4px;top:9px;background:linear-gradient(#ffeec9,#f3ca83);border:1px solid #b78f52;border-radius:3px;box-shadow:0 2px 0 #ac7848}
+#nav.nav277 button[data-nav277="learn"] .navPiece1277{width:31px;height:16px;left:0;top:0;background:linear-gradient(150deg,#e88776,#b24f51);clip-path:polygon(50% 0,100% 78%,91% 100%,50% 36%,9% 100%,0 78%)}
+#nav.nav277 button[data-nav277="learn"] .navPiece2277{width:7px;height:12px;left:13px;top:14px;background:#936647;border-radius:4px 4px 0 0;box-shadow:-8px -2px 0 -1px #83bfca,8px -2px 0 -1px #83bfca}
+#nav.nav277 button[data-nav277="games"] .navPiece0277{width:31px;height:21px;left:0;top:3px;background:linear-gradient(#b3add1,#777094);border:1px solid #57516e;border-radius:9px 9px 7px 7px;box-shadow:0 2px 0 #504764}
+#nav.nav277 button[data-nav277="games"] .navPiece1277{width:12px;height:12px;left:4px;top:7px;background:#403451;clip-path:polygon(35% 0,65% 0,65% 35%,100% 35%,100% 65%,65% 65%,65% 100%,35% 100%,35% 65%,0 65%,0 35%,35% 35%)}
+#nav.nav277 button[data-nav277="games"] .navPiece2277{width:5px;height:5px;right:7px;top:8px;border-radius:50%;background:#f8ce71;box-shadow:-4px 5px #6ed4ac,4px 5px #ea88a9}
+#nav.nav277 button[data-nav277="books"] .navPiece277{height:8px;width:28px;left:2px;border:1px solid #598f80;border-radius:3px 2px 2px 3px;box-shadow:0 1px #39576877}
+#nav.nav277 button[data-nav277="books"] .navPiece0277{top:17px;transform:rotate(-7deg);background:linear-gradient(90deg,#77c3b2 0 5px,#eaffea 5px)}
+#nav.nav277 button[data-nav277="books"] .navPiece1277{top:10px;transform:rotate(6deg);background:linear-gradient(90deg,#e5ae62 0 5px,#fff2cc 5px)}
+#nav.nav277 button[data-nav277="books"] .navPiece2277{top:3px;transform:rotate(-8deg);background:linear-gradient(90deg,#a381cf 0 5px,#f7eaff 5px)}
+#nav.nav277 button[data-nav277="profile"] .navPiece0277{width:32px;height:27px;left:0;top:0;border-radius:50%;background:linear-gradient(#e2d1fc,#c7b1ee);border:1px solid #bda8df}
+#nav.nav277 button[data-nav277="profile"] .navPiece1277{width:12px;height:12px;left:10px;top:3px;background:#7655a7;border-radius:50%;box-shadow:inset 0 1px #b593df}
+#nav.nav277 button[data-nav277="profile"] .navPiece2277{width:20px;height:10px;left:6px;top:15px;background:linear-gradient(#9b7bcd,#6c4c9d);border-radius:10px 10px 5px 5px}
+@media(max-width:355px){
+ header{padding:9px 8px!important;gap:4px!important}
+ header b.brand277{grid-template-columns:28px minmax(0,1fr);column-gap:5px}
+ header b.brand277:before{width:28px;height:33px;font-size:20px}
+ .statChip277{padding:6px 4px;min-width:29px;gap:2px;font-size:10px}
+ .statChip277 i{font-size:12px}
+ body.world177 .top177.top277{gap:5px;padding-left:6px;padding-right:6px}
+ body.world177 .top177.top277 select,body.world177 .top177.top277 button{padding:5px 6px!important;font-size:13px!important}
+ .journey180.journey277 .stop180 .platform180{width:82px;height:72px;min-height:72px}
+ .journey180.journey277 .sign180.topicSign277{padding:8px 9px 7px}
+ #nav.nav277{gap:4px!important;padding-left:5px!important;padding-right:5px!important}
+}
