@@ -112,8 +112,12 @@ body.world177:not(:has(.motionOff190)) .tools280 button,
 body.world177:not(:has(.motionOff190)) .journey277 .platform180:active,
 body.world177:not(:has(.motionOff190)) .tools280 button:active,
 #nav.nav280 button:active{transform:translateY(2px) scale(.97);filter:brightness(1.08)}
-body.motionOff280 #nav.nav280 button{transition:none}
-body.motionOff280 #nav.nav280 button:active{transform:none;filter:none}
+body.motionOff280 .journey277 .platform180,
+body.motionOff280 .tools280 button,
+body.motionOff280 #nav.nav280 button{transition:none!important}
+body.motionOff280 .journey277 .platform180:active,
+body.motionOff280 .tools280 button:active,
+body.motionOff280 #nav.nav280 button:active{transform:none!important;filter:none!important}
 @media(prefers-reduced-motion:reduce){
  body.world177 .journey277 .platform180,body.world177 .tools280 button,#nav.nav280 button{transition:none!important}
  body.world177 .journey277 .platform180:active,body.world177 .tools280 button:active,#nav.nav280 button:active{transform:none!important;filter:none!important}
