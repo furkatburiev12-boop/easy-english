@@ -1,0 +1,61 @@
+<style>
+#flight285{position:fixed;inset:0;z-index:2147483646;display:grid;place-content:center;justify-items:center;background:radial-gradient(ellipse at 51% 38%,#7444d3,#412295 57%,#201450);color:white;font:600 14px system-ui;overflow:hidden;animation:safe285 0s 10s forwards}
+#flight285 svg{width:min(79vw,47vh,350px);display:block}
+#flight285 strong{font:900 min(11vw,8vh,52px)/1.2 system-ui;letter-spacing:-.05em;margin:-.2em 0 .9em}
+#flight285 strong span{color:#ffdf83}
+#flight285 .track285{width:78%;height:8px;border-radius:16px;background:#251560;box-shadow:0 1px 0 #ffffff40;overflow:hidden}
+#flight285 i{display:block;height:100%;border-radius:inherit;background:linear-gradient(90deg,#ffa647,#ffe583);transform-origin:left;transform:scaleX(0);transition:transform .12s ease-out}
+#flight285 .read285{margin-top:12px;width:78%;display:flex;justify-content:space-between;color:#eee7ff;font-variant-numeric:tabular-nums}
+#flight285 b{color:#ffe291}
+#plane285{animation:fly285 .32s cubic-bezier(.2,.7,.3,1) both}
+#trail285{animation:trace285 .32s ease-out both}
+#flight285.ready285{opacity:0;pointer-events:none;transition:opacity .21s .12s}
+@keyframes fly285{from{transform:translate(-30px,23px) rotate(-6deg)}to{transform:none}}
+@keyframes trace285{from{stroke-dashoffset:65}to{stroke-dashoffset:0}}
+@keyframes safe285{to{visibility:hidden;pointer-events:none}}
+@media(prefers-reduced-motion:reduce){#flight285 *{animation:none!important;transition:none!important}#flight285.ready285{transition:none}}
+</style>
+<div id="flight285">
+<svg viewBox="0 0 320 218" aria-hidden="true">
+<defs><linearGradient id="wing285" x2=".8" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#d6caff"/></linearGradient></defs>
+<circle cx="160" cy="107" r="89" fill="#b192ff" opacity=".17"/>
+<circle cx="160" cy="107" r="76" fill="none" stroke="#e6ddff" stroke-opacity=".27"/>
+<path fill="#ffda77" d="M73 44q1 11 10 12-9 1-10 12-1-11-10-12 9-1 10-12M254 111q1 13 12 14-11 1-12 14-1-13-12-14 11-1 12-14M173 16l2 6 6 2-6 2-2 6-2-6-6-2 6-2Z"/>
+<path id="trail285" d="M9 142C34 199 113 192 98 157S47 181 91 193Q119 200 149 152" fill="none" stroke="#ffda77" stroke-width="3.8" stroke-dasharray="5 8" stroke-linecap="round"/>
+<g id="plane285" stroke-linejoin="round">
+<path d="M93 100L228 43 183 160 154 133 134 152 128 114Z" fill="#27145b" opacity=".32" transform="translate(0 7)"/>
+<path d="M128 111L134 152 228 43Z" fill="#ffc149"/>
+<path d="M134 152L145 122 164 130Z" fill="#ee8836"/>
+<path d="M90 98L228 43 129 113Z" fill="white" stroke="white" stroke-width="4"/>
+<path d="M145 122L228 43 183 159Z" fill="url(#wing285)" stroke="#fff" stroke-width="4"/>
+</g></svg>
+<strong>Easy <span>English</span></strong>
+<div class="track285" role="progressbar" aria-label="Easy English" aria-valuenow="0"><i></i></div>
+<div class="read285"><span>Loading</span><b>0%</b></div>
+</div>
+<script>
+(()=>{
+ const el=document.getElementById('flight285'),bar=el.querySelector('.track285'),label=el.querySelector('.read285 span');
+ let step=0;
+ const close=()=>{el.remove();delete window.eeStep285};
+ const timeout=setTimeout(close,10000);
+ function update(n){
+  const percent=Math.round(n*100/7);
+  bar.setAttribute('aria-valuenow',percent);
+  bar.firstElementChild.style.transform='scaleX('+n/7+')';
+  el.querySelector('b').textContent=percent+'%';
+ }
+ window.eeStep285=n=>{
+  if(n!==++step){clearTimeout(timeout);close();return}
+  update(n);
+  if(n===1)label.textContent=['Loading','Боргирӣ','Загрузка'][Number(s.lang)]||'Loading';
+  if(n===6)requestAnimationFrame(()=>requestAnimationFrame(()=>{
+   if(!document.querySelector('#app .platform180, #app article'))return close();
+   update(7);
+   clearTimeout(timeout);
+   el.classList.add('ready285');
+   setTimeout(close,350);
+  }));
+ };
+})();
+</script>
