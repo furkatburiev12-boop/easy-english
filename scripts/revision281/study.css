@@ -1,0 +1,13 @@
+main article .study281{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr);gap:9px;min-width:0;padding:14px;margin:12px 0;background:var(--activitySurface270,#fff9ef);color:var(--activityText270,#392258);border:1px solid #d9b875;border-radius:18px;box-shadow:0 3px #af854844;overflow-wrap:anywhere;text-align:left}
+.study281 .goal281{display:flex;align-items:center;justify-content:space-between;gap:6px;font-weight:750}
+.study281 .goal281 select{width:auto;max-width:52%;margin:0;font-size:15px;background:#6039a7;color:white;padding:8px;border-radius:10px}
+main article .study281 button{width:100%;margin:0;min-height:44px;font-size:15px;background:#6640ae;color:white;border-radius:12px;padding:10px}
+main article .study281 #focus281{background:#236c69}
+.study281 summary{cursor:pointer;font-size:14px;padding:9px 0;font-weight:700}
+.study281 progress{width:100%;accent-color:#36a67f;height:10px;margin:0}
+.week281{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));align-items:end;gap:2px;text-align:center;font-size:11px;padding:10px 0}
+.week281 i{display:block;margin:4px auto;width:58%;border-radius:5px;background:linear-gradient(#ad82e7,#6e43b2)}
+.week281 small,.week281 span{display:block;font-size:10px}
+.challenge281{padding:8px 0;border-top:1px solid #b99add66;font-size:14px}
+#drill281 button.right281,#drill281 button.wrong281{opacity:1;color:white!important;background:#227657!important}
+#drill281 button.wrong281{background:#a43452!important}
