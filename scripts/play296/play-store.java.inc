@@ -25,3 +25,9 @@
    root.requestApplyInsets();
   }
  }
+ private void openPrivacy297(){
+  try{startActivity(new android.content.Intent(android.content.Intent.ACTION_VIEW,android.net.Uri.parse("https://easy-english-privacy.flourishingbutton512.chatgpt.site")));}catch(android.content.ActivityNotFoundException e){toast225(up225("Browser unavailable.","Браузер дастрас нест.","Браузер недоступен."));}
+ }
+ private void openAppPrivacy297(){
+  try{startActivity(new android.content.Intent(android.provider.Settings.ACTION_APPLICATION_DETAILS_SETTINGS,android.net.Uri.parse("package:"+getPackageName())));}catch(android.content.ActivityNotFoundException e){toast225(up225("Android settings unavailable.","Танзимоти Android дастрас нест.","Настройки Android недоступны."));}
+ }

@@ -26,6 +26,17 @@ s=s[:i]+'''const bridge=window.AndroidVoice;
 i=s.index(' try{const u=new URL(ad.link);',s.index('function renderAd293'))
 j=s.index('\n}\nfunction mountAds292',i)
 s=s[:i]+s[j:]
+i=s.index('const data=group(',s.index('function settings229(){'))
+s=s[:i]+'''const privacy=group(t('Privacy','Махфият','Конфиденциальность'));
+ action(privacy,'settingsPrivacy297',t('Privacy & data','Махфият ва маълумот','Конфиденциальность и данные'),()=>privacy297());
+ '''+s[i:]
+# Offline recognition only; if a restored backup chose online mode, fall back to offline.
+s=s.replace("online:!!(a&&typeof a.recognizeSpeech==='function')||(!a&&!!(window.SpeechRecognition||window.webkitSpeechRecognition))","online:false")
+s=s.replace("if(mode==='online')return caps.online?'online':'manual';","if(mode==='online')return caps.offline?'offline':'manual';")
+s=s.replace("  ['online',t('Online','Онлайн','Онлайн'),caps.online,t('May require an internet connection.','Интернет лозим шуда метавонад.','Может требоваться интернет.')],\n","")
+assert 'online:!!(a&&typeof a.recognizeSpeech' not in s
+anchor='function settings229(){'
+s=s.replace(anchor,(here/'privacy-297.js').read_text()+'\n'+anchor,1)
 assert 'checkAppUpdates225' not in s and 'bridge.checkUpdates' not in s and 'bridge.resetLessons' not in s
 (assets/'index.html').write_text(s)
 # The only downloadable audio filenames and hashes are fixed by the bundled manifest.
@@ -45,7 +56,18 @@ j=src.index('public class Voice {',i)
 src=src[:i]+(here/'play-store.java.inc').read_text()+'\n '+src[j:]
 src=src.replace('if(request==APP_INSTALL_PERMISSION_225){onInstallPermission225();return;}','')
 src=src.replace('destroyUpdater225();','')
-src=src.replace('@JavascriptInterface public void checkAppUpdates225(boolean manual,String lang){runOnUiThread(()->MainActivity.this.checkAppUpdates225(manual,lang));}', '@JavascriptInterface public void openPlay296(){runOnUiThread(()->MainActivity.this.openPlay296());}@JavascriptInterface public void downloadAudio296(String lang){runOnUiThread(()->MainActivity.this.downloadAudio296(lang));}')
+src=src.replace('@JavascriptInterface public void recognizeSpeech(int id){runOnUiThread(()->startSpeech219(id));}','')
+# The offline bridge remains; disable the unused native cloud speech method as defense in depth.
+start=src.index(' void startSpeech219(int token){')
+end=src.index(' void sendSpeech219(',start)
+src=src[:start]+src[end:]
+# Use an installed non-network TTS voice or report unavailable; no spoken user recordings are sent.
+old='int lang=tts.setLanguage(Locale.US);tts.setSpeechRate(.85f);ready=lang>=0;'
+new='tts.setLanguage(Locale.US);tts.setSpeechRate(.85f);ready=false;java.util.Set<android.speech.tts.Voice> voices=tts.getVoices();if(voices!=null)for(android.speech.tts.Voice voice:voices){if(!voice.isNetworkConnectionRequired()&&"en".equals(voice.getLocale().getLanguage())&&tts.setVoice(voice)==TextToSpeech.SUCCESS){ready=true;break;}}'
+assert src.count(old)==1
+src=src.replace(old,new)
+
+src=src.replace('@JavascriptInterface public void checkAppUpdates225(boolean manual,String lang){runOnUiThread(()->MainActivity.this.checkAppUpdates225(manual,lang));}', '@JavascriptInterface public void openPlay296(){runOnUiThread(()->MainActivity.this.openPlay296());}@JavascriptInterface public void openPrivacy297(){runOnUiThread(()->MainActivity.this.openPrivacy297());}@JavascriptInterface public void openAppPrivacy297(){runOnUiThread(()->MainActivity.this.openAppPrivacy297());}@JavascriptInterface public void downloadAudio296(String lang){runOnUiThread(()->MainActivity.this.downloadAudio296(lang));}')
 src,n=re.subn(r'@JavascriptInterface public void checkUpdates\(\)\{runOnUiThread\(\(\)->checkContent\(true\)\);\}', '',src)
 assert n==1
 i=src.index('@JavascriptInterface public void resetLessons()')
@@ -61,7 +83,7 @@ assert src.count('setContentView(web);')==1
 src=src.replace('setContentView(web);','setPlayContent296();')
 # Exact feed is still allowed; other WebView network requests remain restricted.
 assert 'AdFeed294.allowed' in src
-assert all(x not in src for x in ['APP_INSTALL_PERMISSION_225','REQUEST_INSTALL_PACKAGES','pendingInstall225','checkAppUpdates225','checkContent(','lesson-update.html','getUpdateAsset225','app-updates/','resetLessons','ACTION_MANAGE_UNKNOWN_APP_SOURCES'])
+assert all(x not in src for x in ['APP_INSTALL_PERMISSION_225','REQUEST_INSTALL_PACKAGES','pendingInstall225','checkAppUpdates225','checkContent(','lesson-update.html','getUpdateAsset225','app-updates/','resetLessons','ACTION_MANAGE_UNKNOWN_APP_SOURCES','ACTION_RECOGNIZE_SPEECH','public void recognizeSpeech('])
 java.write_text(src)
 progress=java.parent/'ContentProgress248.java'
 q=progress.read_text().replace('verifiedLessonBytes <= 0','verifiedLessonBytes < 0').replace('missingPackBytes > 400_000_000L)', 'missingPackBytes > 400_000_000L || verifiedLessonBytes + missingPackBytes == 0)')
@@ -72,10 +94,15 @@ x=manifest.read_text()
 x=x.replace('<uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES"/>','')
 x,n=re.subn(r'<provider android:name="\.EasyUpdateProvider".*?</provider>','',x)
 assert n==1
+# No automatic app backup; learners can explicitly copy a progress backup code.
+x=x.replace('android:allowBackup="true"','android:allowBackup="false"')
+# No external speech-recognition activity is needed in the Play edition.
+x=x.replace('<intent><action android:name="android.speech.RecognitionService"/></intent><intent><action android:name="android.speech.action.RECOGNIZE_SPEECH"/></intent>','')
+assert 'android:allowBackup="false"' in x and 'RECOGNIZE_SPEECH' not in x
 manifest.write_text(x)
 (root/'res/xml/update_paths.xml').unlink()
 gradle=Path('android-build/app/build.gradle')
-g=gradle.read_text().replace('compileSdk 35','compileSdk 36').replace('targetSdk 34','targetSdk 36').replace('versionCode 294','versionCode 296').replace('versionName "29.3.1"','versionName "29.5"')
+g=gradle.read_text().replace('compileSdk 35','compileSdk 36').replace('targetSdk 34','targetSdk 36').replace('versionCode 294','versionCode 297').replace('versionName "29.3.1"','versionName "29.5"')
 # A distinct debug package cannot replace the user's current APK.
 g+="\nandroid { buildTypes { debug { applicationIdSuffix '.playtest'; versionNameSuffix '-playtest' } } }\n"
 gradle.write_text(g)
