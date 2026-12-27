@@ -9,8 +9,10 @@ raw=(base/'lessons.html').read_bytes()
 assert manifest['revision']==279 and hashlib.sha256(raw).hexdigest()==manifest['sha256']
 assert len(manifest['packs'])==25
 source=raw.decode()
+art,decor=(here/'controls.js').read_text().split('function decorateControls280(){',1)
 changes=[
- ('function decorateChrome277(){',(here/'controls.js').read_text()+'\nfunction decorateChrome277(){'),
+ ('function renderStats277(){',art+'\nfunction renderStats277(){'),
+ ('function decorateChrome277(){','function decorateControls280(){'+decor+'\nfunction decorateChrome277(){'),
  ("emoji.textContent=icon;emoji.setAttribute('aria-hidden','true');","emoji.textContent=icon;emoji.setAttribute('aria-hidden','true');emoji.append(chromeArt280(kind));"),
  ('try{v.render();decorateChrome277();decorateRewardPages279()}finally{nesting--}','try{v.render();decorateChrome277();decorateControls280();decorateRewardPages279()}finally{nesting--}'),
  ('queueMicrotask(()=>{enhance270();decorateLesson275();decorateTabs276();decorateChrome277();decorateRewardPages279();decorateResults279()})','queueMicrotask(()=>{enhance270();decorateLesson275();decorateTabs276();decorateChrome277();decorateControls280();decorateRewardPages279();decorateResults279()})'),

@@ -1,8 +1,8 @@
 // Small original enamel illustrations; no remote assets or changed click handlers.
 function chromeArt280(kind){
-  const a=designNode275('span','chromeArt280 chrome-'+kind+'280');
+  const a=document.createElement('span');a.className='chromeArt280 chrome-'+kind+'280';
   a.setAttribute('aria-hidden','true');
-  for(let i=0;i<4;i++)a.append(designNode275('span','chromePiece280 cp'+i+'280'));
+  for(let i=0;i<4;i++){const piece=document.createElement('span');piece.className='chromePiece280 cp'+i+'280';a.append(piece)}
   return a;
 }
 function decorateControls280(){
