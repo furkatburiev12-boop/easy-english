@@ -25,11 +25,11 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict'),fs=r
    assert.equal(await p.evaluate(()=>calls.at(-1)),'privacy');
    await p.locator('#privacyPermissions297').click();
    assert.equal(await p.evaluate(()=>calls.at(-1)),'android-settings');
-   await p.locator('#privacyBack297').click();
+   await p.locator('#back259').click();
    await p.locator('#settingsSpeaking229').click();
    assert.equal(await p.evaluate(()=>speechCapabilities228().online),false);
    assert.equal(await p.locator('#speechModes228 button').count(),2);
-   await p.locator('#speechSettingsBack228').click();
+   await p.locator('#back259').click();
   }
   assert.deepEqual(await p.evaluate(()=>calls.filter(x=>x==='play')),['play','play','play']);
   assert.deepEqual(await p.evaluate(()=>[s.xp,s.hearts,s.done]),[635,3,['0-0']]);

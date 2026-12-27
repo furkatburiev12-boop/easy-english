@@ -37,6 +37,10 @@ s=s.replace("  ['online',t('Online','Онлайн','Онлайн'),caps.online,t
 assert 'online:!!(a&&typeof a.recognizeSpeech' not in s
 anchor='function settings229(){'
 s=s.replace(anchor,(here/'privacy-297.js').read_text()+'\n'+anchor,1)
+s=s.replace("'speechSettingsBack228','voiceBack233'","'speechSettingsBack228','voiceBack233','privacyBack297'")
+assert s.count("settings229=(...a)=>enter('settings229',rawSettings,a,'profile');")==1
+s=s.replace("settings229=(...a)=>enter('settings229',rawSettings,a,'profile');","settings229=(...a)=>enter('settings229',rawSettings,a,'profile');\n  const rawPrivacy297=privacy297;privacy297=(...a)=>enter('privacy297',rawPrivacy297,a,'profile');")
+
 assert 'checkAppUpdates225' not in s and 'bridge.checkUpdates' not in s and 'bridge.resetLessons' not in s
 (assets/'index.html').write_text(s)
 # The only downloadable audio filenames and hashes are fixed by the bundled manifest.
