@@ -56,6 +56,12 @@ jobs:
           npm install --no-save --no-package-lock playwright
           export CHROMIUM_PATH="$(command -v google-chrome || command -v google-chrome-stable)"
           node scripts/revision291/test.js "$RUNNER_TEMP/lesson-release"
+          # Existing page tests need to wait for the mandatory intro before hit testing.
+          for test in scripts/revision{267,269,270,271,272,273,274,275,276,279,280}/test-*.js; do
+            test -f "$test" || continue
+            sed -i -E "/p\.goto\(/a\  await p.locator('#flight285').waitFor({state:'detached',timeout:15000});" "$test"
+            sed -i -E "s/(await p\.reload\([^;]*\);)/\1await p.locator('#flight285').waitFor({state:'detached',timeout:15000});/g" "$test"
+          done
           node scripts/revision282/test.js "$RUNNER_TEMP/lesson-release"
           node scripts/revision281/test.js "$RUNNER_TEMP/lesson-release"
           sed 's/Easy English 28.0/Easy English 29.1/g' scripts/revision280/test-controls.js > scripts/revision291/test-controls.js
