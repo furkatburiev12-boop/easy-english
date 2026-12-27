@@ -1,0 +1,93 @@
+name: Easy English Play candidate 29.5 API 36
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/build-play-candidate.yml'
+      - 'scripts/play296/**'
+concurrency:
+  group: easy-english-play-candidate
+  cancel-in-progress: false
+jobs:
+  candidate:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: android-actions/setup-android@v3
+        with:
+          packages: 'platform-tools platforms;android-36 build-tools;36.0.0'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.11.1'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verify approved base and lesson snapshot (no release publication)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          KEY: ${{ secrets.EASY_ENGLISH_KEYSTORE }}
+        run: |
+          set -euo pipefail
+          umask 077
+          mkdir -p "$RUNNER_TEMP/original" "$RUNNER_TEMP/content"
+          gh run download 50613486402 --name Easy-English-23.6-APK --dir "$RUNNER_TEMP/original"
+          "$ANDROID_HOME/build-tools/36.0.0/apksigner" verify --print-certs "$RUNNER_TEMP/original/Easy-English-23.6.apk" | tee "$RUNNER_TEMP/original-cert.txt"
+          grep -qi 9982591ac52f15929038392117001c12c6d79f3c32e3aff96921301b20a2bf61 "$RUNNER_TEMP/original-cert.txt"
+          gh release download content-updates --pattern 'lessons.*' --dir "$RUNNER_TEMP/content"
+          DIR="$(mktemp -d)"
+          trap 'rm -rf "$DIR"' EXIT
+          test -n "$KEY"
+          printf '%s' "$KEY" | base64 -d > "$DIR/key.keystore"
+          keytool -exportcert -rfc -keystore "$DIR/key.keystore" -storepass android -alias androiddebugkey > "$DIR/cert.pem"
+          openssl x509 -in "$DIR/cert.pem" -pubkey -noout > "$DIR/public.pem"
+          openssl dgst -sha256 -verify "$DIR/public.pem" -signature "$RUNNER_TEMP/content/lessons.sig" "$RUNNER_TEMP/content/lessons.json"
+          python3 scripts/play296/build.py "$RUNNER_TEMP/original/Easy-English-23.6.apk" "$RUNNER_TEMP/content"
+      - name: Test candidate settings, ads and audio primitives
+        run: |
+          set -euo pipefail
+          npm install --no-save --no-package-lock playwright
+          CHROMIUM_PATH="$(command -v google-chrome || command -v google-chrome-stable)" node scripts/play296/test.js android-build/app/src/main/assets/index.html
+          mkdir "$RUNNER_TEMP/unit"
+          javac -d "$RUNNER_TEMP/unit" scripts/revision236/AudioPacks236.java scripts/revision236/AudioPacks236Test.java
+          java -cp "$RUNNER_TEMP/unit" tj.easyenglish.app.AudioPacks236Test
+          javac -cp "$ANDROID_HOME/platforms/android-36/android.jar" -d "$RUNNER_TEMP/unit" scripts/revision294/AdFeed294.java scripts/revision294/AdFeed294Test.java
+          java -cp "$RUNNER_TEMP/unit:$ANDROID_HOME/platforms/android-36/android.jar" tj.easyenglish.app.AdFeed294Test
+      - name: Build Play candidate and isolated debug test APK
+        run: |
+          set -euo pipefail
+          mkdir -p "$HOME/.android"
+          # Only the isolated debug test APK uses a temporary debug key. The release bundle stays unsigned.
+          test ! -e "$HOME/.android/debug.keystore" || rm "$HOME/.android/debug.keystore"
+          keytool -genkeypair -keystore "$HOME/.android/debug.keystore" -storepass android -alias androiddebugkey -keypass android -keyalg RSA -keysize 2048 -validity 30 -dname 'CN=Easy English Play Test'
+          gradle -p android-build :app:bundleRelease :app:assembleDebug
+          AAB=android-build/app/build/outputs/bundle/release/app-release.aab
+          APK=android-build/app/build/outputs/apk/debug/app-debug.apk
+          test -s "$AAB" && test -s "$APK"
+          "$ANDROID_HOME/build-tools/36.0.0/aapt" dump badging "$APK" > "$RUNNER_TEMP/badging.txt"
+          grep -F "package: name='tj.easyenglish.app.playtest' versionCode='296'" "$RUNNER_TEMP/badging.txt"
+          grep -F "targetSdkVersion:'36'" "$RUNNER_TEMP/badging.txt"
+          "$ANDROID_HOME/build-tools/36.0.0/aapt" dump permissions "$APK" > "$RUNNER_TEMP/permissions.txt"
+          if grep -q REQUEST_INSTALL_PACKAGES "$RUNNER_TEMP/permissions.txt"; then exit 1; fi
+          python3 scripts/play296/verify_native.py "$AAB"
+          python3 scripts/play296/verify_native.py "$APK"
+          "$ANDROID_HOME/build-tools/36.0.0/zipalign" -c -P 16 4 "$APK"
+          mkdir "$RUNNER_TEMP/play-candidate"
+          cp "$AAB" "$RUNNER_TEMP/play-candidate/Easy-English-29.5-Play-UNSIGNED.aab"
+          cp "$APK" "$RUNNER_TEMP/play-candidate/Easy-English-29.5-PlayTest.apk"
+          cp "$RUNNER_TEMP/badging.txt" "$RUNNER_TEMP/permissions.txt" "$RUNNER_TEMP/play-candidate/"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Easy-English-29.5-Play-candidate
+          path: ${{ runner.temp }}/play-candidate/*
+          retention-days: 30
