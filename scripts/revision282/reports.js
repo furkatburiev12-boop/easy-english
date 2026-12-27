@@ -34,7 +34,7 @@ function install282(){
  if(!document.hidden)tick282()
 }
 function reports282(panel){
- const wrap=make271('details',null,panel);wrap.id='reports282';
+ const wrap=make271('details',null,null);wrap.id='reports282';wrap.style.cssText='grid-column:1/-1;padding:14px;border:1px solid #ba96de;border-radius:14px;overflow-wrap:anywhere';panel.after(wrap);
  make271('summary',t('Usage report','Ҳисоботи истифода','Отчёт об использовании'),wrap);
  const content=make271('div',null,wrap);
  function redraw(){
