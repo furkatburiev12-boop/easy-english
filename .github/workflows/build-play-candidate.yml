@@ -1,4 +1,4 @@
-name: Easy English Play candidate 29.5 privacy and API 36
+name: Easy English Play candidate 29.5.1 privacy and API 36
 on:
   workflow_dispatch:
   push:
@@ -53,6 +53,7 @@ jobs:
           openssl x509 -in "$DIR/cert.pem" -pubkey -noout > "$DIR/public.pem"
           openssl dgst -sha256 -verify "$DIR/public.pem" -signature "$RUNNER_TEMP/content/lessons.sig" "$RUNNER_TEMP/content/lessons.json"
           python3 scripts/play296/build.py "$RUNNER_TEMP/original/Easy-English-23.6.apk" "$RUNNER_TEMP/content"
+          python3 scripts/revision298/branding.py 297 299 29.5 29.5.1
       - name: Test candidate settings, ads and audio primitives
         run: |
           set -euo pipefail
@@ -75,7 +76,7 @@ jobs:
           APK=android-build/app/build/outputs/apk/debug/app-debug.apk
           test -s "$AAB" && test -s "$APK"
           "$ANDROID_HOME/build-tools/36.0.0/aapt" dump badging "$APK" > "$RUNNER_TEMP/badging.txt"
-          grep -F "package: name='tj.easyenglish.app.playtest' versionCode='297'" "$RUNNER_TEMP/badging.txt"
+          grep -F "package: name='tj.easyenglish.app.playtest' versionCode='299'" "$RUNNER_TEMP/badging.txt"
           grep -F "targetSdkVersion:'36'" "$RUNNER_TEMP/badging.txt"
           "$ANDROID_HOME/build-tools/36.0.0/aapt" dump permissions "$APK" > "$RUNNER_TEMP/permissions.txt"
           if grep -q REQUEST_INSTALL_PACKAGES "$RUNNER_TEMP/permissions.txt"; then exit 1; fi
@@ -83,11 +84,11 @@ jobs:
           python3 scripts/play296/verify_native.py "$APK"
           "$ANDROID_HOME/build-tools/36.0.0/zipalign" -c -P 16 4 "$APK"
           mkdir "$RUNNER_TEMP/play-candidate"
-          cp "$AAB" "$RUNNER_TEMP/play-candidate/Easy-English-29.5-Play-UNSIGNED.aab"
-          cp "$APK" "$RUNNER_TEMP/play-candidate/Easy-English-29.5-PlayTest.apk"
+          cp "$AAB" "$RUNNER_TEMP/play-candidate/Easy-English-29.5.1-Play-UNSIGNED.aab"
+          cp "$APK" "$RUNNER_TEMP/play-candidate/Easy-English-29.5.1-PlayTest.apk"
           cp "$RUNNER_TEMP/badging.txt" "$RUNNER_TEMP/permissions.txt" "$RUNNER_TEMP/play-candidate/"
       - uses: actions/upload-artifact@v4
         with:
-          name: Easy-English-29.5-Play-privacy-candidate
+          name: Easy-English-29.5.1-Play-privacy-candidate
           path: ${{ runner.temp }}/play-candidate/*
           retention-days: 30
