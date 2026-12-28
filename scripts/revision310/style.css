@@ -1,0 +1,23 @@
+.rankSummary310{padding:12px;border:1px solid #d5b975;border-radius:15px;background:linear-gradient(145deg,#fff9e8,#f4e5fc);color:#4b3071;text-align:center;min-width:0}
+.rankSummary310 strong,.rankSummary310 small{display:block;overflow-wrap:anywhere}
+.rankSummary310 .rankName310{font-size:18px;font-weight:850}
+.rankSummary310 small{font-size:13px;margin:5px 0;color:#624b7b}
+.rankSummary310 progress{height:9px;accent-color:#aa79db}
+.rankSection310 .rankRow310{display:flex;align-items:center;gap:8px;padding:9px 0;border-bottom:1px solid #c6aec75c}
+.rankRow310 strong{flex:1;min-width:0;overflow-wrap:anywhere;font-size:14px}
+.rankRow310 small{white-space:nowrap;font-size:12px}
+.profileRank310{border:1px solid #d7bb7c;border-radius:18px;padding:12px;background:#f5edff;color:#4d2b73;margin:12px 0}
+.profileRankRow310{display:flex;gap:12px;align-items:center}
+.profileRankRow310 .rankSummary310{flex:1}
+.avatarMark310{display:grid;place-items:center;width:66px;height:66px;flex:none;border:4px solid var(--avatarBorder310);border-radius:50%;background:radial-gradient(circle at 40% 20%,#fff9e4,#bda4ef);box-shadow:0 3px 5px #39236155,inset 0 0 0 2px #fff6dc;font-size:35px;line-height:1}
+.avatars310{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+#avatarPage310 .avatarChoice310{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;padding:12px 5px;min-height:145px;text-align:center;overflow-wrap:anywhere}
+.avatarChoice310 strong,.avatarChoice310 small{font-size:13px}
+#avatarPage310 .avatarChoice310:disabled{opacity:.6;filter:grayscale(.6)}
+#avatarPage310 .avatarChoice310[aria-pressed=true]{outline:2px solid #e5bd52}
+#bonusRound310 h3.bonusPrompt310{text-align:center;overflow-wrap:anywhere;font-size:23px;margin:18px 0}
+.bonusLetters310{display:block;overflow-wrap:anywhere;text-align:center;letter-spacing:2px;font-size:24px;margin:18px 0}
+#bonusRound310 .bonusInput310{display:block;width:100%;padding:14px;margin:10px 0}
+.bonusFeedback310{font-weight:800;text-align:center}
+.bonusFeedback310.right{color:#228253}.bonusFeedback310.wrong{color:#c34b5a}
+#statSheet308 .rankSummary310{margin:6px 0}
