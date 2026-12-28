@@ -1,0 +1,46 @@
+name: QA Easy English 31.0 packaged Play test build
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/qa-play-31.yml'
+      - 'scripts/qa310/**'
+jobs:
+  qa:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Download exact already-built candidate and extract packaged HTML
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir "$RUNNER_TEMP/candidate"
+          gh run download 52242154281 --name Easy-English-31.0-Play-privacy-candidate --dir "$RUNNER_TEMP/candidate"
+          unzip -p "$RUNNER_TEMP/candidate/Easy-English-31.0-PlayTest.apk" assets/index.html > "$RUNNER_TEMP/packaged.html"
+          unzip -p "$RUNNER_TEMP/candidate/Easy-English-31.0-Play-UNSIGNED.aab" base/assets/index.html > "$RUNNER_TEMP/release.html"
+          cmp "$RUNNER_TEMP/packaged.html" "$RUNNER_TEMP/release.html"
+          test -s "$RUNNER_TEMP/packaged.html"
+          sha256sum "$RUNNER_TEMP/candidate/"*.apk "$RUNNER_TEMP/candidate/"*.aab
+          echo "PASS exact test APK and release bundle contain identical curriculum HTML"
+      - name: Run offline packaged content and compatibility checks
+        run: |
+          set -euo pipefail
+          npm install --no-save --no-package-lock playwright
+          export CHROMIUM_PATH="$(command -v google-chrome || command -v google-chrome-stable)"
+          node scripts/qa310/test.js "$RUNNER_TEMP/packaged.html"
+          mkdir "$RUNNER_TEMP/verification"
+          cp "$RUNNER_TEMP/packaged.html" "$RUNNER_TEMP/verification/lessons.html"
+          node scripts/revision308/test.js "$RUNNER_TEMP/verification"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Easy-English-31.0-Phone-Test-APK
+          path: ${{ runner.temp }}/candidate/Easy-English-31.0-PlayTest.apk
+          retention-days: 30
