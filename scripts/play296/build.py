@@ -8,7 +8,7 @@ root=Path('android-build/app/src/main')
 assets=root/'assets'
 m=json.loads((content/'lessons.json').read_text())
 raw=(content/'lessons.html').read_bytes()
-assert m['revision']==304 and hashlib.sha256(raw).hexdigest()==m['sha256']
+assert m['revision']==306 and hashlib.sha256(raw).hexdigest()==m['sha256']
 assert (assets/'audio-fingerprint.txt').read_text()==m['audio'] and len(m['packs'])==25
 # Bundle the current lesson code. The Play build never loads downloaded HTML/JS.
 s=raw.decode()
@@ -115,4 +115,4 @@ g=p.read_text().replace("8.7.3","8.10.1")
 assert '8.10.1' in g
 p.write_text(g)
 assert 'compileSdk 36' in gradle.read_text() and 'targetSdk 36' in gradle.read_text()
-print('Play candidate prepared: bundled 30.4, no APK installer or external lesson code, isolated debug package, opt-in pinned audio, API 36.')
+print('Play candidate prepared: bundled 30.6, no APK installer or external lesson code, isolated debug package, opt-in pinned audio, API 36.')
