@@ -62,3 +62,5 @@ jobs:
         with:
           name: Easy-English-31.6-Reward-Preview
           path: ${{ runner.temp }}/stat-panels/*
+
+# Re-run with feed-based fallback integration test.
