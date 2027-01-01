@@ -87,7 +87,8 @@ with sync_playwright() as p:
  page.evaluate("home();complete(0,2)")
  page.locator('[data-ad-placement="exerciseComplete"]').get_by_text('exerciseComplete',exact=True).wait_for()
  assert not page.locator('[data-ad-placement="lessonComplete"]').count()
- page.evaluate("ads293=ads293.filter(a=>a.placement!=='exerciseComplete');mountAds292()")
+ ads[:]=[a for a in ads if a['placement']!='exerciseComplete']
+ page.evaluate("window.dispatchEvent(new Event('online'))")
  page.locator('[data-ad-placement="lessonComplete"]').locator('.adPlay314').wait_for()
  assert not page.locator('[data-ad-placement="exerciseComplete"]').count()
  assert not errors,errors
