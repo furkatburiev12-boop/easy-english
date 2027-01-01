@@ -32,12 +32,12 @@ jobs:
           ROOT="$RUNNER_TEMP/ads316-release"
           mkdir -p "$ROOT/app" "$ROOT/manifest" "$ROOT/lessons" "$ROOT/current"
           gh run watch 53182652098 --exit-status
-          gh run watch 53182650001 --exit-status
+          gh run watch 53182831805 --exit-status
           gh run view 53182652098 --json conclusion --jq .conclusion | grep -x success
-          gh run view 53182650001 --json conclusion --jq .conclusion | grep -x success
+          gh run view 53182831805 --json conclusion --jq .conclusion | grep -x success
           gh run download 53182652098 --name Easy-English-31.6.1-APK --dir "$ROOT/app"
           gh run download 53182652098 --name Easy-English-31.6.1-signed-manifest --dir "$ROOT/manifest"
-          gh run download 53182650001 --name Easy-English-31.6-Lessons --dir "$ROOT/lessons"
+          gh run download 53182831805 --name Easy-English-31.6-Lessons --dir "$ROOT/lessons"
           gh release download content-updates --pattern 'lessons.*' --dir "$ROOT/current"
           printf '%s' "$KEY" | base64 -d > "$ROOT/key.keystore"
           keytool -importkeystore -srckeystore "$ROOT/key.keystore" -srcstorepass android -srcalias androiddebugkey -destkeystore "$ROOT/key.p12" -deststoretype PKCS12 -deststorepass android -noprompt
