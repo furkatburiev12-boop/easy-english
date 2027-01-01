@@ -1,4 +1,4 @@
-name: Test Easy English 31.2 adult-only advertisements
+name: Test Easy English 31.2 adult-only advertisements and MP4 playback
 on:
   workflow_dispatch:
   push:
