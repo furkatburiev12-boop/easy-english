@@ -5,7 +5,7 @@ on:
     branches: [main]
     paths: ['.github/workflows/publish-easy-english-312.yml']
 concurrency:
-  group: easy-english-content-updates
+  group: easy-english-ads-tests
   cancel-in-progress: false
 jobs:
   publish:
