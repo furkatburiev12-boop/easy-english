@@ -31,5 +31,5 @@
   }
  }
  @Override protected void onNewIntent(android.content.Intent i){super.onNewIntent(i);setIntent(i);reminderIntent328(i);}
- @Override protected void onResume(){super.onResume();Reminder328.foreground=true;Reminder328.cancelNotice(this);reminderIntent328(getIntent());}
+ @Override protected void onResume(){super.onResume();Reminder328.foreground=true;Reminder328.schedule(this);Reminder328.cancelNotice(this);reminderIntent328(getIntent());}
  @Override protected void onPause(){Reminder328.foreground=false;super.onPause();}
