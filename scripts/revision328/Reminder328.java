@@ -17,7 +17,7 @@ public final class Reminder328 extends BroadcastReceiver {
  static boolean allowed(Context c){
   NotificationManager n=(NotificationManager)c.getSystemService(Context.NOTIFICATION_SERVICE);
   if(Build.VERSION.SDK_INT>=33&&c.checkSelfPermission("android.permission.POST_NOTIFICATIONS")!=PackageManager.PERMISSION_GRANTED)return false;
-  if(!n.areNotificationsEnabled())return false;
+  if(!androidx.core.app.NotificationManagerCompat.from(c).areNotificationsEnabled())return false;
   if(Build.VERSION.SDK_INT>=26){NotificationChannel ch=n.getNotificationChannel(CHANNEL);if(ch!=null&&ch.getImportance()==NotificationManager.IMPORTANCE_NONE)return false;}
   return true;
  }
