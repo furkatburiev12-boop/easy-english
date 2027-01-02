@@ -87,7 +87,7 @@ with sync_playwright() as p:
  read.locator('.adPlay314').wait_for()
  assert len(video_requests)==1
  assert read.locator('.adInfo320').count()==1 and not page.locator('#adVideo314').count()
- assert read.bounding_box()['height']<110
+ assert read.bounding_box()['height']<110,read.bounding_box()
  saved=page.evaluate('[s.xp,s.hearts,s.coins177,s.done.slice()]')
  read.locator('.adPlay314').click()
  video=page.locator('#adVideo314 video')
