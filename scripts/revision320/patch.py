@@ -9,7 +9,7 @@ def replace(a,b):
  assert s.count(a)==1,(a[:100],s.count(a))
  s=s.replace(a,b,1)
 replace(" renderAd293(slot,key);\n const play=slot.querySelector('.adPlay314');if(play)play.onclick=()=>playVideo314(ad,dismiss);", """ if(playableVideo314(ad)){
-  slot.classList.add('adEntry320');
+  slot.classList.replace('adSlot292','adEntry320');
   const info=document.createElement('div');info.className='adInfo320';
   const label=document.createElement('small');label.textContent=t('Advertisement','Реклама','Реклама');
   const title=document.createElement('strong');title.textContent=ad.title;
