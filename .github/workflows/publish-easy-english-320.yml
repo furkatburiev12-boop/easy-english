@@ -75,3 +75,5 @@ jobs:
           path: ${{ runner.temp }}/stat-panels/*
 
 # Re-run with feed-based fallback integration test.
+
+# Retry with compact layout isolated from old banner CSS.
